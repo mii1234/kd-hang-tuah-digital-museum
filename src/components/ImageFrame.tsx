@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { assetUrl } from '../utils/assets';
 import { useLang } from '../i18n/LanguageContext';
 import './ImageFrame.css';
@@ -25,10 +25,12 @@ interface Props {
 export function ImageFrame({ src, alt, caption, credit, ratio = '4 / 3', eager, tone = 'paper', className = '', showCaption = false, onOpen, sizes }: Props) {
   const { t } = useLang();
   const [failed, setFailed] = useState(!src);
-  const [loaded, setLoaded] = useState(false);
+    const [loaded, setLoaded] = useState(false);
+  const imgRef = useRef<HTMLImageElement>(null);
   useEffect(() => {
     setFailed(!src);
-    setLoaded(false);
+    const img = imgRef.current;
+    setLoaded(Boolean(img && img.complete && img.naturalWidth > 0));
   }, [src]);
 
   const body = failed ? (
@@ -47,7 +49,8 @@ export function ImageFrame({ src, alt, caption, credit, ratio = '4 / 3', eager, 
       )}
     </div>
   ) : (
-    <img
+        <img
+      ref={imgRef}
       src={assetUrl(src)}
       alt={alt}
       loading={eager ? 'eager' : 'lazy'}
