@@ -213,7 +213,7 @@ export function checkShipExterior(data: ShipExterior, sources: { Source_ID: stri
  */
 export const SPACE_VIEWS: Record<SpaceId, { center: [number, number, number]; dir: [number, number, number]; distance: number }> = {
   main_bridge: { center: [30.4, 8.6, 0], dir: [-0.95, 0.17, -0.22], distance: 8 },
-  training_bridge: { center: [25.9, 11.2, 0], dir: [-0.94, 0.26, -0.2], distance: 6.5 },
+  training_bridge: { center: [25.9, 12.4, 0], dir: [-0.94, 0.3, -0.2], distance: 6.5 },
   wheelhouse: { center: [-3.4, 2.7, 0.3], dir: [-0.35, 0.55, -0.78], distance: 7.5 },
   engine_room: { center: [-15.6, -1.5, 0], dir: [-0.45, 0.6, -0.68], distance: 20 },
   generator_room: { center: [5.1, -1.7, 0], dir: [-0.4, 0.62, -0.7], distance: 16.5 },

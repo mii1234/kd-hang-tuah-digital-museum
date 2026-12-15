@@ -263,17 +263,25 @@
       "Meshes": [
         "training_bridge",
         "training_bridge_windows",
-        "training_bridge_doors"
+        "training_bridge_frames",
+        "training_bridge_doorway",
+        "training_bridge_doors",
+        "training_bridge_door_paint",
+        "training_bridge_door_glass",
+        "training_bridge_fittings",
+        "training_bridge_roof",
+        "training_bridge_roof_boxes"
       ],
-      "Description": "A bridge used for training officers in navigation and ship handling, on the 02 (signal) deck one level above the main bridge, at frames 20 to about 16 on the TLDM 02 Signal Deck plan (p.32). Three forward windows, two windows on each side and doors at the after end.",
+      "Description": "A bridge used for training officers in navigation and ship handling, on the 02 (signal) deck one level above the main bridge, at frames 20 to about 16 on the TLDM 02 Signal Deck plan (p.32). Three forward windows, two windows on each side and two in the after end, all set high in the walls in raised frames. A watertight door with a round window at the after end opens onto a stairway that rises to the raised floor inside. Grab rails, rainwater downpipes and a small fold-down shelf are fitted on the walls; most of the roof is covered.",
       "Function": "Training officers in navigation and ship handling.",
       "History": "Created after the 4-inch gun and its STD were removed (briefing, p.12). Stated on the exhibition board: from 1998 a proposal was made to convert the STD structure into a training bridge, and the STD compartment (existing length 3.6 m) was extended by 2.0 m. The site-visit list records it on Deck 02.",
-      "Model_Accuracy": "Approximate reconstruction, about 5.6 m x 3.2 m (deck plan and exhibition-board sketch). Phase 3 correction: now one level above the main bridge instead of two. Window sizes and heights are estimates. The interior can be inspected.",
+      "Model_Accuracy": "Approximate reconstruction, about 5.6 m x 3.2 m (deck plan and exhibition-board sketch). Phase 3 correction: now one level above the main bridge instead of two. Detail pass (Dec 2026): from the 2026 360° panoramas and drone photographs, the floor is raised about 1.2 m above the deck and the roof is about 3.4 m above it; these heights, the window sizes and the fittings are estimates. The interior can be inspected.",
       "Source_IDs": [
         "SRC038",
         "SRC058",
         "SRC060",
-        "SRC004"
+        "SRC004",
+        "SRC062"
       ],
       "Verification": "Verified",
       "Related_Space_ID": "CMP035",
@@ -1147,7 +1155,7 @@
       "Meshes": [
         "tb_floor"
       ],
-      "Description": "A dark slatted floor, with an opening for the stairway at the after end.",
+      "Description": "A dark slatted floor, raised about 1.2 m above the deck outside, with an opening for the stairway at the after end.",
       "Function": "",
       "History": "",
       "Model_Accuracy": "Approximate reconstruction. Slat size and spacing are estimates.",
@@ -1292,7 +1300,7 @@
       "Meshes": [
         "tb_stairway"
       ],
-      "Description": "A stairway with handrails entering the room through the floor at the after end. Stated on the exhibition board: the sketch labels a 'STEP LADDER' of about 1200 x 780.",
+      "Description": "A stairway with handrails rising from the after door to the raised floor, entering the room through the floor at the after end. Stated on the exhibition board: the sketch labels a 'STEP LADDER' of about 1200 x 780.",
       "Function": "",
       "History": "",
       "Model_Accuracy": "Approximate reconstruction. Opening size from the sketch; where the stairway lands on the deck below is not documented.",
@@ -2183,6 +2191,59 @@
       "Related_Space_ID": "CMP021",
       "Imagery": [],
       "Space": "library"
+    },
+    {
+      "Group": "Superstructure",
+      "Config": "later",
+      "Layer": "exterior",
+      "Function": "",
+      "History": "",
+      "Model_Status": "Approximate reconstruction",
+      "Verification": "Verified",
+      "Related_Space_ID": "",
+      "Imagery": [],
+      "Name_MS": "",
+      "Component_ID": "EXT25",
+      "Name": "Doors at the front of the 02 deck house",
+      "Meshes": [
+        "deckhouse02_front_frames",
+        "deckhouse02_front_door",
+        "deckhouse02_front_door_fittings",
+        "deckhouse02_front_door_glass",
+        "deckhouse02_front_wt_door",
+        "deckhouse02_front_hydrant"
+      ],
+      "Description": "On the face of the 02 deck house that looks forward to the training bridge: a dark door with a round window on the centreline, a closed watertight door with raised panels to port of it, a small box cover to starboard, a grab rail and a red fire hydrant valve, as seen in the 2026 360° panoramas.",
+      "Model_Accuracy": "Approximate reconstruction from the 2026 360° panoramas. Positions and sizes are estimates; no sign or label is reproduced.",
+      "Source_IDs": [
+        "SRC062"
+      ]
+    },
+    {
+      "Group": "Superstructure",
+      "Config": "later",
+      "Layer": "exterior",
+      "Function": "",
+      "History": "",
+      "Model_Status": "Approximate reconstruction",
+      "Verification": "Verified",
+      "Related_Space_ID": "",
+      "Imagery": [],
+      "Name_MS": "",
+      "Component_ID": "EXT26",
+      "Name": "Air-conditioning units and whip antenna (02 deck)",
+      "Meshes": [
+        "deck02_ac_units",
+        "deck02_ac_fans",
+        "deck02_marking_red",
+        "deck02_whip_antenna",
+        "deck02_whip_antenna_bands"
+      ],
+      "Description": "On the port side of the 02 deck beside the training bridge: two air-conditioning outdoor units on a low frame inside a red deck marking, and a tall whip antenna by the guardrail, as seen in the 2026 360° panoramas and drone photographs.",
+      "Model_Accuracy": "Approximate reconstruction. Positions read from the 2026 panoramas and the overhead drone photograph; sizes and the antenna height are estimates.",
+      "Source_IDs": [
+        "SRC062"
+      ]
     }
   ],
   "Spaces": [
@@ -2203,12 +2264,13 @@
       "Name": "Training bridge",
       "Name_MS": "Anjungan Latihan",
       "Component_ID": "EXT07",
-      "Note": "Training bridge, on the 02 (signal) deck one level above the main bridge (TLDM 02 Signal Deck plan). Layout from the exhibition-board sketch and the 2026 photographs; approximate reconstruction.",
-      "Note_MS": "Anjungan latihan, di geladak 02 (isyarat), satu aras di atas anjungan (pelan Geladak Isyarat 02 TLDM). Susun atur daripada lakaran papan pameran dan gambar tahun 2026; rekonstruksi anggaran.",
+      "Note": "Training bridge, on the 02 (signal) deck one level above the main bridge (TLDM 02 Signal Deck plan). Layout from the exhibition-board sketch and the 2026 photographs; approximate reconstruction. The floor is raised about 1.2 m above the deck; a stairway rises to it from the after door (2026 360° panoramas).",
+      "Note_MS": "Anjungan latihan, di geladak 02 (isyarat), satu aras di atas anjungan (pelan Geladak Isyarat 02 TLDM). Susun atur daripada lakaran papan pameran dan gambar tahun 2026; rekonstruksi anggaran. Lantainya ditinggikan kira-kira 1.2 m di atas geladak; tangga naik ke lantai itu dari pintu belakang (gambar 360° tahun 2026).",
       "Source_IDs": [
         "SRC038",
         "SRC058",
-        "SRC060"
+        "SRC060",
+        "SRC062"
       ]
     },
     {
