@@ -156,10 +156,10 @@
     "Location_ID": "LOC006",
     "Description": "On 6 May 1976, during the Cod Wars, HMS Mermaid had an encounter with the Icelandic Coast Guard vessel Baldur. A contemporary photo board records it with the caption 'ICGV Baldur's can opening technique as attempted on H.M.S. Mermaid on 6th May 76'.",
     "Description_MS": "Pada 6 Mei 1976, semasa Perang Ikan Kod (Cod Wars), HMS Mermaid berhadapan dengan kapal Pengawal Pantai Iceland, Baldur, dalam satu insiden. Sebuah papan gambar sezaman merakamkan insiden ini dengan kapsyen 'ICGV Baldur's can opening technique as attempted on H.M.S. Mermaid on 6th May 76'.",
-    "Historical_Notes": "The caption is quoted as written; photographs by G Wicks (not published). The board does not say whether the ships collided or whether Mermaid was damaged; that is still being checked.",
-    "Image_URL": "",
-    "Image_Caption": "",
-    "Image_Credit": "",
+    "Historical_Notes": "The caption is quoted as written; photographs by G Wicks. The board does not say whether the ships collided or whether Mermaid was damaged; that is still being checked.",
+    "Image_URL": "/images/events/evt012-icgv-baldur-1976.jpg",
+    "Image_Caption": "Photo board of HMS Mermaid's encounter with ICGV Baldur, 6 May 1976",
+    "Image_Credit": "Photography by G. Wicks (as printed); ship's archive",
     "Source_URL": "",
     "Source_IDs": [
       "SRC051"
@@ -239,10 +239,10 @@
     "Location_ID": "LOC004",
     "Description": "KD Hang Tuah was commissioned into the Royal Malaysian Navy at Southampton on 22 July 1977, at a handover ceremony that followed naval tradition. The ship was named by Datin Badariah, and the commissioning address was given by her commanding officer, Lt Kol (Laut) Tuan Hashim bin Tuan Mohamed. She was named after Laksamana Hang Tuah, a warrior of Malay history, and kept her pennant number, F76.",
     "Description_MS": "KD Hang Tuah ditauliahkan dalam perkhidmatan Tentera Laut Diraja Malaysia di Southampton pada 22 Julai 1977 dalam upacara penyerahan yang mengikut tradisi tentera laut. Upacara penamaan kapal disempurnakan oleh Datin Badariah, dan ucapan pentauliahan disampaikan oleh Pegawai Memerintahnya, Leftenan Kolonel (Laut) Tuan Hashim bin Tuan Mohamed. Kapal ini dinamakan sempena Laksamana Hang Tuah dan mengekalkan nombor penant F76.",
-    "Historical_Notes": "Place and date from the TLDM briefing (p.5) and Utusan Malaysia (19 October 1977); the TLDM album of the ceremony is titled 'Upacara Penamaan dan Pertauliahan KD Hang Tuah di Southamptom' and shows the White Ensign lowered and the Malaysian naval ensign raised (photographs not published). The sources differ on the title of the Malaysian representative and on the size of the first crew; these details are kept for review.",
-    "Image_URL": "",
-    "Image_Caption": "",
-    "Image_Credit": "",
+    "Historical_Notes": "Place and date from the TLDM briefing (p.5) and Utusan Malaysia (19 October 1977); the TLDM album of the ceremony is titled 'Upacara Penamaan dan Pertauliahan KD Hang Tuah di Southamptom' and shows the White Ensign lowered and the Malaysian naval ensign raised. The sources differ on the title of the Malaysian representative and on the size of the first crew; these details are kept for review.",
+    "Image_URL": "/images/events/evt016-southampton-commissioning-1977.jpg",
+    "Image_Caption": "Commissioning parade at the Port of Southampton, 1977",
+    "Image_Credit": "Ship's archive (Album F76)",
     "Source_URL": "",
     "Source_IDs": [
       "SRC038",
@@ -331,9 +331,9 @@
     "Description": "KD Hang Tuah arrived at Port Klang at 9.00 am on 14 October 1977. She was welcomed by the Chief of the Armed Forces, General Tan Sri Ibrahim bin Ismail; the Chief of the Army, General Tan Sri Sany bin Abdul Ghaffar; the Chief of the Navy, Rear Admiral Datuk Mohd Zain bin Mohd Salleh; senior TLDM officers, members of the LLP and Ministry of Defence staff. The Chief of the Armed Forces performed the tepung tawar blessing on board (Utusan Malaysia and Berita Harian, 15 October 1977).",
     "Description_MS": "",
     "Historical_Notes": "Names, ranks and the abbreviation 'LLP' are given as written on the panel ('Laksamana Muda' translated as Rear Admiral). A photograph on the panel shows General Tan Sri Ibrahim bin Ismail performing the tepung tawar blessing on the ship at Port Klang.",
-    "Image_URL": "",
-    "Image_Caption": "",
-    "Image_Credit": "",
+    "Image_URL": "/images/events/evt019-tepung-tawar-port-klang-1977.jpg",
+    "Image_Caption": "Newspaper report of the tepung tawar ceremony for KD Hang Tuah at Port Klang, October 1977",
+    "Image_Credit": "Newspaper clipping marked 'UM 15-10-77' (Utusan Malaysia); ship's archive",
     "Source_URL": "",
     "Source_IDs": [
       "SRC001",
@@ -421,9 +421,9 @@
     "Description": "KD Hang Tuah visited Kuching, berthing at the Datuk Amar Sim Kheng Hong Port at Pending. It was her second visit since 1977. A newspaper report described her as responsible for sea training and patrol duties.",
     "Description_MS": "KD Hang Tuah melawat Kuching dan bersandar di Pelabuhan Datuk Amar Sim Kheng Hong, Pending. Ini ialah lawatan keduanya sejak 1977. Laporan akhbar menyatakan bahawa kapal ini bertanggungjawab untuk tugas latihan laut dan rondaan.",
     "Historical_Notes": "The dates (5–9 May 1983) are written by hand on the album page above the clipping; the newspaper's title and date are not visible. The commanding officer named, Nik Anis bin Nik Abdullah, commanded until 25 May 1983 (TLDM list).",
-    "Image_URL": "",
-    "Image_Caption": "",
-    "Image_Credit": "",
+    "Image_URL": "/images/events/evt034-kuching-visit-1983.jpg",
+    "Image_Caption": "Album page for the visit to Kuching, 5–9 May 1983, with the newspaper report \"Frigate KD Hang Tuah to call at Kuching\"",
+    "Image_Credit": "Newspaper clipping, publication not identified; ship's archive",
     "Source_URL": "",
     "Source_IDs": [
       "SRC045",
@@ -503,9 +503,9 @@
     "Description": "On her way home from Tonga, KD Hang Tuah began a four-day visit to Port Moresby on 31 July 1985. The Post-Courier described her as the first modern military ship to visit Papua New Guinea.",
     "Description_MS": "Dalam pelayaran pulang dari Tonga, KD Hang Tuah memulakan lawatan selama empat hari ke Port Moresby pada 31 Julai 1985. Akhbar Post-Courier menyifatkannya sebagai kapal tentera moden pertama yang melawat Papua New Guinea.",
     "Historical_Notes": "",
-    "Image_URL": "",
-    "Image_Caption": "",
-    "Image_Credit": "",
+    "Image_URL": "/images/events/evt036-port-moresby-1985.jpg",
+    "Image_Caption": "Post-Courier report \"Malay warship arrives in POM\", 1985",
+    "Image_Credit": "Post-Courier (Papua New Guinea); ship's archive",
     "Source_URL": "",
     "Source_IDs": [
       "SRC048"
@@ -635,9 +635,9 @@
     "Description": "KD Hang Tuah led three Royal Malaysian Navy ships, with KD Kelewang and KD Kris, on a three-day visit to Ho Chi Minh City, berthing at Saigon Port on 26 July 2000. The Saigon Times described her as a training ship for reserve officers.",
     "Description_MS": "KD Hang Tuah mengetuai tiga buah kapal Tentera Laut Diraja Malaysia, bersama KD Kelewang dan KD Kris, dalam lawatan selama tiga hari ke Bandar Raya Ho Chi Minh dan bersandar di Pelabuhan Saigon pada 26 Julai 2000. Akhbar The Saigon Times menyifatkannya sebagai kapal latihan bagi pegawai simpanan.",
     "Historical_Notes": "The report (27 July 2000) says the ships berthed 'yesterday'.",
-    "Image_URL": "",
-    "Image_Caption": "",
-    "Image_Credit": "",
+    "Image_URL": "/images/events/evt037-saigon-times-2000.jpg",
+    "Image_Caption": "The Saigon Times report \"Malaysian Navy visits HCMC\", July 2000",
+    "Image_Credit": "The Saigon Times; ship's archive",
     "Source_URL": "",
     "Source_IDs": [
       "SRC049"
@@ -685,9 +685,9 @@
     "Description": "The training ship KD Hang Tuah anchored at Sandakan on 24 September 2007 for a two-day visit and was opened to the public at the naval base before leaving for Tawau. Her commanding officer was Cdr Yee Tai Peng.",
     "Description_MS": "Kapal latihan KD Hang Tuah berlabuh di Sandakan pada 24 September 2007 untuk lawatan selama dua hari dan dibuka kepada orang awam di pangkalan tentera laut sebelum belayar ke Tawau. Pegawai Memerintahnya ialah Komander Yee Tai Peng.",
     "Historical_Notes": "The report (Tuesday, 25 September 2007) says the ship anchored on Monday and would leave for Tawau the next day. The figures it gives for speed, crew and dimensions differ from the TLDM briefing and are not used.",
-    "Image_URL": "",
-    "Image_Caption": "",
-    "Image_Credit": "",
+    "Image_URL": "/images/events/evt040-sandakan-2007.jpg",
+    "Image_Caption": "New Times Sabah report on KD Hang Tuah at Sandakan, 25 September 2007",
+    "Image_Credit": "New Times Sabah; ship's archive",
     "Source_URL": "",
     "Source_IDs": [
       "SRC050"
@@ -736,7 +736,9 @@
     "Description": "At a ceremony at Lumut naval base, the Chief of Navy, Admiral Tan Sri Ahmad Kamarulzaman Ahmad Badaruddin, declared KD Hang Tuah, then the oldest ship in the fleet, the TLDM's museum ship. She remained in commission. By then she had sailed some 500,000 km.",
     "Description_MS": "",
     "Historical_Notes": "Bernama reported that Boustead Naval Shipyard and the Ministry of Tourism, Arts and Culture would carry out the conversion, with opening then expected in early 2019.",
-    "Image_URL": ["/images/events/kamarul.JPG"],
+    "Image_URL": [
+      "/images/events/kamarul.JPG"
+    ],
     "Image_Caption": "",
     "Image_Credit": "",
     "Source_URL": "",
@@ -820,7 +822,9 @@
     "Description": "At a ceremony at Himpitan 1, Lumut naval base, the TLDM handed the ship to the Perak state government, represented by the Menteri Besar, Datuk Seri Saarani Mohamad, for conversion into the Memorial Muzium Kapal Diraja Hang Tuah. The project is a public–private partnership between Menteri Besar Incorporated (MB Inc.) and Aero Art Sdn Bhd; its first phase is budgeted at RM30 million.",
     "Description_MS": "",
     "Historical_Notes": "",
-    "Image_URL": ["/images/events/27julyperak.png"],
+    "Image_URL": [
+      "/images/events/27julyperak.png"
+    ],
     "Image_Caption": "",
     "Image_Credit": "",
     "Source_URL": "",

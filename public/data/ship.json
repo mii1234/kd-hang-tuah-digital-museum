@@ -430,9 +430,9 @@
       "Source_IDs": []
     }
   ],
-  "Hero_Image_URL": "/images/ship/kd-hang-tuah-exterior.jpg",
-  "Hero_Image_Caption": "KD Hang Tuah at Lumut. Photograph to be supplied by the project",
-  "Hero_Image_Credit": "",
+  "Hero_Image_URL": "/images/ship/kd-hang-tuah-lumut-drone-side.jpg",
+  "Hero_Image_Caption": "KD Hang Tuah at Lumut naval base, filmed by drone on 26 November 2026",
+  "Hero_Image_Credit": "Project drone footage",
   "Is_Demo_Data": false,
   "Commanding_Officers": {
     "Title": "Commanding officers, 1977–2026",
@@ -845,5 +845,6 @@
         "To_As_Written": "27 Jul 26"
       }
     ]
-  }
+  },
+  "Hero_Video_URL": "/media/kd-hang-tuah-lumut-drone.mp4"
 }

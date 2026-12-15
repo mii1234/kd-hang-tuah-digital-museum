@@ -204,6 +204,8 @@ export interface ShipProfile {
   Hero_Image_URL?: string;
   Hero_Image_Caption?: string;
   Hero_Image_Credit?: string;
+  /** Optional looping hero film (muted). Hero_Image_URL is its poster and the fallback. */
+  Hero_Video_URL?: string;
   Is_Demo_Data: boolean;
 }
 
