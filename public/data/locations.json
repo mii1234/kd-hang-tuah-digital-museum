@@ -454,5 +454,39 @@
     "Is_Demo_Data": false,
     "Coordinate_Basis": "Approximate port position — not the ship's berth",
     "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+  },
+  {
+    "Location_ID": "LOC026",
+    "Location_Name": "Aden",
+    "Location_Name_MS": "Aden",
+    "Country": "Yemen",
+    "Latitude": 12.79,
+    "Longitude": 44.98,
+    "Location_Type": "Port",
+    "Description": "Port of call during the Op Fajar deployment in 2009, when the commanding officer called on the Governor of Aden. The date of the call is not recorded. Pin placed at an approximate port position; the ship's berth is not recorded.",
+    "Source_IDs": [
+      "SRC055"
+    ],
+    "Verification": "Verified",
+    "Is_Demo_Data": false,
+    "Coordinate_Basis": "Approximate port position — not the ship's berth",
+    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+  },
+  {
+    "Location_ID": "LOC027",
+    "Location_Name": "Salalah",
+    "Location_Name_MS": "Salalah",
+    "Country": "Oman",
+    "Latitude": 16.94,
+    "Longitude": 54.0,
+    "Location_Type": "Port",
+    "Description": "Port in the Dhofar region of southern Oman. During Op Fajar in 2009 KD Hang Tuah took over the task off Salalah on 13 February, called at the port to replenish, and held her crew ceremony at anchor in its waters before the end of the deployment. Pin placed at an approximate port position; the ship's berth is not recorded.",
+    "Source_IDs": [
+      "SRC040"
+    ],
+    "Verification": "Verified",
+    "Is_Demo_Data": false,
+    "Coordinate_Basis": "Approximate port position — not the ship's berth",
+    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
   }
 ]

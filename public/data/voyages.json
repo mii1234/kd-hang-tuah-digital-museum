@@ -71,5 +71,44 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false
+  },
+  {
+    "Voyage_ID": "VOY002",
+    "Voyage_Title": "Op Fajar, Gulf of Aden, 2009",
+    "Voyage_Title_MS": "Op Fajar, Teluk Aden, 2009",
+    "Start_Date": "2009-02-04",
+    "End_Date": "2009-05-14",
+    "Description": "KD Hang Tuah's 100-day deployment for Op FAJAR 03/2008, escorting Malaysian merchant ships through the Gulf of Aden, as told in a first-hand account by an officer on board and an Aden newspaper report. Lumut, the takeover off Salalah, the ports of Salalah and Aden and the return are shown. The waters named in the account are drawn as schematic waypoints; the lines do not show the ship's recorded track, the convoy routes are not shown, and the order of the port calls is not recorded.",
+    "Route_Point_IDs": [
+      "RPT047",
+      "RPT048",
+      "RPT049",
+      "RPT050",
+      "RPT051",
+      "RPT052",
+      "RPT053",
+      "RPT054",
+      "RPT055",
+      "RPT056",
+      "RPT057",
+      "RPT058",
+      "RPT059",
+      "RPT060",
+      "RPT061",
+      "RPT062",
+      "RPT063",
+      "RPT064",
+      "RPT065",
+      "RPT066"
+    ],
+    "Related_Event_IDs": [
+      "EVT029"
+    ],
+    "Source_IDs": [
+      "SRC040",
+      "SRC055"
+    ],
+    "Verification": "Verified",
+    "Is_Demo_Data": false
   }
 ]

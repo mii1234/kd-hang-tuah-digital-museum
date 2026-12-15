@@ -970,12 +970,12 @@
     "Source_Type": "Primary — first-hand account by a TLDM officer on board",
     "Publication_Date": "2009",
     "Source_URL": "",
-    "Document_Reference": "File gambar kdhangtuah/Noktah Pelayaran Op FAJAR 03-2008 KD HANG TUAH.pdf, 16 pages; identical copy inside the Op Fajar journal zip (gambar kdhangtuah/08 KD HANG TUAH-20261104T041330Z-1-001.zip :: Jurnal Pelayaran OP FAJAR 3_08 KD HANG TUAH/). Pages used: 2 (sailing from Lumut, 4 Feb 2009), 4 (handover from KD Sri Indera Sakti off Salalah, 13 Feb 2009), 5 (escort of Malaysian merchant ships), 7 (call at Salalah), 16 (return, 14 May 2009, 100 days).",
+    "Document_Reference": "File gambar kdhangtuah/Noktah Pelayaran Op FAJAR 03-2008 KD HANG TUAH.pdf, 16 pages; identical copy inside the Op Fajar journal zip (gambar kdhangtuah/08 KD HANG TUAH-20261104T041330Z-1-001.zip :: Jurnal Pelayaran OP FAJAR 3_08 KD HANG TUAH/). Pages used: 2 (sailing from Lumut, 4 Feb 2009), 4 (handover from KD Sri Indera Sakti off Salalah, 13 Feb 2009), 5 (escort of Malaysian merchant ships), 7 (call at Salalah), 15 (crew ceremony at anchor off Salalah), 16 (return, 14 May 2009, 100 days).",
     "Related_Event_IDs": [],
     "Related_Location_IDs": [],
     "Image_Credit": "",
     "Rights_Status": "Supplied by the TLDM. Not published.",
-    "Verification_Notes": "First-hand account. Only general facts are used: force composition, special-forces numbers, route points, ship-by-ship escort details and the task-group designation are not used publicly (D-05).",
+    "Verification_Notes": "First-hand account by a TLDM officer on board. Used for the Op Fajar deployment, 4 February – 14 May 2009: departure, the waters passed, the takeover off Salalah, the port call at Salalah, the crew ceremony off Salalah and the return. Not published.",
     "Is_Placeholder": false,
     "Phase1_Ref": "TSRC03",
     "Change_Log": [
@@ -996,6 +996,24 @@
         "After": "Added in Phase 2 (TLDM materials). v6.1 item 6: public description written without local paths or file names; this research record keeps the original reference.",
         "Evidence": "item 6",
         "Decision": "Owner's v6.1 corrections (4 Nov 2026)"
+      },
+      {
+        "Version": "v7",
+        "Date": "2026-12-15",
+        "Field": "Document_Reference",
+        "Before": "File gambar kdhangtuah/Noktah Pelayaran Op FAJAR 03-2008 KD HANG TUAH.pdf, 16 pages; identical copy inside the Op Fajar journal zip (gambar kdhangtuah/08 KD HANG TUAH-20261104T041330Z-1-001.zip :: Jurnal Pelayaran OP FAJAR 3_08 KD HANG TUAH/). Pages used: 2 (sailing from Lumut, 4 Feb 2009), 4 (handover from KD Sri Indera Sakti off Salalah, 13 Feb 2009), 5 (escort of Malaysian merchant ships), 7 (call at Salalah), 16 (return, 14 May 2009, 100 days).",
+        "After": "File gambar kdhangtuah/Noktah Pelayaran Op FAJAR 03-2008 KD HANG TUAH.pdf, 16 pages; identical copy inside the Op Fajar journal zip (gambar kdhangtuah/08 KD HANG TUAH-20261104T041330Z-1-001.zip :: Jurnal Pelayaran OP FAJAR 3_08 KD HANG TUAH/). Pages used: 2 (sailing from Lumut, 4 Feb 2009), 4 (handover from KD Sri Indera Sakti off Salalah, 13 Feb 2009), 5 (escort of Malaysian merchant ships), 7 (call at Salalah), 15 (crew ceremony at anchor off Salalah), 16 (return, 14 May 2009, 100 days).",
+        "Evidence": "SRC040 pp.7, 15; SRC055 clipping (TLDM clippings album)",
+        "Decision": "D-05 revised by the owner (15 Dec 2026): route and ports of call published; force composition, embarked teams, escorted ships and convoy points still withheld"
+      },
+      {
+        "Version": "v7",
+        "Date": "2026-12-15",
+        "Field": "Verification_Notes",
+        "Before": "First-hand account. Only general facts are used: force composition, special-forces numbers, route points, ship-by-ship escort details and the task-group designation are not used publicly (D-05).",
+        "After": "First-hand account by a TLDM officer on board. Used for the Op Fajar deployment, 4 February – 14 May 2009: departure, the waters passed, the takeover off Salalah, the port call at Salalah, the crew ceremony off Salalah and the return. Not published.",
+        "Evidence": "SRC040 pp.7, 15; SRC055 clipping (TLDM clippings album)",
+        "Decision": "D-05 revised by the owner (15 Dec 2026): route and ports of call published; force composition, embarked teams, escorted ships and convoy points still withheld"
       }
     ],
     "Public_Status": "Listed: relied on",
@@ -1541,11 +1559,15 @@
     "Publication_Date": "2009",
     "Source_URL": "",
     "Document_Reference": "gambar kdhangtuah/keratan akhbar KD Hang Tuah-20261104T042354Z-1-001.zip :: keratan akhbar KD Hang Tuah/Courtesy Call CO KDHT kepada Governer of Aden semasa OP FAJAR 3.jpg (Phase 1 clipping c24); see also the photograph folder gambar kdhangtuah/08 KD HANG TUAH-20261104T041330Z-1-001.zip :: Jurnal Pelayaran OP FAJAR 3_08 KD HANG TUAH/ADEN, YEMEN/",
-    "Related_Event_IDs": [],
-    "Related_Location_IDs": [],
+    "Related_Event_IDs": [
+      "EVT029"
+    ],
+    "Related_Location_IDs": [
+      "LOC026"
+    ],
     "Image_Credit": "",
     "Rights_Status": "Newspaper clipping in the album 'keratan akhbar KD Hang Tuah' supplied by the TLDM. Copyright belongs to the newspaper; the clipping is not published.",
-    "Verification_Notes": "Courtesy call by the commanding officer on the Governor of Aden during Op Fajar (file name). Used for the call at Aden only.",
+    "Verification_Notes": "Newspaper report from the 2009 deployment. Used for the visit to Aden and the commanding officer's call on the Governor of Aden.",
     "Is_Placeholder": false,
     "Phase1_Ref": "TSRC18",
     "Change_Log": [
@@ -1575,9 +1597,49 @@
         "After": "Listed: further reference (not relied on)",
         "Evidence": "item 5",
         "Decision": "Owner's v6.1 corrections (4 Nov 2026)"
+      },
+      {
+        "Version": "v7",
+        "Date": "2026-12-15",
+        "Field": "Verification_Notes",
+        "Before": "Courtesy call by the commanding officer on the Governor of Aden during Op Fajar (file name). Used for the call at Aden only.",
+        "After": "Newspaper report from the 2009 deployment. Used for the visit to Aden and the commanding officer's call on the Governor of Aden.",
+        "Evidence": "SRC040 pp.7, 15; SRC055 clipping (TLDM clippings album)",
+        "Decision": "D-05 revised by the owner (15 Dec 2026): route and ports of call published; force composition, embarked teams, escorted ships and convoy points still withheld"
+      },
+      {
+        "Version": "v7",
+        "Date": "2026-12-15",
+        "Field": "Public_Status",
+        "Before": "Listed: further reference (not relied on)",
+        "After": "Listed: relied on",
+        "Evidence": "SRC040 pp.7, 15; SRC055 clipping (TLDM clippings album)",
+        "Decision": "D-05 revised by the owner (15 Dec 2026): route and ports of call published; force composition, embarked teams, escorted ships and convoy points still withheld"
+      },
+      {
+        "Version": "v7",
+        "Date": "2026-12-15",
+        "Field": "Related_Event_IDs",
+        "Before": [],
+        "After": [
+          "EVT029"
+        ],
+        "Evidence": "SRC040 pp.7, 15; SRC055 clipping (TLDM clippings album)",
+        "Decision": "D-05 revised by the owner (15 Dec 2026): route and ports of call published; force composition, embarked teams, escorted ships and convoy points still withheld"
+      },
+      {
+        "Version": "v7",
+        "Date": "2026-12-15",
+        "Field": "Related_Location_IDs",
+        "Before": [],
+        "After": [
+          "LOC026"
+        ],
+        "Evidence": "SRC040 pp.7, 15; SRC055 clipping (TLDM clippings album)",
+        "Decision": "D-05 revised by the owner (15 Dec 2026): route and ports of call published; force composition, embarked teams, escorted ships and convoy points still withheld"
       }
     ],
-    "Public_Status": "Listed: further reference (not relied on)",
+    "Public_Status": "Listed: relied on",
     "Public_Note": "Added in Phase 2 (TLDM materials). v6.1 item 6: public description written without local paths or file names; this research record keeps the original reference. Public title made neutral (port-call detail, item 5)."
   },
   {

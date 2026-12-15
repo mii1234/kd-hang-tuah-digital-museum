@@ -117,7 +117,7 @@ test('Phase 2 (v6, v6.1): every change to the research register is logged — un
   for (const f of FILES) assert.deepEqual(undo(clone(res[f])), arc52[f], f);
   for (const f of FILES) {
     for (const r of Array.isArray(res[f]) ? res[f] : []) for (const c of r.Change_Log ?? []) {
-      assert.match(c.Version, /^(v6(\.[12])?|3d-p3)$/); // 3d-p3: sources added by the 3D Ship Explorer Phase 3 assert.ok(c.Evidence && c.Decision, `${f}: change without evidence or decision`);
+      assert.match(c.Version, /^(v6(\.[12])?|3d-p3|v7)$/); // v7: D-05 revised by the owner, 15 Dec 2026 // 3d-p3: sources added by the 3D Ship Explorer Phase 3 assert.ok(c.Evidence && c.Decision, `${f}: change without evidence or decision`);
     }
   }
 });
@@ -163,8 +163,13 @@ test('Phase 2 decisions D-01 to D-08 are applied to the public data', () => {
   assert.match(svc.Body, /Training Flotilla/); assert.match(svc.Body, /IMO/); assert.ok(svc.Source_IDs.includes('SRC038'));
   // D-05
   assert.ok(ev.EVT029 && ev.EVT029.Date === '2009-02-04' && ev.EVT029.End_Date === '2009-05-14' && ev.EVT029.Location_ID === null);
-  assert.ok(!/singgah/.test(JSON.stringify(ev.EVT029)) && privateTerms.every((t) => !JSON.stringify(ev.EVT029).includes(t)), 'v6.1: no handover location or port calls');
-  assert.ok(!loc.LOC026, 'v6.1: Aden pin withheld');
+  // v7 (15 Dec 2026): the owner revised D-05 — route and ports of call published; force details still withheld.
+  assert.ok(privateTerms.every((t) => !JSON.stringify(ev.EVT029).includes(t)), 'v7: no force composition, teams, escorted ships or convoy points');
+  assert.ok(loc.LOC026 && loc.LOC027, 'v7: Aden and Salalah pins published');
+  const fajar = pub['voyages.json'].find((v) => v.Voyage_ID === 'VOY002');
+  assert.ok(fajar && fajar.Related_Event_IDs.includes('EVT029'), 'v7: Op Fajar voyage');
+  const fajarPts = pub['route_points.json'].filter((p) => p.Voyage_ID === 'VOY002');
+  assert.ok(privateTerms.every((t) => !JSON.stringify([fajar, fajarPts]).includes(t)), 'v7: no private term in the Op Fajar voyage');
   // D-06
   assert.ok(!ev.EVT025); assert.equal(res['events.json'].find((e) => e.Event_ID === 'EVT025').Verification, 'Disputed');
   assert.ok(!JSON.stringify(pub).includes('22 August 1995'), 'disputed contract date not shown');
@@ -223,7 +228,7 @@ test('owner decisions D1–D9 are reflected in the public data', () => {
   assert.ok(res['events.json'].some((e) => e.Event_ID === 'EVT033'));
   // D7
   const further = pub['sources.json'].filter((s) => s.Relied_On === false);
-  assert.equal(further.length, 19); // 15 in v5.2, plus SRC053, SRC054, SRC057 (research only) and SRC055 (v6.1: no longer cited)
+  assert.equal(further.length, 18); // 15 in v5.2, plus SRC053, SRC054, SRC057 (research only); SRC055 is relied on again from v7 (Aden call)
   assert.ok(further.some((s) => s.Source_ID === 'SRC026'), 'Wikipedia (Woodlands) is a further reference after N4');
   assert.equal(pub['sources.json'].length, res['sources.json'].length, 'every source is listed, relied on or not');
   // D8
@@ -299,5 +304,5 @@ test('v6.2: page texts with historical statements cite relied-on sources; the op
   const relied = new Set(pub['sources.json'].filter((s) => s.Relied_On).map((s) => s.Source_ID));
   for (const [k, ids] of Object.entries(pts)) for (const id of ids) assert.ok(relied.has(id), `${k}: ${id}`);
   assert.match(content.Home_Coordinates.Label, /provisional/);
-  assert.ok(privateTerms.length >= 10);
+  assert.ok(privateTerms.length >= 8); // v7: Salalah and the Aden courtesy-call terms were removed when D-05 was revised
 });

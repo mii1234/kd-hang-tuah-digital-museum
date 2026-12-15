@@ -13,3 +13,11 @@ unconfirmed, disputed and withheld records, alternative dates, original wording 
 
 Nothing in `research/` is copied into the built site, and the development server refuses to serve it.
 To publish a record, edit `public/data/` and record the decision here.
+
+## v7 (15 December 2026) — D-05 revised by the owner
+
+The owner revised D-05 for Op Fajar: the route (through the waters named in SRC040), the takeover off Salalah,
+the port calls at Salalah and Aden, the courtesy call on the Governor of Aden and its photograph, and the return
+are now published, as a second voyage (VOY002) on the map. Still not published: force composition, embarked teams
+and their numbers, convoy points, escorted ships and the task-group designation. Every change is in the records'
+Change_Log with Version "v7"; `research/private-checks.json` no longer lists Salalah or the Aden courtesy-call terms.
