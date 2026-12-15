@@ -652,6 +652,278 @@
       "From_Deck_Plan": "Not identified. Candidates compared on the 02 Signal Deck plan: (a) the after end of the training bridge — the sketch shows doors aft but no windows there, and the photographed face is taller than the 2.45 m estimate; (b) the forward end of the 02 deck house (training office, frames ~23½) — the plan shows a W.T.D. on that face and whip aerials at frames ~22 and ~18, which would fit, but no photograph shows the structure together with the training bridge or the foremast.",
       "Estimated_or_Inferred": "Not modelled as a separate part and not named in the public explorer: its position is unknown. Evidence needed: a photograph showing it with a known feature (foremast, training bridge, funnel), the direction the camera faced, or a note from the site visit.",
       "Status": "Pending Verification"
+    },
+    {
+      "Component_ID": "EXT100",
+      "Name": "Machinery control room (inside)",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG099, IMG100 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 3 deck: MACHINERY CONTROLL ROOM, frames 38–36)",
+        "SRC062"
+      ],
+      "Directly_Visible": "The machinery control room on the No. 3 deck, between frames 38 and 36 on the general arrangement (MACHINERY CONTROLL ROOM), beside the engine spaces.",
+      "From_Deck_Plan": "GA No. 3 deck: MACHINERY CONTROLL ROOM, frames 38–36",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT101",
+      "Name": "Switchboard panels (plain, unlabelled)",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG099, IMG100 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 3 deck: MACHINERY CONTROLL ROOM, frames 38–36)",
+        "SRC062"
+      ],
+      "Directly_Visible": "A long row of grey switchboard panels along one bulkhead, as seen in the panoramas.",
+      "From_Deck_Plan": "GA No. 3 deck: MACHINERY CONTROLL ROOM, frames 38–36",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT102",
+      "Name": "Control console (plain, unlabelled) and chairs",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG099, IMG100 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 3 deck: MACHINERY CONTROLL ROOM, frames 38–36)",
+        "SRC062"
+      ],
+      "Directly_Visible": "A control console with chairs facing the switchboard.",
+      "From_Deck_Plan": "GA No. 3 deck: MACHINERY CONTROLL ROOM, frames 38–36",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT110",
+      "Name": "Steering gear (rudder stock and tiller)",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG051–IMG055 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 3 deck: STEERING GEAR COMPARTMENT, aft of frame 69)",
+        "SRC062"
+      ],
+      "Directly_Visible": "The rudder stock and tiller in the steering gear compartment, aft of frame 69 on the general arrangement.",
+      "From_Deck_Plan": "GA No. 3 deck: STEERING GEAR COMPARTMENT, aft of frame 69",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT111",
+      "Name": "Hydraulic rams and power units",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG051–IMG055 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 3 deck: STEERING GEAR COMPARTMENT, aft of frame 69)",
+        "SRC062"
+      ],
+      "Directly_Visible": "Hydraulic rams acting on the tiller and two cream-coloured power units behind mesh guards, as seen in the panoramas.",
+      "From_Deck_Plan": "GA No. 3 deck: STEERING GEAR COMPARTMENT, aft of frame 69",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT120",
+      "Name": "Junior rates' dining hall (inside)",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG074, IMG076 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 2 deck: JR. DINING HALL, port, frames ~37½–30)",
+        "SRC062"
+      ],
+      "Directly_Visible": "The junior rates' dining hall on the No. 2 deck, port side, frames about 37½ to 30 on the general arrangement (JR. DINING HALL).",
+      "From_Deck_Plan": "GA No. 2 deck: JR. DINING HALL, port, frames ~37½–30",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT121",
+      "Name": "Dining tables and benches",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG074, IMG076 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 2 deck: JR. DINING HALL, port, frames ~37½–30)",
+        "SRC062"
+      ],
+      "Directly_Visible": "A line of fixed tables with light-blue tops and benches on both sides, as seen in the panoramas.",
+      "From_Deck_Plan": "GA No. 2 deck: JR. DINING HALL, port, frames ~37½–30",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT122",
+      "Name": "Glass-fronted refrigerators",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG074, IMG076 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 2 deck: JR. DINING HALL, port, frames ~37½–30)",
+        "SRC062"
+      ],
+      "Directly_Visible": "Glass-fronted refrigerators along the ship's side.",
+      "From_Deck_Plan": "GA No. 2 deck: JR. DINING HALL, port, frames ~37½–30",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT130",
+      "Name": "Galley (inside)",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG095, IMG096 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 2 deck: GALLEY, starboard, frames ~37½–32)",
+        "SRC062"
+      ],
+      "Directly_Visible": "The galley on the No. 2 deck, starboard side, frames about 37½ to 32 on the general arrangement (GALLEY), across from the dining hall.",
+      "From_Deck_Plan": "GA No. 2 deck: GALLEY, starboard, frames ~37½–32",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT131",
+      "Name": "Cooking units, counters and extraction hood",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG095, IMG096 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 2 deck: GALLEY, starboard, frames ~37½–32)",
+        "SRC062"
+      ],
+      "Directly_Visible": "Stainless steel cooking units with grab rails, counters and an extraction hood, as seen in the panoramas.",
+      "From_Deck_Plan": "GA No. 2 deck: GALLEY, starboard, frames ~37½–32",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT140",
+      "Name": "Wardroom (inside)",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG081 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 2 deck: WARDROOM, frames ~22½–18½)",
+        "SRC062"
+      ],
+      "Directly_Visible": "The wardroom on the No. 2 deck, frames about 22½ to 18½ on the general arrangement (WARDROOM), with wood-panelled bulkheads.",
+      "From_Deck_Plan": "GA No. 2 deck: WARDROOM, frames ~22½–18½",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT141",
+      "Name": "Wardroom table and chairs",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG081 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 2 deck: WARDROOM, frames ~22½–18½)",
+        "SRC062"
+      ],
+      "Directly_Visible": "A long varnished table with high-backed dark chairs, as seen in the panoramas.",
+      "From_Deck_Plan": "GA No. 2 deck: WARDROOM, frames ~22½–18½",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT142",
+      "Name": "Sideboards",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG081 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 2 deck: WARDROOM, frames ~22½–18½)",
+        "SRC062"
+      ],
+      "Directly_Visible": "Wooden sideboard cabinets along the bulkhead.",
+      "From_Deck_Plan": "GA No. 2 deck: WARDROOM, frames ~22½–18½",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT150",
+      "Name": "Classroom (inside)",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG116 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 2 deck: CLASSROOM, frames ~66–61)",
+        "SRC062"
+      ],
+      "Directly_Visible": "The classroom on the No. 2 deck, frames about 66 to 61 on the general arrangement (CLASSROOM).",
+      "From_Deck_Plan": "GA No. 2 deck: CLASSROOM, frames ~66–61",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT151",
+      "Name": "Chairs and board (plain)",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG116 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 2 deck: CLASSROOM, frames ~66–61)",
+        "SRC062"
+      ],
+      "Directly_Visible": "Blue chairs and a board, as seen in the panoramas.",
+      "From_Deck_Plan": "GA No. 2 deck: CLASSROOM, frames ~66–61",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT160",
+      "Name": "Surau (inside)",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG075 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 2 deck: SURAU, port, frames ~31–28½)",
+        "SRC062"
+      ],
+      "Directly_Visible": "The surau (prayer room) on the No. 2 deck, port side, frames about 31 to 28½ on the general arrangement (SURAU): a timber floor and cabinets high on the bulkhead.",
+      "From_Deck_Plan": "GA No. 2 deck: SURAU, port, frames ~31–28½",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
+    },
+    {
+      "Component_ID": "EXT170",
+      "Name": "Library (inside)",
+      "Configuration": "later",
+      "Reference_Photos": [
+        "360° panoramas IMG086 (Dji 360 kdhangtuah, 26 Nov 2026)"
+      ],
+      "Source_Pages": [
+        "SRC061 (GA No. 2 deck: LIBRARY, port, frames ~18–15)",
+        "SRC062"
+      ],
+      "Directly_Visible": "The library on the No. 2 deck, port side, frames about 18 to 15 on the general arrangement (LIBRARY), with wood-panelled bulkheads.",
+      "From_Deck_Plan": "GA No. 2 deck: LIBRARY, port, frames ~18–15",
+      "Estimated_or_Inferred": "Room height, furniture sizes, numbers and spacing; the open side is a display choice.",
+      "Status": "Approximate Reconstruction"
     }
   ],
   "Photo_Index": [

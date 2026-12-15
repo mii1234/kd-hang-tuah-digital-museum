@@ -9,7 +9,8 @@
     "Source_IDs": [
       "SRC038",
       "SRC015",
-      "SRC016"
+      "SRC016",
+      "SRC061"
     ],
     "Units": "metres",
     "Default_Configuration": "later"
@@ -806,13 +807,15 @@
       "History": "",
       "Model_Accuracy": "Conceptual. Its forward boundary and height are estimates.",
       "Source_IDs": [
+        "SRC004",
         "SRC038",
-        "SRC004"
+        "SRC061"
       ],
       "Verification": "Verified",
       "Related_Space_ID": "CMP043",
       "Imagery": [],
-      "Model_Status": "Conceptual"
+      "Model_Status": "Conceptual",
+      "Inspect_Space": "machinery_control_room"
     },
     {
       "Component_ID": "EXT36",
@@ -854,13 +857,15 @@
       "History": "",
       "Model_Accuracy": "Conceptual. Shown as the compartment only; the steering machinery is not modelled.",
       "Source_IDs": [
+        "SRC004",
         "SRC038",
-        "SRC004"
+        "SRC061"
       ],
       "Verification": "Verified",
       "Related_Space_ID": "CMP046",
       "Imagery": [],
-      "Model_Status": "Conceptual"
+      "Model_Status": "Conceptual",
+      "Inspect_Space": "steering_gear"
     },
     {
       "Component_ID": "EXT38",
@@ -1736,6 +1741,448 @@
       "Imagery": [],
       "Space": "generator_room",
       "Marker": false
+    },
+    {
+      "Component_ID": "EXT100",
+      "Name": "Machinery control room (inside)",
+      "Name_MS": "Bilik Kawalan Jentera",
+      "Group": "Machinery control room (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "mcr_floor",
+        "mcr_lights"
+      ],
+      "Description": "The machinery control room on the No. 3 deck, between frames 38 and 36 on the general arrangement (MACHINERY CONTROLL ROOM), beside the engine spaces.",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. Floor and lights only; the room height follows the deck levels used elsewhere in the model.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "CMP043",
+      "Imagery": [],
+      "Space": "machinery_control_room"
+    },
+    {
+      "Component_ID": "EXT101",
+      "Name": "Switchboard panels (plain, unlabelled)",
+      "Name_MS": "",
+      "Group": "Machinery control room (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "mcr_switchboards",
+        "mcr_switchboard_plinth"
+      ],
+      "Description": "A long row of grey switchboard panels along one bulkhead, as seen in the panoramas.",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. Plain, unlabelled panels: no meter, switch or label is reproduced. Number and width of the panels are estimates.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "",
+      "Imagery": [],
+      "Space": "machinery_control_room"
+    },
+    {
+      "Component_ID": "EXT102",
+      "Name": "Control console (plain, unlabelled) and chairs",
+      "Name_MS": "",
+      "Group": "Machinery control room (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "mcr_console",
+        "mcr_chairs"
+      ],
+      "Description": "A control console with chairs facing the switchboard.",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. Plain, unlabelled console; its position and size are estimates.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "",
+      "Imagery": [],
+      "Space": "machinery_control_room"
+    },
+    {
+      "Component_ID": "EXT110",
+      "Name": "Steering gear (rudder stock and tiller)",
+      "Name_MS": "Jentera Kemudi",
+      "Group": "Steering gear compartment (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "sg_floor",
+        "sg_rudder_stock",
+        "sg_tiller",
+        "sg_lights"
+      ],
+      "Description": "The rudder stock and tiller in the steering gear compartment, aft of frame 69 on the general arrangement.",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. Simple forms; sizes are estimates.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "CMP046",
+      "Imagery": [],
+      "Space": "steering_gear"
+    },
+    {
+      "Component_ID": "EXT111",
+      "Name": "Hydraulic rams and power units",
+      "Name_MS": "",
+      "Group": "Steering gear compartment (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "sg_hydraulic_rams",
+        "sg_power_units",
+        "sg_mesh_guards"
+      ],
+      "Description": "Hydraulic rams acting on the tiller and two cream-coloured power units behind mesh guards, as seen in the panoramas.",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. Representative forms; the real arrangement of rams, pumps and pipework is not reproduced.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "",
+      "Imagery": [],
+      "Space": "steering_gear"
+    },
+    {
+      "Component_ID": "EXT120",
+      "Name": "Junior rates' dining hall (inside)",
+      "Name_MS": "Dewan Makan Laskar",
+      "Group": "Junior rates' dining hall (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "jr_floor",
+        "jr_walls",
+        "jr_overhead"
+      ],
+      "Description": "The junior rates' dining hall on the No. 2 deck, port side, frames about 37½ to 30 on the general arrangement (JR. DINING HALL).",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. Room size from the general arrangement; height and the inboard boundary are estimates. The inboard side is left open so the room can be seen.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "CMP020",
+      "Imagery": [],
+      "Space": "jr_dining_hall"
+    },
+    {
+      "Component_ID": "EXT121",
+      "Name": "Dining tables and benches",
+      "Name_MS": "",
+      "Group": "Junior rates' dining hall (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "jr_tables",
+        "jr_table_frames",
+        "jr_benches"
+      ],
+      "Description": "A line of fixed tables with light-blue tops and benches on both sides, as seen in the panoramas.",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. The number and spacing of the tables are estimates.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "",
+      "Imagery": [],
+      "Space": "jr_dining_hall"
+    },
+    {
+      "Component_ID": "EXT122",
+      "Name": "Glass-fronted refrigerators",
+      "Name_MS": "",
+      "Group": "Junior rates' dining hall (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "jr_refrigerators",
+        "jr_refrigerator_glass"
+      ],
+      "Description": "Glass-fronted refrigerators along the ship's side.",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. Plain shapes; number and size are estimates.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "",
+      "Imagery": [],
+      "Space": "jr_dining_hall"
+    },
+    {
+      "Component_ID": "EXT130",
+      "Name": "Galley (inside)",
+      "Name_MS": "Dapur Kapal",
+      "Group": "Galley (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "gl_floor",
+        "gl_walls",
+        "gl_lights"
+      ],
+      "Description": "The galley on the No. 2 deck, starboard side, frames about 37½ to 32 on the general arrangement (GALLEY), across from the dining hall.",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. Room size from the general arrangement; height and the inboard boundary are estimates.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "CMP019",
+      "Imagery": [],
+      "Space": "galley"
+    },
+    {
+      "Component_ID": "EXT131",
+      "Name": "Cooking units, counters and extraction hood",
+      "Name_MS": "",
+      "Group": "Galley (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "gl_cooking_units",
+        "gl_grab_rails",
+        "gl_counters",
+        "gl_hood"
+      ],
+      "Description": "Stainless steel cooking units with grab rails, counters and an extraction hood, as seen in the panoramas.",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. Representative stainless shapes; the real equipment and its layout are not reproduced.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "",
+      "Imagery": [],
+      "Space": "galley"
+    },
+    {
+      "Component_ID": "EXT140",
+      "Name": "Wardroom (inside)",
+      "Name_MS": "Wisma Pegawai",
+      "Group": "Wardroom (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "wr_floor",
+        "wr_walls",
+        "wr_lights"
+      ],
+      "Description": "The wardroom on the No. 2 deck, frames about 22½ to 18½ on the general arrangement (WARDROOM), with wood-panelled bulkheads.",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. Room size from the general arrangement; height is an estimate. The starboard side is left open so the room can be seen.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "CMP029",
+      "Imagery": [],
+      "Space": "wardroom"
+    },
+    {
+      "Component_ID": "EXT141",
+      "Name": "Wardroom table and chairs",
+      "Name_MS": "",
+      "Group": "Wardroom (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "wr_table",
+        "wr_chairs"
+      ],
+      "Description": "A long varnished table with high-backed dark chairs, as seen in the panoramas.",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. Table length and the number of chairs are estimates.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "",
+      "Imagery": [],
+      "Space": "wardroom"
+    },
+    {
+      "Component_ID": "EXT142",
+      "Name": "Sideboards",
+      "Name_MS": "",
+      "Group": "Wardroom (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "wr_sideboards"
+      ],
+      "Description": "Wooden sideboard cabinets along the bulkhead.",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. Simple shapes; sizes are estimates.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "",
+      "Imagery": [],
+      "Space": "wardroom"
+    },
+    {
+      "Component_ID": "EXT150",
+      "Name": "Classroom (inside)",
+      "Name_MS": "Bilik Kuliah",
+      "Group": "Classroom (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "cr_floor",
+        "cr_walls",
+        "cr_lights",
+        "cr_aircon",
+        "cr_pillar"
+      ],
+      "Description": "The classroom on the No. 2 deck, frames about 66 to 61 on the general arrangement (CLASSROOM).",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. Room size from the general arrangement; height is an estimate.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "CMP016",
+      "Imagery": [],
+      "Space": "classroom"
+    },
+    {
+      "Component_ID": "EXT151",
+      "Name": "Chairs and board (plain)",
+      "Name_MS": "",
+      "Group": "Classroom (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "cr_chairs",
+        "cr_board"
+      ],
+      "Description": "Blue chairs and a board, as seen in the panoramas.",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. The chairs are arranged in rows for clarity; the board is shown plain and blank.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "",
+      "Imagery": [],
+      "Space": "classroom"
+    },
+    {
+      "Component_ID": "EXT160",
+      "Name": "Surau (inside)",
+      "Name_MS": "Surau",
+      "Group": "Surau (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "su_floor",
+        "su_walls",
+        "su_cabinets",
+        "su_lights"
+      ],
+      "Description": "The surau (prayer room) on the No. 2 deck, port side, frames about 31 to 28½ on the general arrangement (SURAU): a timber floor and cabinets high on the bulkhead.",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. Room size from the general arrangement; height and fittings are estimates.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "CMP028",
+      "Imagery": [],
+      "Space": "surau"
+    },
+    {
+      "Component_ID": "EXT170",
+      "Name": "Library (inside)",
+      "Name_MS": "Perpustakaan",
+      "Group": "Library (inside)",
+      "Config": "later",
+      "Layer": "interior",
+      "Meshes": [
+        "lb_floor",
+        "lb_walls",
+        "lb_bookshelves",
+        "lb_cabinet",
+        "lb_seat",
+        "lb_lights"
+      ],
+      "Description": "The library on the No. 2 deck, port side, frames about 18 to 15 on the general arrangement (LIBRARY), with wood-panelled bulkheads.",
+      "Function": "",
+      "History": "",
+      "Model_Accuracy": "Approximate reconstruction from the 360° panoramas of 26 November 2026. Room size from the general arrangement; shelves and seat are representative.",
+      "Model_Status": "Approximate reconstruction",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ],
+      "Verification": "Verified",
+      "Related_Space_ID": "CMP021",
+      "Imagery": [],
+      "Space": "library"
     }
   ],
   "Spaces": [
@@ -1799,8 +2246,104 @@
         "SRC038",
         "SRC060"
       ]
+    },
+    {
+      "Space_ID": "machinery_control_room",
+      "Name": "Machinery control room",
+      "Name_MS": "Bilik Kawalan Jentera (MCR)",
+      "Component_ID": "EXT35",
+      "Note": "Machinery control room, on the No. 3 deck between frames 38 and 36 (general arrangement). Approximate reconstruction from the 2026 360° panoramas; switchboard and console are plain, unlabelled shapes.",
+      "Note_MS": "Bilik kawalan jentera, di geladak No. 3 antara gading 38 dan 36 (pelan susun atur am). Rekonstruksi anggaran daripada gambar 360° tahun 2026; papan suis dan konsol ialah bentuk ringkas tanpa label.",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ]
+    },
+    {
+      "Space_ID": "steering_gear",
+      "Name": "Steering gear compartment",
+      "Name_MS": "Bilik Jentera Kemudi",
+      "Component_ID": "EXT37",
+      "Note": "Steering gear compartment, aft of frame 69 (general arrangement). Approximate reconstruction from the 2026 360° panoramas; the hydraulic arrangement is representative.",
+      "Note_MS": "Bilik jentera kemudi, di belakang gading 69 (pelan susun atur am). Rekonstruksi anggaran daripada gambar 360° tahun 2026; susunan hidraulik hanya mewakili.",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ]
+    },
+    {
+      "Space_ID": "jr_dining_hall",
+      "Name": "Junior rates' dining hall",
+      "Name_MS": "Dewan Makan Laskar",
+      "Component_ID": "EXT120",
+      "Note": "Junior rates' dining hall, No. 2 deck, port side, frames about 37½ to 30 (general arrangement). Approximate reconstruction from the 2026 360° panoramas.",
+      "Note_MS": "Dewan makan laskar, geladak No. 2, sebelah kiri, gading kira-kira 37½ hingga 30 (pelan susun atur am). Rekonstruksi anggaran daripada gambar 360° tahun 2026.",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ]
+    },
+    {
+      "Space_ID": "galley",
+      "Name": "Galley",
+      "Name_MS": "Dapur Kapal",
+      "Component_ID": "EXT130",
+      "Note": "Galley, No. 2 deck, starboard side, frames about 37½ to 32 (general arrangement). Approximate reconstruction from the 2026 360° panoramas.",
+      "Note_MS": "Dapur kapal, geladak No. 2, sebelah kanan, gading kira-kira 37½ hingga 32 (pelan susun atur am). Rekonstruksi anggaran daripada gambar 360° tahun 2026.",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ]
+    },
+    {
+      "Space_ID": "wardroom",
+      "Name": "Wardroom",
+      "Name_MS": "Wisma Pegawai",
+      "Component_ID": "EXT140",
+      "Note": "Wardroom, No. 2 deck, frames about 22½ to 18½ (general arrangement). Approximate reconstruction from the 2026 360° panoramas.",
+      "Note_MS": "Wisma pegawai, geladak No. 2, gading kira-kira 22½ hingga 18½ (pelan susun atur am). Rekonstruksi anggaran daripada gambar 360° tahun 2026.",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ]
+    },
+    {
+      "Space_ID": "classroom",
+      "Name": "Classroom",
+      "Name_MS": "Bilik Kuliah",
+      "Component_ID": "EXT150",
+      "Note": "Classroom, No. 2 deck, frames about 66 to 61 (general arrangement). Approximate reconstruction from the 2026 360° panoramas.",
+      "Note_MS": "Bilik kuliah, geladak No. 2, gading kira-kira 66 hingga 61 (pelan susun atur am). Rekonstruksi anggaran daripada gambar 360° tahun 2026.",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ]
+    },
+    {
+      "Space_ID": "surau",
+      "Name": "Surau",
+      "Name_MS": "Surau",
+      "Component_ID": "EXT160",
+      "Note": "Surau, No. 2 deck, port side, frames about 31 to 28½ (general arrangement). Approximate reconstruction from the 2026 360° panoramas.",
+      "Note_MS": "Surau, geladak No. 2, sebelah kiri, gading kira-kira 31 hingga 28½ (pelan susun atur am). Rekonstruksi anggaran daripada gambar 360° tahun 2026.",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ]
+    },
+    {
+      "Space_ID": "library",
+      "Name": "Library",
+      "Name_MS": "Perpustakaan",
+      "Component_ID": "EXT170",
+      "Note": "Library, No. 2 deck, port side, frames about 18 to 15 (general arrangement). Approximate reconstruction from the 2026 360° panoramas.",
+      "Note_MS": "Perpustakaan, geladak No. 2, sebelah kiri, gading kira-kira 18 hingga 15 (pelan susun atur am). Rekonstruksi anggaran daripada gambar 360° tahun 2026.",
+      "Source_IDs": [
+        "SRC061",
+        "SRC062"
+      ]
     }
   ],
-  "Interior_Note": "Interiors are reconstructed from the deck plans and photographs taken on board in 2026. They show the later TLDM (present-day) arrangement, not the 1977 arrival, and are approximate: no label, screen content or control layout is reproduced.",
-  "Interior_Note_MS": "Ruang dalaman direkonstruksi daripada pelan geladak dan gambar yang diambil di atas kapal pada tahun 2026. Ia menunjukkan susunan TLDM kemudian (masa kini), bukan ketibaan 1977, dan ialah anggaran: tiada label, kandungan skrin atau susun atur kawalan dihasilkan semula."
+  "Interior_Note": "Interiors are reconstructed from the deck plans, the general arrangement and photographs and 360° panoramas taken on board in 2026. They show the later TLDM (present-day) arrangement, not the 1977 arrival, and are approximate: no label, screen content or control layout is reproduced.",
+  "Interior_Note_MS": "Ruang dalaman direkonstruksi daripada pelan geladak, pelan susun atur am, serta gambar biasa dan gambar 360° yang diambil di atas kapal pada tahun 2026. Ia menunjukkan susunan TLDM kemudian (masa kini), bukan ketibaan 1977, dan ialah anggaran: tiada label, kandungan skrin atau susun atur kawalan dihasilkan semula."
 }

@@ -1145,5 +1145,37 @@
     "Verification_Notes": "Used only to model visible forms (layout of furniture and equipment, shapes and colours). No face, name, label, screen content or control layout is reproduced. The photographs show the ship as she was in 2026 and do not date any earlier arrangement.",
     "Is_Placeholder": false,
     "Relied_On": true
+  },
+  {
+    "Source_ID": "SRC061",
+    "Source_Title": "KD Hang Tuah general arrangement (Boustead Naval Shipyard)",
+    "Author_or_Organisation": "Boustead Naval Shipyard Sdn Bhd",
+    "Source_Type": "Primary — technical drawing",
+    "Publication_Date": "",
+    "Source_URL": "",
+    "Document_Reference": "General arrangement drawing (A1), Boustead Naval Shipyard Sdn Bhd, for the Royal Malaysian Navy: profile and deck plans with frame numbers and room names. Held by the project; not reproduced.",
+    "Related_Event_IDs": [],
+    "Related_Location_IDs": [],
+    "Image_Credit": "",
+    "Rights_Status": "Drawing by Boustead Naval Shipyard Sdn Bhd. Not reproduced on this site; used only for frame positions and room names in the 3D model.",
+    "Verification_Notes": "Used for the frame positions and names of the rooms modelled in 3D Phase 4. The rooms and frames agree with the TLDM deck plans in the briefing (SRC038).",
+    "Is_Placeholder": false,
+    "Relied_On": true
+  },
+  {
+    "Source_ID": "SRC062",
+    "Source_Title": "360° panoramas of KD Hang Tuah (project photographs, 26 November 2026)",
+    "Author_or_Organisation": "Project site visit",
+    "Source_Type": "Primary — project photographs",
+    "Publication_Date": "2026-11-26",
+    "Source_URL": "",
+    "Document_Reference": "360° panoramas taken on board KD Hang Tuah on 26 November 2026 with a DJI Osmo 360 (145 panoramas). Held by the project; selected flat views are shown in Life Onboard.",
+    "Related_Event_IDs": [],
+    "Related_Location_IDs": [],
+    "Image_Credit": "",
+    "Rights_Status": "Project photographs. Selected flat views are published in Life Onboard; the 3D model contains no photograph.",
+    "Verification_Notes": "Used to model the visible forms of eight rooms (furniture, equipment, colours). Room identities were checked against the general arrangement. No label, screen or control layout is reproduced.",
+    "Is_Placeholder": false,
+    "Relied_On": true
   }
 ]

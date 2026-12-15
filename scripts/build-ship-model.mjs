@@ -70,6 +70,18 @@ const MATERIALS = {
   pipe_blue: [0.12, 0.34, 0.62, 0.2, 0.5],
   pipe_red: [0.68, 0.12, 0.10, 0.2, 0.5],
   pipe_green: [0.14, 0.40, 0.24, 0.2, 0.5],
+  // 3D Phase 4 interiors (plain colours read from the 360° panoramas of 26 Nov 2026; no image is used)
+  stainless: [0.74, 0.75, 0.76, 0.85, 0.3],
+  table_blue: [0.45, 0.66, 0.80, 0.05, 0.45],
+  bench_blue: [0.10, 0.17, 0.42, 0.0, 0.6],
+  varnish: [0.86, 0.55, 0.14, 0.1, 0.3],
+  leather_dark: [0.11, 0.08, 0.07, 0.0, 0.5],
+  panel_wood: [0.44, 0.24, 0.12, 0.05, 0.6],
+  floor_grey: [0.58, 0.59, 0.60, 0.1, 0.45],
+  switchboard_grey: [0.38, 0.41, 0.41, 0.3, 0.5],
+  chair_blue: [0.09, 0.20, 0.55, 0.0, 0.6],
+  hydraulic_cream: [0.86, 0.83, 0.74, 0.2, 0.5],
+  glass_front: [0.20, 0.32, 0.42, 0.5, 0.15],
 };
 const MAT_INDEX = Object.fromEntries(Object.keys(MATERIALS).map((k, i) => [k, i]));
 
@@ -943,6 +955,151 @@ const inside = (name, mat, geom, space) => add(name, mat, geom, 'interior', { la
   inside('gr_alternators', 'engine_cream', merge(...alt), S);
   inside('gr_base_frames', 'machinery_black', merge(...base, ...filt), S);
   inside('gr_light_fittings', 'light_fitting', merge(...[54.5, 57.0, 59.5].flatMap((x) => [-1.6, 1.6].map((z) => box(x - 0.6, x + 0.6, top - 0.1, top - 0.04, 0.07, z)))), S);
+}
+
+// ---- 3D Phase 4 interiors (APPROXIMATE RECONSTRUCTIONS) from the 360° panoramas taken on board on
+//      26 Nov 2026 (SRC062, project photographs) and the frame positions on the Boustead general arrangement
+//      (SRC061; the TLDM deck plans in SRC038 pp.29–30 show the same rooms). Room sizes, heights and the
+//      placing of furniture are estimates; switchboards, consoles and boards are plain, unlabelled shapes.
+//      One side of each room is left open so the room can be seen from outside.
+const roomTop = (xa, xb) => Math.min(sheer(xa), sheer(xb)) - 0.32;
+const hullIn = (x, y, inset = 0.15) => Math.max(0.3, halfAt(x, y) - inset);
+/** Floor and walls of a room between frames xa..xb (metres from the stern), z0..z1; open on side 'open'. */
+function roomShell(prefix, S, xa, xb, z0, z1, { y, top, floor = 'floor_grey', wall = 'room_wall', open = 'inboard' } = {}) {
+  const zc = (z0 + z1) / 2, hz = (z1 - z0) / 2;
+  inside(`${prefix}_floor`, floor, box(xa + 0.03, xb - 0.03, y - 0.03, y, hz - 0.03, zc), S);
+  const port = z0 < 0 && Math.abs(z0) > Math.abs(z1), walls = [plate([xa, z0], [xa, z1], y, top - y, 0.06), plate([xb, z0], [xb, z1], y, top - y, 0.06)];
+  const outerZ = port ? z0 : z1, innerZ = port ? z1 : z0;
+  if (open !== 'outboard') walls.push(plate([xa, outerZ], [xb, outerZ], y, top - y, 0.06));
+  if (open !== 'inboard') walls.push(plate([xa, innerZ], [xb, innerZ], y, top - y, 0.06));
+  inside(`${prefix}_walls`, wall, merge(...walls), S);
+}
+const lightsAlong = (xa, xb, z, top, n = 3) => merge(...Array.from({ length: n }, (_, k) => { const x = xa + ((k + 0.5) * (xb - xa)) / n; return box(x - 0.6, x + 0.6, top - 0.1, top - 0.04, 0.08, z); }));
+
+// Machinery control room, No. 3 deck, frames 38 to 36 (GA No. 3 deck: MACHINERY CONTROLL ROOM). The 360°
+// panoramas show a long row of grey switchboard panels along one bulkhead and a control console; the
+// panels are shown plain (no meters, switches or labels).
+{
+  const S = 'machinery_control_room', xa = FRAME_X(38), xb = FRAME_X(36), y = NO3 + 0.02, top = NO2 - 0.15;
+  const hz = Math.min(3.9, hullIn(51, y + 1) - 0.1);
+  inside('mcr_floor', 'floor_grey', box(xa + 0.05, xb - 0.05, y - 0.03, y, hz), S);
+  const panels = [], plinth = [];
+  for (let z = -hz + 0.5; z < hz - 0.4; z += 0.82) { panels.push(rbox(xb - 0.6, xb - 0.08, y + 0.1, y + 2.05, 0.39, 0.02, z + 0.4)); plinth.push(box(xb - 0.6, xb - 0.08, y, y + 0.1, 0.4, z + 0.4)); }
+  inside('mcr_switchboards', 'switchboard_grey', merge(...panels), S);
+  inside('mcr_switchboard_plinth', 'machinery_black', merge(...plinth), S);
+  const cx = xa + 0.9;
+  inside('mcr_console', 'console_grey', merge(profileBlock([[cx - 0.45, y], [cx + 0.45, y], [cx + 0.45, y + 0.8], [cx - 0.2, y + 1.15], [cx - 0.45, y + 1.15]], 1.6, 0)), S);
+  inside('mcr_chairs', 'chair_black', merge(chair(cx + 0.95, y, -0.8, -1), chair(cx + 0.95, y, 0.8, -1)), S);
+  inside('mcr_lights', 'light_fitting', lightsAlong(xa, xb, 0, top, 2), S);
+}
+
+// Steering gear compartment, No. 3 deck aft of frame 69 (GA: STEERING GEAR COMPARTMENT). Panoramas: a
+// rudder stock with a tiller, hydraulic rams and two cream power units behind mesh guards.
+{
+  const S = 'steering_gear', y = Math.max(-1.6, bottom(4) + 0.3) + 0.02, top = NO2 - 0.15, sx = 3.0;
+  inside('sg_floor', 'floor_plate', box(1.9, FRAME_X(69) - 0.1, y - 0.03, y, Math.min(3.5, hullIn(4.5, y) - 0.1), 0), S);
+  inside('sg_rudder_stock', 'machinery_black', merge(at(cyl(0.18, 0.18, 1.4, 16), sx, y + 0.7, 0), at(cyl(0.42, 0.42, 0.3, 20), sx, y + 1.0, 0)), S);
+  inside('sg_tiller', 'hydraulic_cream', box(sx, sx + 1.4, y + 0.85, y + 1.15, 0.22, 0), S);
+  inside('sg_hydraulic_rams', 'hydraulic_cream', merge(...[-1, 1].flatMap((s) => [
+    at(cyl(0.17, 0.17, 1.5, 14).rotateX(Math.PI / 2), sx + 1.3, y + 1.0, s * 1.0), at(cyl(0.07, 0.07, 0.8, 10).rotateX(Math.PI / 2), sx + 1.3, y + 1.0, s * 0.35),
+    box(sx + 1.1, sx + 1.5, y, y + 0.85, 0.25, s * 1.6)])), S);
+  inside('sg_power_units', 'hydraulic_cream', merge(...[-1, 1].flatMap((s) => [
+    box(5.2, 6.4, y, y + 0.6, 0.45, s * 1.3), at(new THREE.CylinderGeometry(0.28, 0.28, 0.7, 18).rotateZ(Math.PI / 2), 5.5, y + 0.95, s * 1.3),
+    at(new THREE.CylinderGeometry(0.2, 0.2, 0.5, 14).rotateZ(Math.PI / 2), 6.1, y + 0.9, s * 1.3)])), S);
+  inside('sg_mesh_guards', 'net', merge(...[-1, 1].map((s) => box(4.9, 6.7, y, y + 1.6, 0.02, s * 2.0))), S);
+  inside('sg_lights', 'light_fitting', lightsAlong(2.2, 6.8, 0, top, 2), S);
+}
+
+// Junior rates' dining hall, No. 2 deck, port side, frames about 37½ to 30 (GA: JR. DINING HALL). Panoramas:
+// a line of fixed tables with light-blue tops and benches down the room, and glass-fronted refrigerators
+// along the ship's side.
+{
+  const S = 'jr_dining_hall', xa = FRAME_X(37.5), xb = FRAME_X(30), y = NO2 + 0.02, top = roomTop(xa, xb);
+  const zo = -hullIn((xa + xb) / 2, y + 1, 0.25), zi = -1.3;
+  roomShell('jr', S, xa, xb, zo, zi, { y, top });
+  const tables = [], legs = [], benches = [], tz = (zo + zi) / 2 + 0.3;
+  for (let x = xa + 0.7; x + 1.9 < xb - 0.4; x += 2.3) {
+    tables.push(box(x, x + 1.9, y + 0.72, y + 0.76, 0.42, tz));
+    legs.push(...[x + 0.15, x + 1.75].map((lx) => box(lx - 0.03, lx + 0.03, y, y + 0.72, 0.35, tz)));
+    for (const s of [-1, 1]) benches.push(box(x + 0.05, x + 1.85, y + 0.42, y + 0.47, 0.17, tz + s * 0.72), box(x + 0.2, x + 1.7, y, y + 0.42, 0.04, tz + s * 0.72));
+  }
+  inside('jr_tables', 'table_blue', merge(...tables), S);
+  inside('jr_table_frames', 'pipe_red', merge(...legs), S);
+  inside('jr_benches', 'bench_blue', merge(...benches), S);
+  const fr = [], gl = [];
+  for (let x = xa + 2.5; x < xb - 0.9; x += 0.8) { fr.push(box(x, x + 0.75, y, y + 1.9, 0.33, zo + 0.4)); gl.push(box(x + 0.05, x + 0.7, y + 0.15, y + 1.8, 0.01, zo + 0.74)); }
+  inside('jr_refrigerators', 'stainless', merge(...fr), S);
+  inside('jr_refrigerator_glass', 'glass_front', merge(...gl), S);
+  inside('jr_overhead', 'room_wall', merge(box(xa + 0.1, xb - 0.1, top - 0.35, top - 0.05, 0.3, zo + 1.2), lightsAlong(xa, xb, tz, top, 4)), S);
+}
+
+// Galley, No. 2 deck, starboard side, frames about 37½ to 32 (GA: GALLEY). Panoramas: stainless steel
+// cooking units with grab rails in the middle of the room, stainless counters and an extraction hood.
+{
+  const S = 'galley', xa = FRAME_X(37.5), xb = FRAME_X(32), y = NO2 + 0.02, top = roomTop(xa, xb);
+  const zi = 1.4, zo = Math.min(4.8, hullIn((xa + xb) / 2, y + 1, 0.25));
+  roomShell('gl', S, xa, xb, zi, zo, { y, top, wall: 'stainless' });
+  const xm = (xa + xb) / 2, zm = (zi + zo) / 2;
+  inside('gl_cooking_units', 'stainless', merge(...[-0.6, 0.6].map((dx) => rbox(xm + dx - 0.55, xm + dx + 0.55, y, y + 0.9, 0.45, 0.04, zm))), S);
+  inside('gl_grab_rails', 'railing', merge(...[-0.6, 0.6].map((dx) => pipeX(xm + dx - 0.5, xm + dx + 0.5, y + 0.95, zm - 0.55, 0.02))), S);
+  inside('gl_counters', 'stainless', merge(box(xa + 0.1, xb - 0.1, y, y + 0.9, 0.32, zo - 0.38), box(xa + 0.1, xa + 0.75, y, y + 0.9, (zo - zi) / 2 - 0.1, zm)), S);
+  inside('gl_hood', 'stainless', box(xm - 1.3, xm + 1.3, top - 0.55, top - 0.1, 0.65, zm), S);
+  inside('gl_lights', 'light_fitting', lightsAlong(xa, xb, zm, top, 2), S);
+}
+
+// Wardroom, No. 2 deck, frames about 22½ to 18½ (GA: WARDROOM). Panoramas: a long varnished table with
+// high-backed dark chairs, wood-panelled bulkheads and sideboard cabinets.
+{
+  const S = 'wardroom', xa = FRAME_X(22.5), xb = FRAME_X(18.6), y = NO2 + 0.02, top = roomTop(xa, xb);
+  const zo = -Math.min(4.4, hullIn((xa + xb) / 2, y + 1, 0.25)), zi = 3.0;
+  roomShell('wr', S, xa, xb, zo, zi, { y, top, wall: 'panel_wood', floor: 'floor_dark' });
+  const tz = -1.0, tx0 = xa + 0.6, tx1 = xb - 0.6;
+  inside('wr_table', 'varnish', merge(box(tx0, tx1, y + 0.72, y + 0.77, 0.55, tz), ...[tx0 + 0.3, tx1 - 0.3].map((x) => box(x - 0.08, x + 0.08, y, y + 0.72, 0.35, tz))), S);
+  const ch = [];
+  for (let x = tx0 + 0.4; x < tx1 - 0.2; x += 0.72) for (const s of [-1, 1]) { const z = tz + s * 0.85; ch.push(box(x - 0.24, x + 0.24, y + 0.45, y + 0.52, 0.24, z), box(x - 0.24, x + 0.24, y + 0.52, y + 1.25, 0.04, z + s * 0.22), ...[-0.18, 0.18].map((dx) => box(x + dx - 0.02, x + dx + 0.02, y, y + 0.45, 0.02, z))); }
+  inside('wr_chairs', 'leather_dark', merge(...ch), S);
+  inside('wr_sideboards', 'panel_wood', merge(box(xa + 0.2, xb - 0.2, y, y + 0.9, 0.25, zo + 0.3), box(xa + 0.2, xb - 0.2, y + 0.9, y + 0.93, 0.27, zo + 0.3)), S);
+  // (the wood-panelled deckhead is not modelled, so the room can be seen from above)
+  inside('wr_lights', 'light_fitting', lightsAlong(tx0, tx1, tz, top - 0.06, 3), S);
+}
+
+// Classroom, No. 2 deck, frames about 66 to 61 (GA: CLASSROOM; the former Limbo mortar well). Panoramas:
+// an open room with blue chairs, a pillar and an air-conditioning unit; the board is shown blank.
+{
+  const S = 'classroom', xa = FRAME_X(66), xb = FRAME_X(61), y = NO2 + 0.02, top = roomTop(xa, xb);
+  const zo = -Math.min(3.0, hullIn((xa + xb) / 2, y + 1, 0.25)), zi = 1.9;
+  roomShell('cr', S, xa, xb, zo, zi, { y, top });
+  const ch = [];
+  for (let r = 0; r < 3; r++) for (let k = 0; k < 5; k++) { const x = xa + 1.6 + r * 1.2, z = zo + 0.7 + k * 0.85; ch.push(box(x - 0.22, x + 0.22, y + 0.44, y + 0.5, 0.22, z), box(x - 0.24, x - 0.2, y + 0.5, y + 1.0, 0.22, z), ...[-0.18, 0.18].flatMap((dx) => [-0.18, 0.18].map((dz) => box(x + dx - 0.015, x + dx + 0.015, y, y + 0.44, 0.015, z + dz)))); }
+  inside('cr_chairs', 'chair_blue', merge(...ch), S);
+  inside('cr_board', 'light_fitting', box(xa + 0.07, xa + 0.1, y + 0.9, y + 2.0, 1.1, (zo + zi) / 2), S);
+  inside('cr_pillar', 'railing', at(cyl(0.07, 0.07, top - y, 10), (xa + xb) / 2 + 0.8, (y + top) / 2, -0.4), S);
+  inside('cr_aircon', 'lagging', box(xb - 1.6, xb - 0.6, top - 0.45, top - 0.15, 0.12, zo + 0.15), S);
+  inside('cr_lights', 'light_fitting', lightsAlong(xa, xb, (zo + zi) / 2, top, 3), S);
+}
+
+// Surau, No. 2 deck, port side, frames about 31 to 28½ (GA: SURAU). Panoramas: a dark timber floor, plain
+// bulkheads and black cabinets high on the bulkhead.
+{
+  const S = 'surau', xa = FRAME_X(31), xb = FRAME_X(28.5), y = NO2 + 0.02, top = roomTop(xa, xb);
+  const zo = -Math.min(5.0, hullIn((xa + xb) / 2, y + 1, 0.25)), zi = -0.3;
+  roomShell('su', S, xa, xb, zo, zi, { y, top, floor: 'floor_slat' });
+  inside('su_cabinets', 'machinery_black', merge(box(xa + 0.2, xb - 0.2, top - 0.75, top - 0.15, 0.2, zo + 0.25), box(xa + 0.08, xa + 0.48, top - 0.75, top - 0.15, 1.0, (zo + zi) / 2)), S);
+  inside('su_lights', 'light_fitting', lightsAlong(xa, xb, (zo + zi) / 2, top, 2), S);
+}
+
+// Library, No. 2 deck, port side, frames about 18 to 15 (GA: LIBRARY). Panoramas: wood-panelled bulkheads,
+// a low cabinet with framed items above it, bookshelves and a seat.
+{
+  const S = 'library', xa = FRAME_X(17.9), xb = FRAME_X(15), y = NO2 + 0.02, top = roomTop(xa, xb);
+  const zo = -Math.min(5.1, hullIn((xa + xb) / 2, y + 1, 0.25)), zi = -0.6;
+  roomShell('lb', S, xa, xb, zo, zi, { y, top, wall: 'panel_wood', floor: 'floor_dark' });
+  const sh = [];
+  for (let k = 0; k < 4; k++) sh.push(box(xa + 0.3, xb - 0.3, y + 0.4 + k * 0.45, y + 0.43 + k * 0.45, 0.16, zo + 0.2));
+  inside('lb_bookshelves', 'wood', merge(box(xa + 0.3, xb - 0.3, y, y + 1.85, 0.02, zo + 0.05), ...sh, ...[xa + 0.3, (xa + xb) / 2, xb - 0.3].map((x) => box(x - 0.02, x + 0.02, y, y + 1.85, 0.17, zo + 0.2))), S);
+  inside('lb_cabinet', 'wood', box(xb - 0.5, xb - 0.1, y, y + 0.85, 0.9, (zo + zi) / 2), S);
+  inside('lb_seat', 'bench_blue', merge(box(xa + 0.15, xa + 0.65, y, y + 0.45, 0.8, (zo + zi) / 2 + 0.4), box(xa + 0.1, xa + 0.2, y + 0.45, y + 0.95, 0.8, (zo + zi) / 2 + 0.4)), S);
+  inside('lb_lights', 'light_fitting', lightsAlong(xa, xb, (zo + zi) / 2, top, 2), S);
 }
 
 // ---------------------------------------------------------------- GLB writer (indexed geometry)
