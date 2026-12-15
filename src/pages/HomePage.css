@@ -46,6 +46,14 @@
 .hero__secondary { color: var(--c-offwhite); border-color: rgba(234, 230, 220, 0.5); }
 .hero__photo { position: relative; }
 .hero__photo .imgframe__media { max-height: 62vh; }
+.hero__film video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.hero__film-toggle {
+  position: absolute; right: var(--s-4); bottom: var(--s-4);
+  display: grid; place-items: center; width: 38px; height: 38px;
+  border: 1px solid rgba(234, 230, 220, 0.5); border-radius: 50%;
+  background: rgba(7, 26, 43, 0.6); color: var(--c-offwhite); cursor: pointer;
+}
+.hero__film-toggle:hover, .hero__film-toggle:focus-visible { background: var(--c-brass); color: var(--c-ink); }
 .hero__coords {
   display: flex;
   flex-wrap: wrap;

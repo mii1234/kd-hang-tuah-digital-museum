@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { ArrowRight, Compass, ScrollText } from 'lucide-react';
+import { ArrowRight, Compass, Pause, Play, ScrollText } from 'lucide-react';
 import { useMuseum } from '../data/DataContext';
 import { useLang } from '../i18n/LanguageContext';
 import { useContent } from '../hooks/useContent';
@@ -13,6 +13,8 @@ import { RouteSketch } from '../features/map/RouteSketch';
 import { formatHistoricalDate } from '../utils/dates';
 import { formatPosition } from '../utils/geo';
 import { PageSources } from '../components/PageSources';
+import { useReducedMotion } from '../hooks/useReducedMotion';
+import { assetUrl } from '../utils/assets';
 import './HomePage.css';
 
 const KEY_CATEGORIES = ['Construction and Origins', 'Commissioning', 'Naval Service', 'Training', 'Decommissioning', 'Museum and Preservation'];
@@ -39,6 +41,15 @@ export function HomePage() {
   const legacyImage = data.gallery.find((g) => g.Category === 'Museum');
   const components = data.components.slice(0, 4);
   const coords = data.content.Home_Coordinates;
+  const reducedMotion = useReducedMotion();
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [videoPaused, setVideoPaused] = useState(false);
+  const showVideo = Boolean(data.ship.Hero_Video_URL) && !reducedMotion;
+  const toggleVideo = () => {
+    const v = videoRef.current;
+    if (!v) return;
+    if (v.paused) { void v.play(); setVideoPaused(false); } else { v.pause(); setVideoPaused(true); }
+  };
 
   return (
     <>
@@ -64,14 +75,35 @@ export function HomePage() {
           </div>
         </div>
         <div className="hero__photo">
-          <ImageFrame
-            src={data.ship.Hero_Image_URL}
-            alt={data.ship.Hero_Image_Caption || data.ship.Ship_Name}
-            caption={data.ship.Hero_Image_Caption}
-            ratio="21 / 8"
-            eager
-            tone="dark"
-          />
+          {showVideo ? (
+            <figure className="imgframe hero__film">
+              <div className="imgframe__media" style={{ aspectRatio: '21 / 8' }}>
+                <video
+                  ref={videoRef}
+                  src={assetUrl(data.ship.Hero_Video_URL)}
+                  poster={assetUrl(data.ship.Hero_Image_URL)}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="metadata"
+                  aria-label={data.ship.Hero_Image_Caption || data.ship.Ship_Name}
+                />
+                <button type="button" className="hero__film-toggle" onClick={toggleVideo} aria-label={videoPaused ? t('play') : t('pause')}>
+                  {videoPaused ? <Play size={16} aria-hidden="true" /> : <Pause size={16} aria-hidden="true" />}
+                </button>
+              </div>
+            </figure>
+          ) : (
+            <ImageFrame
+              src={data.ship.Hero_Image_URL}
+              alt={data.ship.Hero_Image_Caption || data.ship.Ship_Name}
+              caption={data.ship.Hero_Image_Caption}
+              ratio="21 / 8"
+              eager
+              tone="dark"
+            />
+          )}
           {coords && (
             <p className="hero__coords mono wrap">
               <span>{formatPosition(coords.Latitude, coords.Longitude)}</span>

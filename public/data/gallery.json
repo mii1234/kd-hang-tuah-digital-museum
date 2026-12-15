@@ -24,5 +24,77 @@
     "Credit": "",
     "Rights_Status": "Not yet supplied",
     "Is_Demo_Data": false
+  },
+  {
+    "Image_ID": "GAL003",
+    "Image_URL": "/images/ship/kd-hang-tuah-lumut-drone-side.jpg",
+    "Caption": "KD Hang Tuah (76) alongside at Lumut naval base, seen from the air, 26 November 2026",
+    "Category": "Museum",
+    "Date": "2026-11-26",
+    "Date_Precision": "day",
+    "Related_Event_IDs": [],
+    "Credit": "Project drone photograph",
+    "Rights_Status": "Project photograph",
+    "Is_Demo_Data": false
+  },
+  {
+    "Image_ID": "GAL004",
+    "Image_URL": "/images/ship/kd-hang-tuah-lumut-drone-bow.jpg",
+    "Caption": "KD Hang Tuah's bow at her berth, Lumut naval base, 26 November 2026",
+    "Category": "Ship",
+    "Date": "2026-11-26",
+    "Date_Precision": "day",
+    "Related_Event_IDs": [],
+    "Credit": "Project drone photograph",
+    "Rights_Status": "Project photograph",
+    "Is_Demo_Data": false
+  },
+  {
+    "Image_ID": "GAL005",
+    "Image_URL": "/images/ship/kd-hang-tuah-nameboard.jpg",
+    "Caption": "The ship's name board, HANG TUAH, photographed by drone on 26 November 2026",
+    "Category": "Ship",
+    "Date": "2026-11-26",
+    "Date_Precision": "day",
+    "Related_Event_IDs": [],
+    "Credit": "Project drone photograph",
+    "Rights_Status": "Project photograph",
+    "Is_Demo_Data": false
+  },
+  {
+    "Image_ID": "GAL006",
+    "Image_URL": "/images/ship/kd-hang-tuah-lumut-drone-profile.jpg",
+    "Caption": "KD Hang Tuah in profile at Lumut naval base, 26 November 2026",
+    "Category": "Ship",
+    "Date": "2026-11-26",
+    "Date_Precision": "day",
+    "Related_Event_IDs": [],
+    "Credit": "Project drone photograph",
+    "Rights_Status": "Project photograph",
+    "Is_Demo_Data": false
+  },
+  {
+    "Image_ID": "GAL007",
+    "Image_URL": "/images/ship/kd-hang-tuah-drone-overhead.jpg",
+    "Caption": "KD Hang Tuah seen from directly above, 26 November 2026",
+    "Category": "Ship",
+    "Date": "2026-11-26",
+    "Date_Precision": "day",
+    "Related_Event_IDs": [],
+    "Credit": "Project drone photograph",
+    "Rights_Status": "Project photograph",
+    "Is_Demo_Data": false
+  },
+  {
+    "Image_ID": "GAL008",
+    "Image_URL": "/images/ship/kd-hang-tuah-lumut-drone-berth.jpg",
+    "Caption": "KD Hang Tuah (left) at her berth among other ships at Lumut naval base, 26 November 2026",
+    "Category": "Museum",
+    "Date": "2026-11-26",
+    "Date_Precision": "day",
+    "Related_Event_IDs": [],
+    "Credit": "Project drone photograph",
+    "Rights_Status": "Project photograph",
+    "Is_Demo_Data": false
   }
 ]
