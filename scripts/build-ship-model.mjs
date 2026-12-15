@@ -82,6 +82,9 @@ const MATERIALS = {
   chair_blue: [0.09, 0.20, 0.55, 0.0, 0.6],
   hydraulic_cream: [0.86, 0.83, 0.74, 0.2, 0.5],
   glass_front: [0.20, 0.32, 0.42, 0.5, 0.15],
+  door_dark: [0.09, 0.07, 0.06, 0.1, 0.6],
+  deck_red: [0.70, 0.11, 0.09, 0.0, 0.8],
+  roof_white: [0.86, 0.86, 0.83, 0.0, 0.75],
 };
 const MAT_INDEX = Object.fromEntries(Object.keys(MATERIALS).map((k, i) => [k, i]));
 
@@ -402,7 +405,10 @@ const ROOF01 = 7.6, ROOF02 = 10.5, DECK03 = 12.7;
 const FRAME_X = (f) => 101.8 - 1.372 * f;   // frame 0 at the stem waterline; spacing derived from the plan
 // Training bridge on the 02 deck: frames 20 to about 16 on the 02 Signal Deck plan (p.32), about 5.6 m x 3.2 m;
 // the exhibition-board sketch (SRC058) reads 2000 (extended) + 3600 (existing length).
-const TB = { aft: 74.2, fwd: 79.8, half: 1.62, top: 12.95 };
+// Detail pass (Dec 2026, 360° panoramas IMG013 outside and IMG014 inside, drone photographs): the floor is
+// raised about 1.2 m above the 02 deck (the stairway rises from the after door to the floor), the roof is
+// about 3.4 m above the deck and the windows sit high in the walls. Heights are estimates from the panoramas.
+const TB = { aft: 74.2, fwd: 79.8, half: 1.62, top: ROOF02 + 3.4, floor: ROOF02 + 1.2, winBot: ROOF02 + 2.45, winTop: ROOF02 + 3.0 };
 // Former STD director position / ceremonial platform: octagonal enclosure forward of the training bridge (p.32).
 const OCT = { cx: 81.5, hx: 2.35, hz: 2.6, ch: 0.9 };
 
@@ -695,14 +701,108 @@ add('rudder', 'antifouling_red', merge(profileBlock([[5.6, -1.3], [7.9, -1.3], [
   // frames 20 to about 16). Three forward windows, two windows on each side, doors at the after end
   // (exhibition-board sketch SRC058; board front photograph; 2026 site-visit photographs SRC060).
   {
-    const roofLip = box(TB.aft - 0.05, TB.fwd + 0.05, TB.top - 0.06, TB.top + 0.02, TB.half + 0.05);
-    add('training_bridge', 'superstructure', merge(rbox(TB.aft, TB.fwd, ROOF02, TB.top, TB.half, 0.08), roofLip), 'later');
-    const w = [];
-    for (const zc of [-1.02, 0, 1.02]) w.push(rbox(TB.fwd - 0.02, TB.fwd + 0.03, 11.55, 12.45, 0.4, 0.04, zc));
-    for (const s of [-1, 1]) for (const [a, b] of [[2.14, 3.4], [4.03, 5.24]]) w.push(rbox(TB.aft + a, TB.aft + b, 11.6, 12.4, 0.025, 0.04, s * TB.half));
+    const a = TB.aft, f = TB.fwd, h = TB.half, WB = TB.winBot, WT = TB.winTop;
+    const roofLip = box(a - 0.05, f + 0.05, TB.top - 0.06, TB.top + 0.02, h + 0.05);
+    add('training_bridge', 'superstructure', merge(rbox(a, f, ROOF02, TB.top, h, 0.2), roofLip), 'later');
+    // windows: three forward, two on each side, two in the after end above the door (IMG013); raised frames
+    const w = [], fr = [], t = 0.05;
+    const frameFA = (xp, zc, hw) => merge(box(xp - 0.025, xp + 0.025, WT, WT + t, hw + t, zc), box(xp - 0.025, xp + 0.025, WB - t, WB, hw + t, zc),
+      box(xp - 0.025, xp + 0.025, WB, WT, t / 2, zc - hw - t / 2), box(xp - 0.025, xp + 0.025, WB, WT, t / 2, zc + hw + t / 2));
+    const frameS = (x0, x1, zp) => merge(box(x0 - t, x1 + t, WT, WT + t, 0.025, zp), box(x0 - t, x1 + t, WB - t, WB, 0.025, zp),
+      box(x0 - t, x0, WB, WT, 0.025, zp), box(x1, x1 + t, WB, WT, 0.025, zp));
+    for (const zc of [-1.0, 0, 1.0]) { w.push(box(f - 0.01, f + 0.03, WB, WT, 0.4, zc)); fr.push(frameFA(f + 0.03, zc, 0.4)); }
+    for (const zc of [-0.78, 0.78]) { w.push(box(a - 0.03, a + 0.01, WB, WT, 0.42, zc)); fr.push(frameFA(a - 0.03, zc, 0.42)); }
+    for (const s of [-1, 1]) for (const [x0, x1] of [[2.14, 3.4], [4.03, 5.24]]) {
+      w.push(box(a + x0, a + x1, WB, WT, 0.025, s * h)); fr.push(frameS(a + x0, a + x1, s * (h + 0.025)));
+    }
     add('training_bridge_windows', 'window', merge(...w), 'later', { noEdges: true });
-    // after end: a watertight door (with its frame) beside the stairway (sketch: 'watertight & sliding doors')
-    add('training_bridge_doors', 'gun_grey', merge(rbox(TB.aft - 0.06, TB.aft + 0.01, ROOF02 + 0.05, ROOF02 + 1.9, 0.42, 0.06, -0.92), box(TB.aft - 0.09, TB.aft - 0.05, ROOF02 + 0.9, ROOF02 + 1.0, 0.05, -0.6)), 'later');
+    // after door: a round-cornered watertight door in a raised frame, standing open against a small stand,
+    // with its porthole and the red-painted top seen in IMG013; the stairway inside rises to the floor
+    const rr = (wd, ht, r) => { const sh = new THREE.Shape(), x = -wd / 2, y = -ht / 2;
+      sh.moveTo(x + r, y); sh.lineTo(x + wd - r, y); sh.absarc(x + wd - r, y + r, r, -Math.PI / 2, 0); sh.lineTo(x + wd, y + ht - r);
+      sh.absarc(x + wd - r, y + ht - r, r, 0, Math.PI / 2); sh.lineTo(x + r, y + ht); sh.absarc(x + r, y + ht - r, r, Math.PI / 2, Math.PI);
+      sh.lineTo(x, y + r); sh.absarc(x + r, y + r, r, Math.PI, 1.5 * Math.PI); return sh; };
+    const plateX = (sh, depth, x, y, z) => { const g = new THREE.ExtrudeGeometry(sh, { depth, bevelEnabled: false, curveSegments: 6 }); g.translate(0, 0, -depth / 2); g.rotateY(Math.PI / 2); return at(g, x, y, z); };
+    const coaming = rr(0.9, 1.92, 0.4); coaming.holes.push(rr(0.72, 1.74, 0.33));
+    const dy = ROOF02 + 0.22 + 0.87;
+    fr.push(plateX(coaming, 0.08, a - 0.02, dy, 0));
+    for (const [yy, zz] of [[0.25, -0.46], [0.9, -0.46], [1.5, -0.46], [0.25, 0.46], [0.9, 0.46], [1.5, 0.46]]) fr.push(box(a - 0.1, a - 0.04, ROOF02 + yy, ROOF02 + yy + 0.05, 0.025, zz));
+    add('training_bridge_frames', 'railing', merge(...fr), 'later');
+    add('training_bridge_doorway', 'pennant_black', plateX(rr(0.72, 1.74, 0.33), 0.02, a - 0.005, dy, 0), 'later', { noEdges: true });
+    {
+      const alpha = 0.95, phi = -(Math.PI / 2 + alpha), hx = X(a - 0.08), hz = 0.47;
+      const place = (g) => { g.rotateY(phi); g.translate(hx, 0, hz); return g; };
+      const leafSh = rr(0.72, 1.72, 0.32);
+      const lg = new THREE.ExtrudeGeometry(leafSh, { depth: 0.09, bevelEnabled: false, curveSegments: 6 }); lg.translate(0.37, dy, -0.045);
+      const port = new THREE.TorusGeometry(0.11, 0.022, 6, 20); port.translate(0.42, dy + 0.5, 0.05);
+      const latch = new THREE.BoxGeometry(0.22, 0.12, 0.05); latch.translate(0.4, dy - 0.05, 0.06);
+      const stand = merge(bar([0.45, ROOF02, -0.2], [0.45, ROOF02 + 0.25, -0.2], 0.02), bar([0.45, ROOF02, 0.2], [0.45, ROOF02 + 0.25, 0.2], 0.02),
+        bar([0.45, ROOF02 + 0.25, -0.2], [0.45, ROOF02 + 0.25, 0.2], 0.02), bar([0.15, ROOF02 + 0.02, 0.2], [0.65, ROOF02 + 0.02, 0.2], 0.02), bar([0.15, ROOF02 + 0.02, -0.2], [0.65, ROOF02 + 0.02, -0.2], 0.02));
+      add('training_bridge_doors', 'gun_grey', place(merge(lg, port, latch, stand)), 'later');
+      const cap = new THREE.ExtrudeGeometry((() => { const sh = new THREE.Shape(); sh.moveTo(-0.36, 0.5); sh.lineTo(-0.36, 0.54); sh.absarc(-0.04, 0.54, 0.32, Math.PI, Math.PI / 2, true); sh.lineTo(0.04, 0.86); sh.absarc(0.04, 0.54, 0.32, Math.PI / 2, 0, true); sh.lineTo(0.36, 0.5); sh.closePath(); return sh; })(), { depth: 0.095, bevelEnabled: false, curveSegments: 6 });
+      cap.translate(0.37, dy, -0.0475);
+      add('training_bridge_door_paint', 'pipe_red', place(cap), 'later', { noEdges: true });
+      const glass = new THREE.CircleGeometry(0.1, 16); glass.translate(0.42, dy + 0.5, 0.048);
+      add('training_bridge_door_glass', 'glass_front', place(glass), 'later', { noEdges: true });
+    }
+    // fittings on the walls: a grab rail below the window band, grab handles beside the door, rainwater
+    // downpipes with goose-neck tops at the after corners, a small fold-down shelf to starboard of the door
+    const fit = [], gy = WB - 0.2, o = 0.07;
+    fit.push(bar([X(a - o), gy, -h + 0.25], [X(a - o), gy, h - 0.25], 0.02, 6));
+    for (const s of [-1, 1]) {
+      fit.push(bar([X(a + 0.25), gy, s * (h + o)], [X(f - 0.25), gy, s * (h + o)], 0.02, 6));
+      for (const x of [a + 0.3, a + 2.8, a + 5.3]) fit.push(bar([X(x), gy, s * h], [X(x), gy, s * (h + o)], 0.012));
+      fit.push(bar([X(a - 0.06), ROOF02 + 0.06, s * (h - 0.12)], [X(a - 0.06), TB.top - 0.22, s * (h - 0.12)], 0.04, 8),
+        bar([X(a - 0.06), TB.top - 0.22, s * (h - 0.12)], [X(a - 0.06), TB.top - 0.06, s * (h - 0.2)], 0.04, 8),
+        bar([X(a - 0.06), TB.top - 0.06, s * (h - 0.2)], [X(a + 0.08), TB.top - 0.02, s * (h - 0.2)], 0.04, 8));
+      fit.push(bar([X(a - 0.07), ROOF02 + 0.75, s * 0.56], [X(a - 0.07), ROOF02 + 1.45, s * 0.56], 0.016, 6));
+    }
+    fit.push(box(a - 0.42, a - 0.01, ROOF02 + 1.0, ROOF02 + 1.04, 0.26, 1.12), bar([X(a - 0.38), ROOF02 + 1.0, 1.12], [X(a - 0.01), ROOF02 + 0.7, 1.12], 0.015));
+    // roof: a light covering over most of it (drone photograph), plain steel with two small boxes at the after end
+    add('training_bridge_fittings', 'railing', merge(...fit), 'later');
+    add('training_bridge_roof', 'roof_white', box(a + 1.15, f - 0.05, TB.top + 0.02, TB.top + 0.05, h - 0.03), 'later');
+    add('training_bridge_roof_boxes', 'gun_grey', merge(rbox(a + 0.15, a + 0.75, TB.top, TB.top + 0.38, 0.24, 0.04, -0.95), rbox(a + 0.15, a + 0.75, TB.top, TB.top + 0.3, 0.24, 0.04, 0.95)), 'later');
+    // on the 02 deck beside it: two air-conditioning outdoor units on a frame inside a red deck marking (port),
+    // and a whip antenna by the port guardrail (IMG013 and drone photograph; positions approximate)
+    {
+      const zc = -2.75, units = [], fans = [], red = [];
+      for (const [x0, x1] of [[75.2, 76.0], [76.1, 76.9]]) {
+        units.push(box(x0, x1, ROOF02 + 0.12, ROOF02 + 0.74, 0.16, zc), box(x0 + 0.05, x1 - 0.05, ROOF02, ROOF02 + 0.12, 0.13, zc));
+        const fan = new THREE.CircleGeometry(0.22, 20); fans.push(at(fan, (x0 + x1) / 2 + 0.1, ROOF02 + 0.43, zc + 0.165));
+        fans.push(at(new THREE.TorusGeometry(0.22, 0.015, 4, 20), (x0 + x1) / 2 + 0.1, ROOF02 + 0.43, zc + 0.17));
+      }
+      const [rx0, rx1, rz0, rz1, ry] = [75.0, 77.1, zc - 0.35, zc + 0.4, ROOF02 + 0.006];
+      red.push(box(rx0, rx1, ry, ry + 0.004, 0.035, rz0), box(rx0, rx1, ry, ry + 0.004, 0.035, rz1), box(rx0 - 0.035, rx0 + 0.035, ry, ry + 0.004, (rz1 - rz0) / 2, (rz0 + rz1) / 2), box(rx1 - 0.035, rx1 + 0.035, ry, ry + 0.004, (rz1 - rz0) / 2, (rz0 + rz1) / 2));
+      add('deck02_ac_units', 'roof_white', merge(...units), 'later');
+      add('deck02_ac_fans', 'mast_black', merge(...fans), 'later', { noEdges: true });
+      add('deck02_marking_red', 'deck_red', merge(...red), 'later', { noEdges: true });
+      add('deck02_whip_antenna', 'railing', merge(box(76.0, 76.2, ROOF02, ROOF02 + 0.25, 0.1, -3.95), at(cyl(0.035, 0.012, 6.2, 8), 76.1, ROOF02 + 0.25 + 3.1, -3.95)), 'later');
+      add('deck02_whip_antenna_bands', 'mast_black', merge(...[1.6, 3.0, 4.4, 5.6].map((yy) => at(cyl(0.03, 0.03, 0.12, 8), 76.1, ROOF02 + yy, -3.95))), 'later', { noEdges: true });
+    }
+    // front of the 02 deck house, facing the training bridge (IMG013): a dark door with a round window on the
+    // centreline, a watertight door with raised panels to port, a small box cover to starboard, a red fire
+    // hydrant valve, a grab rail across the face
+    {
+      const xf = 69.6, ff = [], dk = [];
+      ff.push(plateX(coaming, 0.06, xf + 0.02, dy, 0), plateX(coaming, 0.06, xf + 0.02, dy, -1.25));
+      dk.push(plateX(rr(0.72, 1.74, 0.3), 0.05, xf + 0.03, dy, 0));
+      const wtd = [plateX(rr(0.72, 1.74, 0.3), 0.06, xf + 0.04, dy, -1.25)];
+      for (const k of [0, 1, 2, 3]) wtd.push(rbox(xf + 0.05, xf + 0.13, dy - 0.66 + k * 0.42, dy - 0.33 + k * 0.42, 0.3, 0.07, -1.25));
+      for (const [yy, zz] of [[0.3, -0.83], [1.0, -0.83], [1.7, -0.83], [0.3, -1.67], [1.0, -1.67], [1.7, -1.67]]) wtd.push(box(xf + 0.03, xf + 0.1, ROOF02 + yy, ROOF02 + yy + 0.05, 0.025, zz));
+      wtd.push(rbox(xf + 0.01, xf + 0.08, ROOF02 + 1.45, ROOF02 + 1.85, 0.28, 0.02, 1.15), box(xf + 0.08, xf + 0.11, ROOF02 + 1.62, ROOF02 + 1.68, 0.06, 1.15));
+      ff.push(bar([X(xf + o), ROOF02 + 0.95, -2.45], [X(xf + o), ROOF02 + 0.95, -1.75], 0.02, 6), bar([X(xf + o), ROOF02 + 0.95, 0.5], [X(xf + o), ROOF02 + 0.95, 2.45], 0.02, 6));
+      const pr = new THREE.TorusGeometry(0.11, 0.025, 6, 20); pr.rotateY(Math.PI / 2);
+      const glass = new THREE.CircleGeometry(0.1, 16); glass.rotateY(Math.PI / 2);
+      add('deckhouse02_front_frames', 'railing', merge(...ff), 'later');
+      add('deckhouse02_front_door', 'door_dark', merge(...dk), 'later');
+      add('deckhouse02_front_door_fittings', 'bronze', merge(at(pr, xf + 0.06, dy + 0.42, 0), box(xf + 0.05, xf + 0.1, dy - 0.12, dy - 0.08, 0.07, 0.2)), 'later', { noEdges: true });
+      add('deckhouse02_front_door_glass', 'glass_front', at(glass, xf + 0.065, dy + 0.42, 0), 'later', { noEdges: true });
+      add('deckhouse02_front_wt_door', 'gun_grey', merge(...wtd), 'later');
+      const hyd = [at(cyl(0.05, 0.05, 0.5, 10), xf + 0.15, ROOF02 + 0.25, -2.15), at(cyl(0.08, 0.08, 0.1, 10), xf + 0.15, ROOF02 + 0.05, -2.15),
+        at(cyl(0.065, 0.065, 0.14, 10), xf + 0.15, ROOF02 + 0.36, -2.15), ring(0.09, 0.015, xf + 0.15, ROOF02 + 0.55, -2.15),
+        at(cyl(0.035, 0.035, 0.14, 8).rotateZ(Math.PI / 2), xf + 0.24, ROOF02 + 0.3, -2.15)];
+      add('deckhouse02_front_hydrant', 'pipe_red', merge(...hyd), 'later');
+    }
     add('ceremonial_platform', 'superstructure', octagonBulwark(), 'later');
   }
   // Y gun: two Bofors 40 mm/L70 mountings, port and starboard, at about ±3.9 m from the centreline (01 Deck
@@ -826,7 +926,7 @@ const inside = (name, mat, geom, space) => add(name, mat, geom, 'interior', { la
 // the 2026 photographs: desks along both sides, chart table aft, compass binnacle on the centreline, chairs,
 // slatted floor, stairway entering from the after end, hatch in the deck head, plain display console.
 {
-  const S = 'training_bridge', y = ROOF02 + 0.02, zi = TB.half - 0.06;
+  const S = 'training_bridge', y = TB.floor + 0.02, zi = TB.half - 0.06;
   const stair = { x0: TB.aft + 0.15, x1: TB.aft + 1.35, hz: 0.39 };
   inside('tb_floor', 'floor_slat', slats(TB.aft + 0.06, TB.fwd - 0.06, -zi, zi, y, { pitch: 0.15, skip: (z) => (Math.abs(z) < stair.hz + 0.05 ? [stair.x0, stair.x1] : null) }), S);
   // chart table (sketch about 1800 long) on the port side aft, split A/C unit above it; desk and cabinet runs
@@ -842,9 +942,9 @@ const inside = (name, mat, geom, space) => add(name, mat, geom, 'interior', { la
   inside('tb_chairs', 'chair_black', merge(chair(77.4, y, 0.85, 1, 1.15), chair(76.5, y, -0.75, 1, 1.05)), S);
   inside('tb_display_console', 'console_grey', merge(rbox(TB.fwd - 0.72, TB.fwd - 0.2, y, y + 0.95, 0.27, 0.03, -zi + 0.27), rbox(TB.fwd - 0.74, TB.fwd - 0.4, y + 0.95, y + 1.45, 0.3, 0.04, -zi + 0.3)), S);
   inside('tb_display_screen', 'screen_dark', box(TB.fwd - 0.755, TB.fwd - 0.745, y + 1.02, y + 1.38, 0.24, -zi + 0.3), S);
-  // stairway from the after end, leading down to the deck below (its lower landing is not documented)
+  // stairway from the after door, rising to the raised floor (IMG013 through the door, IMG014 from inside)
   inside('tb_stairway', 'railing', merge(
-    ladder([X(stair.x1), y - 0.05, 0], [X(stair.x0), ROOF01 + 0.4, 0], 0.7),
+    ladder([X(stair.x1), y - 0.05, 0], [X(stair.x0 - 0.05), ROOF02 + 0.05, 0], 0.7),
     railing([[X(stair.x0), y, -stair.hz - 0.05], [X(stair.x1 + 0.1), y, -stair.hz - 0.05], [X(stair.x1 + 0.1), y, stair.hz + 0.05], [X(stair.x0), y, stair.hz + 0.05]], { height: 0.95, courses: 2, spacing: 0.6 }),
   ), S);
   inside('tb_deckhead_hatch', 'compass_grey', merge(ring(0.38, 0.04, TB.aft + 0.9, TB.top - 0.12, zi - 0.62), at(cyl(0.36, 0.36, 0.03, 18), TB.aft + 0.9, TB.top - 0.1, zi - 0.62)), S);

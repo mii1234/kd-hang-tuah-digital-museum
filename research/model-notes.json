@@ -303,5 +303,13 @@
     "Positions": "Frames read from the Boustead general arrangement (SRC061); frames agree with FRAME_X in the build script (wheelhouse frames 41–39, MCR 38–36).",
     "Discrepancy_For_Owner": "The GA labels frames 44–38 on the No. 3 deck 'MACHINERY ROOM'; the owner said on 10 Dec 2026 that the generator room is the GA machinery room beside the MCR. The Phase 3 model places the generator sets in a 'generator room' at frames 35½–30 (from SRC038 p.30). Not changed in Phase 4; needs the owner's decision.",
     "Not_Reproduced": "No photograph, label, meter, switch or screen; boards and panels are plain."
+  },
+  "Phase_4b_Training_Bridge_Detail": {
+    "Date": "2026-12-15",
+    "Request": "Owner: detail the training bridge so it looks real, following 360° panorama CAM_20261126115339_0413_D (IMG013).",
+    "Evidence": "IMG013 (outside, looking at the after end of the training bridge and the forward face of the 02 deck house); IMG014 D02_TRAINING-BRIDGE_1 (inside: stairway descending to the after door, two after windows); drone photographs (overhead roof covering, air-conditioning units in a red deck marking; bow view with three forward windows high in the wall).",
+    "Changes": "Roof raised from 12.95 m to 13.9 m (3.4 m above the 02 deck); interior floor raised to 11.7 m; stairway now rises from the after door at deck level instead of descending to the 01 deck; door moved to the centreline; two after windows added; window frames, grab rails, downpipes, shelf, open door on a stand, roof covering; 02 deck house front doors and hydrant; air-conditioning units and whip antenna.",
+    "Estimated": "Heights from panorama elevation angles assuming a door about 1.75 m tall; positions of deck fittings from bearings in IMG013 and the overhead drone photograph.",
+    "Not_Reproduced": "No sign, label or text; no photograph or texture in the model."
   }
 }

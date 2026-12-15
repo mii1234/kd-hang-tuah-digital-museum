@@ -240,7 +240,7 @@ test('Phase 3: main bridge on the 01 deck, training bridge one level above it on
   const br = meshInfo(g, 'bridge'), tb = meshInfo(g, 'training_bridge'), cp = meshInfo(g, 'ceremonial_platform'), sup = meshInfo(g, 'superstructure');
   assert.ok(Math.abs(br.min[1] - (ROOF01 - 0.12)) < 0.05 && br.max[1] < ROOF02 + 0.1, `main bridge spans the 01 deck level (${br.min[1].toFixed(2)}–${br.max[1].toFixed(2)} m)`);
   assert.ok(br.max[0] + MID > 83.9 && br.max[0] + MID < 84.6, 'main bridge front at the forward end of the 01 deck house');
-  assert.ok(Math.abs(tb.min[1] - ROOF02) < 0.06 && tb.max[1] < 13.1, `training bridge stands on the 02 deck (${tb.min[1].toFixed(2)} m)`);
+  assert.ok(Math.abs(tb.min[1] - ROOF02) < 0.06 && tb.max[1] < 14.0, `training bridge stands on the 02 deck (${tb.min[1].toFixed(2)} m)`);
   const len = tb.max[0] - tb.min[0], wid = tb.max[2] - tb.min[2];
   assert.ok(Math.abs(len - 5.6) < 0.25 && Math.abs(wid - 3.24) < 0.2, `training bridge about 5.6 m x 3.2 m (${len.toFixed(2)} x ${wid.toFixed(2)})`);
   const frame = (f) => 101.8 - 1.372 * f - MID;
