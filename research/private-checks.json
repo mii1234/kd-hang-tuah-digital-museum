@@ -1,5 +1,5 @@
 {
-  "_comment": "Research only (never built or served). Terms that must not appear in the public data: operational details of Op Fajar excluded by D-05 and v6.1 item 5. Kept in research/ so that tests/ does not itself list them; tests/verifiedFirst.test.mjs reads this file.",
+  "_comment": "Research only (never built or served). Terms that must not appear in the public data: operational details of Op Fajar excluded by D-05 and v6.1 item 5. Kept in research/ so that tests/ does not itself list them; tests/verifiedFirst.test.mjs reads this file. v7 (15 Dec 2026): the owner revised D-05 to publish the route and the ports of call (Salalah, Aden) and the courtesy call; those terms were removed from this list.",
   "Forbidden_In_Public_Data": [
     "PASKAL",
     "LIVERPOOL",
@@ -8,9 +8,6 @@
     "Gugus Tugas",
     "Fennec",
     "Eagle Stavanger",
-    "Sri Perak",
-    "Salalah",
-    "Governor of Aden",
-    "Gabenor Aden"
+    "Sri Perak"
   ]
 }

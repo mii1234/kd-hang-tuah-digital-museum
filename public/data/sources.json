@@ -742,14 +742,14 @@
     "Source_Type": "Primary — first-hand account by a TLDM officer on board",
     "Publication_Date": "2009",
     "Source_URL": "",
-    "Document_Reference": "Account, 16 pages. Pages cited: 2, 4, 5 and 16.",
+    "Document_Reference": "Account, 16 pages. Pages cited: 2, 4, 7, 15 and 16.",
     "Related_Event_IDs": [
       "EVT029"
     ],
     "Related_Location_IDs": [],
     "Image_Credit": "",
     "Rights_Status": "Supplied by the TLDM. Not published.",
-    "Verification_Notes": "First-hand account by a TLDM officer on board. Used for the general facts of the Op Fajar deployment, 4 February – 14 May 2009. Not published.",
+    "Verification_Notes": "First-hand account by a TLDM officer on board. Used for the Op Fajar deployment, 4 February – 14 May 2009: departure, the waters passed, the takeover off Salalah, the port call at Salalah, the crew ceremony off Salalah and the return. Not published.",
     "Is_Placeholder": false,
     "Relied_On": true
   },
@@ -1052,13 +1052,17 @@
     "Publication_Date": "2009",
     "Source_URL": "",
     "Document_Reference": "Undated clipping. Newspaper clipping held in the TLDM clippings album.",
-    "Related_Event_IDs": [],
-    "Related_Location_IDs": [],
+    "Related_Event_IDs": [
+      "EVT029"
+    ],
+    "Related_Location_IDs": [
+      "LOC026"
+    ],
     "Image_Credit": "",
     "Rights_Status": "Newspaper clipping held in the TLDM clippings album. Copyright belongs to the newspaper; the clipping is not reproduced on this site.",
-    "Verification_Notes": "Newspaper report from the 2009 deployment. Not relied on for any claim on this site.",
+    "Verification_Notes": "Newspaper report from the 2009 deployment. Used for the visit to Aden and the commanding officer's call on the Governor of Aden.",
     "Is_Placeholder": false,
-    "Relied_On": false
+    "Relied_On": true
   },
   {
     "Source_ID": "SRC056",

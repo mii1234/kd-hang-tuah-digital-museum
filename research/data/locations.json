@@ -1398,8 +1398,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Public_Status": "Withheld",
-    "Public_Note": "v6.1 item 5: port-call detail of Op Fajar; withheld from the public map. Evidence kept (SRC055).",
+    "Public_Status": "Published",
+    "Public_Note": "v7 (15 Dec 2026): port call of Op Fajar published under the revised D-05.",
     "Change_Log": [
       {
         "Version": "v6",
@@ -1445,9 +1445,57 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v7",
+        "Date": "2026-12-15",
+        "Field": "Public_Status",
+        "Before": "Withheld",
+        "After": "Published",
+        "Evidence": "owner instruction, 15 Dec 2026",
+        "Decision": "D-05 revised by the owner (15 Dec 2026): route and ports of call published; force composition, embarked teams, escorted ships and convoy points still withheld"
+      },
+      {
+        "Version": "v7",
+        "Date": "2026-12-15",
+        "Field": "Public_Note",
+        "Before": "v6.1 item 5: port-call detail of Op Fajar; withheld from the public map. Evidence kept (SRC055).",
+        "After": "v7 (15 Dec 2026): port call of Op Fajar published under the revised D-05.",
+        "Evidence": "owner instruction, 15 Dec 2026",
+        "Decision": "D-05 revised by the owner (15 Dec 2026): route and ports of call published; force composition, embarked teams, escorted ships and convoy points still withheld"
       }
     ],
     "Coordinate_Basis": "Approximate port position — not the ship's berth",
     "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+  },
+  {
+    "Location_ID": "LOC027",
+    "Location_Name": "Salalah",
+    "Location_Name_MS": "Salalah",
+    "Country": "Oman",
+    "Latitude": 16.94,
+    "Longitude": 54.0,
+    "Location_Type": "Port",
+    "Description": "Port in the Dhofar region of southern Oman. During Op Fajar in 2009 KD Hang Tuah took over the task off Salalah on 13 February, called at the port to replenish, and held her crew ceremony at anchor in its waters before the end of the deployment. Pin placed at an approximate port position; the ship's berth is not recorded.",
+    "Source_IDs": [
+      "SRC040"
+    ],
+    "Verification": "Verified",
+    "Is_Demo_Data": false,
+    "Coordinate_Basis": "Approximate port position — not the ship's berth",
+    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+    "Public_Status": "Published",
+    "Public_Note": "v7 (15 Dec 2026): added for the Op Fajar voyage under the revised D-05. Coordinates are an approximate port position chosen for the map.",
+    "Change_Log": [
+      {
+        "Version": "v7",
+        "Date": "2026-12-15",
+        "Field": "(record added)",
+        "Before": null,
+        "After": null,
+        "Evidence": "SRC040 pp.4, 7, 15",
+        "Decision": "D-05 revised by the owner (15 Dec 2026): route and ports of call published; force composition, embarked teams, escorted ships and convoy points still withheld"
+      }
+    ]
   }
 ]
