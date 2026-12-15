@@ -311,5 +311,24 @@
     "Changes": "Roof raised from 12.95 m to 13.9 m (3.4 m above the 02 deck); interior floor raised to 11.7 m; stairway now rises from the after door at deck level instead of descending to the 01 deck; door moved to the centreline; two after windows added; window frames, grab rails, downpipes, shelf, open door on a stand, roof covering; 02 deck house front doors and hydrant; air-conditioning units and whip antenna.",
     "Estimated": "Heights from panorama elevation angles assuming a door about 1.75 m tall; positions of deck fittings from bearings in IMG013 and the overhead drone photograph.",
     "Not_Reproduced": "No sign, label or text; no photograph or texture in the model."
+  },
+  "Phase_4c_Forward_Exterior": {
+    "Date": "2026-12-15",
+    "Request": "Owner: detail the exterior first using all the photographs; there are no ladders at the front; analyse the photographs first.",
+    "Evidence": "Bow drone photographs (DJI 0162 t011/t014, 0167 t001), side drone photograph (0164 t011), overhead drone photographs (0165 t003/t009), forecastle 360° panoramas G1_A-BOFORS_1–3, bridge-wing panoramas IMG029/IMG040, training-bridge panoramas IMG013/IMG014.",
+    "Changes": [
+      "Removed the two inclined ladders at the front of the superstructure (forecastle to 01 deck).",
+      "No. 1 deck house carried forward to about 84.2 m with rounded forward corners.",
+      "Bridge wings and front strip enclosed by a solid bulwark with rounded corners; awnings, lamps, compass repeaters, whips, lifebuoy, openings; sun visors; wing doors; window layout 3 front, 1 per chamfer, 2 per side.",
+      "57 mm turret reshaped: rounded front, flat sides, front slot, tube frames, oval hatch, pedestal in a low open ring.",
+      "Ceremonial platform: guardrail instead of solid bulwark (later configuration).",
+      "Training bridge lowered: roof about 3.0 m above the deck, floor 0.9 m, larger front windows, side windows in the forward half.",
+      "Jackstaff taller with an orange lamp; fire hydrants on the forecastle."
+    ],
+    "Open_Questions": [
+      "The overhead drone photograph suggests the training bridge, including its grey after section, is about 7 m long rather than the 5.6 m on the plan and exhibition sketch; not changed.",
+      "The 1977 arrangement of the wing bulwarks is not documented; the same outline is used in both configurations."
+    ],
+    "Not_Reproduced": "No crest, nameboard, sign, label or photograph in the model."
   }
 }
