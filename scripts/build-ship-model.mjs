@@ -85,6 +85,8 @@ const MATERIALS = {
   door_dark: [0.09, 0.07, 0.06, 0.1, 0.6],
   deck_red: [0.70, 0.11, 0.09, 0.0, 0.8],
   roof_white: [0.86, 0.86, 0.83, 0.0, 0.75],
+  lamp_orange: [0.95, 0.45, 0.10, 0.1, 0.4],
+  canvas: [0.90, 0.89, 0.85, 0.0, 0.9],
 };
 const MAT_INDEX = Object.fromEntries(Object.keys(MATERIALS).map((k, i) => [k, i]));
 
@@ -408,7 +410,9 @@ const FRAME_X = (f) => 101.8 - 1.372 * f;   // frame 0 at the stem waterline; sp
 // Detail pass (Dec 2026, 360° panoramas IMG013 outside and IMG014 inside, drone photographs): the floor is
 // raised about 1.2 m above the 02 deck (the stairway rises from the after door to the floor), the roof is
 // about 3.4 m above the deck and the windows sit high in the walls. Heights are estimates from the panoramas.
-const TB = { aft: 74.2, fwd: 79.8, half: 1.62, top: ROOF02 + 3.4, floor: ROOF02 + 1.2, winBot: ROOF02 + 2.45, winTop: ROOF02 + 3.0 };
+// Forward-exterior pass (Dec 2026): the bow-on drone photograph puts the roof nearer 3.0 m above the deck, with
+// 0.9 m-wide front windows high in the wall; the side drone photograph shows both side windows in the forward half.
+const TB = { aft: 74.2, fwd: 79.8, half: 1.62, top: ROOF02 + 3.0, floor: ROOF02 + 0.9, winBot: ROOF02 + 2.05, winTop: ROOF02 + 2.6 };
 // Former STD director position / ceremonial platform: octagonal enclosure forward of the training bridge (p.32).
 const OCT = { cx: 81.5, hx: 2.35, hz: 2.6, ch: 0.9 };
 
@@ -460,8 +464,14 @@ add('deck_forecastle', 'deck', deck(83.5, 103.5, 10));
   for (const s of [-1, 1]) fit.push(at(cyl(0.38, 0.3, 0.55, 14), 92.8, deckY(92.8, s * 0.9) + 0.27, s * 0.9));           // electric capstan (gypsies)
   for (const [x, inset] of [[85.0, 0.7], [93.6, 0.65]]) for (const s of [-1, 1]) { const z = s * (halfDeck(x) - inset); fit.push(at(cyl(0.14, 0.14, 0.45, 10), x - 0.25, deckY(x, z) + 0.22, z), at(cyl(0.14, 0.14, 0.45, 10), x + 0.25, deckY(x, z) + 0.22, z)); } // bollards
   for (const s of [-1, 1]) fit.push(at(cyl(0.32, 0.32, 0.12, 14), 98.6, deckY(98.6, s * 0.75) + 0.05, s * 0.75), at(cyl(0.16, 0.16, 0.1, 10), 95.0, deckY(95, s * 0.9) + 0.05, s * 0.9)); // hawse and deck pipes
-  fit.push(at(cyl(0.05, 0.035, 3.2, 8), 102.6, D(102.6) + 1.6, 0)); // jackstaff
+  // jackstaff (forward-exterior pass: much taller than first drawn, with an orange lamp at the top, 2026 bow drone
+  // photographs; height estimated)
+  fit.push(at(cyl(0.06, 0.03, 6.5, 8), 102.4, D(102.4) + 3.25, 0), at(cyl(0.11, 0.11, 0.25, 8), 102.4, D(102.4) + 0.12, 0));
   add('forecastle_fittings', 'gun_grey', merge(...fit));
+  add('forecastle_lamps_hydrants', 'pipe_red', merge(
+    ...[[89.9, 1.7], [89.9, -1.7], [84.9, -3.4]].map(([x, z]) => merge(at(cyl(0.05, 0.05, 0.45, 8), x, deckY(x, z) + 0.22, z), at(cyl(0.07, 0.07, 0.12, 8), x, deckY(x, z) + 0.3, z), ring(0.08, 0.014, x, deckY(x, z) + 0.47, z))),
+  ), 'later', { noEdges: true });
+  add('jackstaff_lamp', 'lamp_orange', at(cyl(0.11, 0.09, 0.28, 10), 102.4, D(102.4) + 6.6, 0), 'later', { noEdges: true });
   // Anchor viewing platforms, port and starboard near the bow, with guardrails.
   const plat = [], rails = [];
   for (const s of [-1, 1]) {
@@ -483,7 +493,7 @@ add('deck_forecastle', 'deck', deck(83.5, 103.5, 10));
 
 // --- Superstructure: deckhouse on No. 1 deck (outline from the deck plan p.28), levels from the profile.
 const DH = [ // [X from, X to, half-width] (deckhouse sides set in from the deck edge for the side passages)
-  [34.6, 39.5, 3.3], [39.5, 51.2, 2.7], [51.2, 58.0, 3.4], [58.0, 76.0, 4.55], [76.0, 83.5, 4.3],
+  [34.6, 39.5, 3.3], [39.5, 51.2, 2.7], [51.2, 58.0, 3.4], [58.0, 76.0, 4.55], [76.0, 82.6, 4.3],
 ];
 {
   const gs = DH.map(([a, b, w]) => rbox(a, b, D(a) - 0.05, ROOF01, w, 0.12));
@@ -498,6 +508,15 @@ const DH = [ // [X from, X to, half-width] (deckhouse sides set in from the deck
   gs.push(rbox(59.4, 69.6, ROOF02, DECK03, 2.7, 0.12));
   // funnel casing on the 01 roof
   gs.push(rbox(48.0, 57.9, ROOF01, 8.6, 2.6, 0.12));
+  // Forward end of the No. 1 deck house (forward-exterior pass): carried forward to about 84.2 m with large rounded
+  // corners, as in the 2026 bow drone photographs and the forecastle panoramas (G1 A-BOFORS); radius estimated.
+  {
+    const fx = 84.2, r = 1.2, hw = 4.3, y0 = D(83.4) - 0.05, sh = new THREE.Shape();
+    sh.moveTo(X(82.5), -hw); sh.lineTo(X(fx - r), -hw); sh.absarc(X(fx - r), -hw + r, r, -Math.PI / 2, 0); sh.lineTo(X(fx), hw - r);
+    sh.absarc(X(fx - r), hw - r, r, 0, Math.PI / 2); sh.lineTo(X(82.5), hw); sh.closePath();
+    const g = new THREE.ExtrudeGeometry(sh, { depth: ROOF01 - y0, bevelEnabled: false, curveSegments: 10 }); g.rotateX(Math.PI / 2); g.translate(0, ROOF01, 0);
+    gs.push(g);
+  }
   add('superstructure', 'superstructure', merge(...gs));
   // windows and doors (approximate layout)
   const win = [];
@@ -520,16 +539,41 @@ const BR = { aft: 78.5, side: 4.25, chamferBot: 81.6, frontBot: 83.45, frontTop:
   const top = [[BR.aft, -BR.side], [BR.chamferTop, -BR.side], [BR.frontTop, -BR.halfFront - 0.05], [BR.frontTop, BR.halfFront + 0.05], [BR.chamferTop, BR.side], [BR.aft, BR.side]];
   const body = prismLoft(bot, top, ROOF01, ROOF02);
   const roof = prismLoft(top.map(([x, z]) => [x + (x > BR.aft ? 0.12 : 0), z * 1.02]), top.map(([x, z]) => [x + (x > BR.aft ? 0.12 : 0), z * 1.02]), ROOF02 - 0.1, ROOF02 + 0.04);
-  const wings = [-1, 1].map((s) => box(79.6, 82.0, ROOF01 - 0.12, ROOF01, 0.82, s * 5.07));
-  add('bridge', 'superstructure', merge(body, roof, ...wings));
-  // Windows: three on the front face, two on each chamfer, two on each side (approximate layout).
-  const w = [];
+  // 01 deck forward of and beside the bridge (forward-exterior pass): bridge wings out to the ship's side, joined by
+  // a narrow strip across the front, with rounded forward corners (2026 drone photographs, bridge-wing panoramas).
+  const wingDeck = (() => { const sh = new THREE.Shape(), R = 1.3, W = 5.85, F = 84.2;
+    sh.moveTo(X(79.6), -W); sh.lineTo(X(F - R), -W); sh.absarc(X(F - R), -W + R, R, -Math.PI / 2, 0); sh.lineTo(X(F), W - R);
+    sh.absarc(X(F - R), W - R, R, 0, Math.PI / 2); sh.lineTo(X(79.6), W); sh.lineTo(X(79.6), -W);
+    const g = new THREE.ExtrudeGeometry(sh, { depth: 0.12, bevelEnabled: false, curveSegments: 10 }); g.rotateX(Math.PI / 2); g.translate(0, ROOF01, 0); return g; })();
+  add('bridge', 'superstructure', merge(body, roof, wingDeck));
+  // Windows (forward-exterior pass, 2026 drone photographs): three on the front face, one wide window on each
+  // chamfer, two in the forward part of each side; a sun visor over every window; a watertight door from each
+  // wing into the bridge with a round window and the red-painted top seen in the bridge-wing panoramas.
+  const w = [], vis = [], doors = [], red = [];
   const faces = loftFaces(bot, top, ROOF01, ROOF02);
-  const pane = (f, u0, u1) => w.push(facePatch(f, u0, u1, 0.42, 0.78, 0.03));
+  const visor = (f, u0, u1, v, depth = 0.3, drop = 0.12) => {
+    const P = (u, vv) => f.a.clone().lerp(f.b, u).lerp(f.d.clone().lerp(f.c, u), vv);
+    const n = f.b.clone().sub(f.a).cross(f.d.clone().sub(f.a)).normalize(); if (P(0.5, 0.5).sub(f.centre).dot(n) < 0) n.negate();
+    const a0 = P(u0, v), a1 = P(u1, v), b0 = a0.clone().addScaledVector(n, depth).add(new THREE.Vector3(0, -drop, 0)), b1 = a1.clone().addScaledVector(n, depth).add(new THREE.Vector3(0, -drop, 0));
+    const c0 = b0.clone().add(new THREE.Vector3(0, -0.1, 0)), c1 = b1.clone().add(new THREE.Vector3(0, -0.1, 0));
+    const q = [a0, a1, b1, b0, c0, c1].flatMap((p) => p.toArray());
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(q, 3)); g.setIndex([0, 1, 2, 0, 2, 3, 3, 2, 5, 3, 5, 4]); g.computeVertexNormals(); return g;
+  };
+  const pane = (f, u0, u1) => { w.push(facePatch(f, u0, u1, 0.5, 0.8, 0.03)); vis.push(visor(f, u0 - 0.01, u1 + 0.01, 0.86)); };
   [[0.06, 0.3], [0.38, 0.62], [0.7, 0.94]].forEach(([a, b]) => pane(faces[2], a, b));
-  for (const f of [faces[1], faces[3]]) [[0.1, 0.44], [0.56, 0.9]].forEach(([a, b]) => pane(f, a, b));
-  for (const f of [faces[0], faces[4]]) [[0.25, 0.47], [0.6, 0.82]].forEach(([a, b]) => pane(f, a, b));
+  for (const f of [faces[1], faces[3]]) pane(f, 0.14, 0.86);
+  for (const f of [faces[0], faces[4]]) {
+    const fw = f === faces[0] ? [[0.5, 0.7], [0.76, 0.96]] : [[0.04, 0.24], [0.3, 0.5]];
+    fw.forEach(([a, b]) => pane(f, a, b));
+    const [d0, d1] = f === faces[0] ? [0.08, 0.32] : [0.68, 0.92];
+    doors.push(facePatch(f, d0, d1, 0.06, 0.66, 0.05));
+    red.push(facePatch(f, d0 + (f === faces[0] ? 0.12 : 0), d1 - (f === faces[0] ? 0 : 0.12), 0.56, 0.66, 0.06));
+    w.push(facePatch(f, (d0 + d1) / 2 - 0.025, (d0 + d1) / 2 + 0.025, 0.46, 0.52, 0.06));
+  }
   add('bridge_windows', 'window', merge(...w), 'shared', { noEdges: true });
+  add('bridge_visors', 'gun_grey', merge(...vis), 'later', { noEdges: true });
+  add('bridge_wing_doors', 'gun_grey', merge(...doors), 'later', { noEdges: true });
+  add('bridge_wing_door_paint', 'pipe_red', merge(...red), 'later', { noEdges: true });
 }
 
 // --- Funnel: lofted elliptical sections, raked after edge, black top band; louvre band.
@@ -609,10 +653,61 @@ add('railing_01_deck', 'railing', merge(
     railing(rectPath(59.4, 69.6, DECK03, 2.6), { height: 0.95, courses: 2, spacing: 1.2, closed: true }), // 03 deck
   ), 'shared', { noEdges: true });
 }
-// Bridge wings on the 01 deck (p.31), port and starboard.
+// Bridge wings on the 01 deck (p.31), port and starboard. Forward-exterior pass (Dec 2026): the wings and the
+// strip in front of the bridge are enclosed by a solid bulwark with rounded forward corners (2026 bow drone
+// photographs; bridge-wing panoramas IMG029/IMG040), with a guardrail only across the after edge of each wing.
 add('railing_bridge', 'railing', merge(
-  ...[-1, 1].map((s) => railing([[X(79.6), ROOF01, s * 4.9], [X(79.6), ROOF01, s * 5.85], [X(82.0), ROOF01, s * 5.85], [X(82.0), ROOF01, s * 4.3]], { height: 1.0, spacing: 0.9 })),
+  ...[-1, 1].map((s) => railing([[X(79.6), ROOF01, s * 4.9], [X(79.6), ROOF01, s * 5.85]], { height: 1.0, spacing: 0.9 })),
 ), 'shared', { noEdges: true });
+{
+  const R = 1.3, W = 5.85, F = 84.2, H = 1.05, path = (s) => {
+    const pts = [[79.6, s * W], [F - R, s * W]];
+    for (let k = 1; k <= 8; k++) { const t = (k / 8) * Math.PI / 2; pts.push([F - R + R * Math.sin(t), s * (W - R + R * Math.cos(t))]); }
+    pts.push([F, 0]); return pts; };
+  const bw = [], cap = [], dark = [];
+  for (const s of [-1, 1]) {
+    const pts = path(s);
+    for (let i = 1; i < pts.length; i++) { bw.push(plate(pts[i - 1], pts[i], ROOF01, H, 0.07)); cap.push(bar([X(pts[i - 1][0]), ROOF01 + H, pts[i - 1][1]], [X(pts[i][0]), ROOF01 + H, pts[i][1]], 0.045, 6)); }
+    // rectangular opening in the rounded corner of each wing screen (2026 drone photographs)
+    const t = Math.PI / 4, m = [F - R + R * Math.sin(t), s * (W - R + R * Math.cos(t))], d = [Math.SQRT1_2 * 0.26, -s * Math.SQRT1_2 * 0.26], o = [Math.SQRT1_2 * 0.045, s * Math.SQRT1_2 * 0.045];
+    dark.push(plate([m[0] - d[0] + o[0], m[1] - d[1] + o[1]], [m[0] + d[0] + o[0], m[1] + d[1] + o[1]], ROOF01 + 0.5, 0.4, 0.02));
+  }
+  add('bridge_wing_bulwarks', 'superstructure', merge(...bw), 'shared');
+  add('bridge_wing_bulwark_capping', 'railing', merge(...cap), 'shared', { noEdges: true });
+  add('bridge_wing_openings', 'pennant_black', merge(...dark), 'later', { noEdges: true });
+  // short stanchions and a chain along the top of the bulwark in front of the bridge (bow drone photograph)
+  const ch = [];
+  for (let z = -3.6; z <= 3.61; z += 0.9) ch.push(bar([X(F), ROOF01 + H, z], [X(F), ROOF01 + H + 0.28, z], 0.018, 4));
+  ch.push(bar([X(F), ROOF01 + H + 0.24, -3.6], [X(F), ROOF01 + H + 0.24, 3.6], 0.012, 4));
+  // canvas awnings on arched tubes over each wing (bridge-wing panoramas; drone photographs)
+  const awn = [], tubes = [];
+  const z0 = 4.3, z1 = 5.8, rise = 0.35, c = (z1 - z0) / 2, r = (c * c + rise * rise) / (2 * rise), th = 2 * Math.asin(c / r), yb = ROOF01 + 2.25;
+  for (const s of [-1, 1]) {
+    const zc = s * (z0 + z1) / 2, yc = yb + rise - r;
+    const cv = new THREE.CylinderGeometry(r, r, 3.3, 14, 1, true, -th / 2, th); cv.rotateZ(Math.PI / 2); cv.rotateX(-Math.PI / 2);
+    // CylinderGeometry: theta measured around y from +z; after rotateZ the arc is centred on +y
+    awn.push(at(cv, 81.65, yc, zc));
+    for (const x of [80.0, 81.65, 83.3]) {
+      const arc = new THREE.TorusGeometry(r, 0.028, 4, 14, th); arc.rotateZ(Math.PI / 2 - th / 2); arc.rotateY(Math.PI / 2); tubes.push(at(arc, x, yc, zc));
+      tubes.push(bar([X(x), ROOF01 + H, s * z1], [X(x), yb, s * z1], 0.03, 6));
+    }
+    tubes.push(bar([X(80.0), yb, s * z1], [X(83.3), yb, s * z1], 0.025, 6));
+  }
+  add('bridge_wing_awnings', 'canvas', merge(...awn), 'later', { noEdges: true });
+  // signalling lamp and compass repeater on each wing; lifebuoy on the port wing; whip antenna at each wing
+  const lamps = [], rep = [], buoy = [], whips = [];
+  for (const s of [-1, 1]) {
+    const lamp = cyl(0.2, 0.2, 0.36, 14); lamp.rotateZ(Math.PI / 2);
+    lamps.push(at(lamp, 83.35, ROOF01 + H + 0.42, s * 5.25), at(cyl(0.04, 0.04, 0.3, 6), 83.35, ROOF01 + H + 0.15, s * 5.25));
+    rep.push(at(cyl(0.22, 0.28, 0.95, 14), 82.5, ROOF01 + 0.48, s * 5.05), at(cyl(0.34, 0.3, 0.2, 16), 82.5, ROOF01 + 1.05, s * 5.05));
+    whips.push(at(cyl(0.04, 0.012, 8.0, 6), 79.75, ROOF01 + 1.0 + 4.0, s * 5.7), at(cyl(0.08, 0.08, 0.3, 6), 79.75, ROOF01 + 0.9, s * 5.7));
+  }
+  const ring = new THREE.TorusGeometry(0.32, 0.07, 6, 18); buoy.push(at(ring, 80.7, ROOF01 + 0.55, -(W + 0.09)));
+  add('bridge_wing_fittings', 'railing', merge(...ch, ...tubes, ...whips), 'later', { noEdges: true });
+  add('bridge_wing_lamps', 'mast_black', merge(...lamps), 'later');
+  add('bridge_wing_compass_repeaters', 'compass_grey', merge(...rep), 'later');
+  add('bridge_wing_lifebuoy', 'roof_white', merge(...buoy), 'later');
+}
 // Y gun position on the 01 deck, aft (01 Deck plan p.31: two circular 40 mm positions near the ship's sides).
 // Platform extended outboard to carry the mountings at about ±3.9 m; mesh screens as in the 2022 and 2026
 // photographs (later configuration only: they are not recorded for 1977).
@@ -632,12 +727,11 @@ const YG = { x0: 32.4, x1: 37.4, half: 5.15, gunX: 35.4, gunZ: 3.9 };
   const pillars = [-1, 1].flatMap((s) => [YG.x0 + 0.3, YG.x1 - 0.6].map((x) => at(cyl(0.11, 0.11, ROOF01 - D(x), 8), x, (ROOF01 + D(x)) / 2, s * (YG.half - 0.35))));
   add('y_gun_deck', 'deck', merge(box(YG.x0, YG.x1, ROOF01 - 0.1, ROOF01 + 0.06, YG.half), ...pillars), 'shared', { noEdges: true });
 }
-// Ladders: inclined ladders at the front of the superstructure, port and starboard ('GELADAK HALUAN'
-// photograph); from the 01 deck up to the 02 deck at about frames 20 to 18½, port and starboard, outboard of
+// Ladders (forward-exterior pass, Dec 2026: the two inclined ladders formerly drawn at the front of the
+// superstructure were removed; the owner and the 2026 bow drone photographs show none there): from the 01 deck up to the 02 deck at about frames 20 to 18½, port and starboard, outboard of
 // the 02 deck edge (p.32 'LADDER'); and from the main deck to the 01 deck aft (estimate). Phase 2 also had two
 // ladders at the after end of the 02 deck; the 02 deck plan shows none there, so they were removed.
 add('ladders', 'railing', merge(
-  ladder([X(86.0), D(86) + 0.1, -3.6], [X(83.6), ROOF01, -3.6]), ladder([X(86.0), D(86) + 0.1, 3.6], [X(83.6), ROOF01, 3.6]),
   ladder([X(FRAME_X(20.6)), ROOF01, -4.58], [X(FRAME_X(18.6)), ROOF02, -4.58], 0.58), ladder([X(FRAME_X(20.6)), ROOF01, 4.58], [X(FRAME_X(18.6)), ROOF02, 4.58], 0.58),
   ...[-1, 1].map((s) => box(FRAME_X(18.6), FRAME_X(18.1), ROOF02 - 0.06, ROOF02, 0.32, s * 4.55)),
   ladder([X(YG.x0 - 2.3), D(YG.x0 - 2.3) + 0.1, -2.4], [X(YG.x0), ROOF01, -2.4], 0.6),
@@ -692,11 +786,38 @@ add('rudder', 'antifouling_red', merge(profileBlock([[5.6, -1.3], [7.9, -1.3], [
 // ---- Later TLDM configuration: Bofors 57 mm/L70, training bridge, two Bofors 40 mm/L70 at Y, later antennas,
 //      7.62 m RHIBs (from October 2001, SRC038 p.13) with boat cranes (SRC038 p.21 'CRANE', p.28 'FASSI CRANE').
 {
-  const y = deckY(87.3, 0);
-  add('gun_57mm_well', 'gun_grey', merge(at(cyl(1.85, 1.85, 0.85, 28, 1), 87.3, y + 0.42, 0)), 'later');
-  const turret = profileBlock([[85.7, y + 0.85], [88.6, y + 0.85], [89.5, y + 1.55], [89.1, y + 2.75], [86.2, y + 2.85], [85.6, y + 2.3]], 1.32);
-  add('gun_57mm', 'gun_grey', merge(turret, rbox(85.6, 87.0, y + 0.85, y + 2.5, 1.45, 0.18),
-    barrel(3.9, 0.075, 89.3, y + 1.8, 0, 0.03), at(cyl(0.11, 0.11, 0.45, 10).rotateZ(-Math.PI / 2), 93.0, y + 1.92, 0)), 'later');
+  // Bofors 57 mm/L70 (forward-exterior pass, Dec 2026, from the forecastle panoramas G1 A-BOFORS and the bow
+  // drone photographs): a smooth turret with a rounded front and flat sides, a vertical slot in the front from
+  // which the barrel projects, a frame of tubes on each side of the turret (function not stated in the sources),
+  // an oval side hatch with a small window, on a dark pedestal inside a low open ring. Proportions estimated.
+  const y = deckY(87.3, 0), gx = 87.3;
+  const ringP = [[1.76, 0], [1.84, 0], [1.84, 0.82], [1.76, 0.82]].map(([a, b]) => new THREE.Vector2(a, b));
+  add('gun_57mm_well', 'gun_grey', at(new THREE.LatheGeometry(ringP, 36), gx, y, 0), 'later');
+  {
+    const sh = new THREE.Shape(), hw = 1.12;
+    sh.moveTo(-1.35, -hw); sh.lineTo(0.35, -hw); sh.absellipse(0.35, 0, 1.0, hw, -Math.PI / 2, Math.PI / 2, false); sh.lineTo(-1.35, hw); sh.closePath();
+    const body = new THREE.ExtrudeGeometry(sh, { depth: 1.65, bevelEnabled: true, bevelThickness: 0.22, bevelSize: 0.2, bevelSegments: 4, curveSegments: 20 });
+    body.rotateX(Math.PI / 2); body.translate(X(gx), y + 2.85 - 0.22, 0);
+    const ped = merge(at(cyl(1.05, 0.85, 0.55, 24), gx, y + 0.28, 0), at(cyl(0.95, 0.95, 0.25, 24), gx, y + 0.68, 0));
+    add('gun_57mm', 'gun_grey', merge(body,
+      barrel(3.3, 0.07, gx + 1.45, y + 1.5, 0, 0.03), at(cyl(0.11, 0.11, 0.3, 10).rotateZ(-Math.PI / 2), gx + 1.6, y + 1.5, 0)), 'later');
+    add('gun_57mm_pedestal', 'compass_grey', ped, 'later');
+    add('gun_57mm_slot', 'pipe_green', box(gx + 1.5, gx + 1.58, y + 1.25, y + 2.55, 0.14, 0), 'later', { noEdges: true });
+    add('gun_57mm_muzzle_cover', 'pipe_red', at(cyl(0.1, 0.1, 0.1, 10).rotateZ(-Math.PI / 2), gx + 4.75, y + 1.6, 0), 'later', { noEdges: true });
+    // frames of tubes on each side, inclined upwards towards the muzzle
+    const racks = [];
+    for (const s2 of [-1, 1]) {
+      const z = s2 * (hw + 0.2 + 0.12), lean = 0.38;
+      for (let k = 0; k < 8; k++) { const yy = y + 1.35 + k * 0.1; racks.push(bar([X(gx - 0.75), yy, z], [X(gx + 0.55), yy + lean, z], 0.035, 8)); }
+      for (const [xa, ya] of [[gx - 0.72, y + 1.28], [gx + 0.52, y + 1.28 + 0.38]]) racks.push(bar([X(xa), ya, z], [X(xa), ya + 0.86, z], 0.025, 4), bar([X(xa), ya + 0.4, z], [X(xa), ya + 0.4, s2 * (hw + 0.2)], 0.02, 4));
+      racks.push(bar([X(gx - 0.72), y + 1.28, z], [X(gx + 0.52), y + 1.66, z], 0.02, 4), bar([X(gx - 0.72), y + 2.14, z], [X(gx + 0.52), y + 2.52, z], 0.02, 4));
+    }
+    add('gun_57mm_tube_frames', 'railing', merge(...racks), 'later', { noEdges: true });
+    const hatch = new THREE.ExtrudeGeometry((() => { const h = new THREE.Shape(); h.absellipse(0, 0, 0.3, 0.45, 0, Math.PI * 2); return h; })(), { depth: 0.05, bevelEnabled: false, curveSegments: 16 });
+    hatch.translate(X(gx - 0.85), y + 1.75, -(hw + 0.2) - 0.03);
+    add('gun_57mm_hatch', 'gun_grey', hatch, 'later');
+    add('gun_57mm_hatch_window', 'window', box(gx - 0.97, gx - 0.73, y + 1.75, y + 2.0, 0.01, -(hw + 0.2) - 0.045), 'later', { noEdges: true });
+  }
   // Training bridge (Phase 3): on the 02 deck, one level above the main bridge (02 Signal Deck plan p.32,
   // frames 20 to about 16). Three forward windows, two windows on each side, doors at the after end
   // (exhibition-board sketch SRC058; board front photograph; 2026 site-visit photographs SRC060).
@@ -710,9 +831,9 @@ add('rudder', 'antifouling_red', merge(profileBlock([[5.6, -1.3], [7.9, -1.3], [
       box(xp - 0.025, xp + 0.025, WB, WT, t / 2, zc - hw - t / 2), box(xp - 0.025, xp + 0.025, WB, WT, t / 2, zc + hw + t / 2));
     const frameS = (x0, x1, zp) => merge(box(x0 - t, x1 + t, WT, WT + t, 0.025, zp), box(x0 - t, x1 + t, WB - t, WB, 0.025, zp),
       box(x0 - t, x0, WB, WT, 0.025, zp), box(x1, x1 + t, WB, WT, 0.025, zp));
-    for (const zc of [-1.0, 0, 1.0]) { w.push(box(f - 0.01, f + 0.03, WB, WT, 0.4, zc)); fr.push(frameFA(f + 0.03, zc, 0.4)); }
-    for (const zc of [-0.78, 0.78]) { w.push(box(a - 0.03, a + 0.01, WB, WT, 0.42, zc)); fr.push(frameFA(a - 0.03, zc, 0.42)); }
-    for (const s of [-1, 1]) for (const [x0, x1] of [[2.14, 3.4], [4.03, 5.24]]) {
+    for (const zc of [-1.02, 0, 1.02]) { w.push(box(f - 0.01, f + 0.03, WB, WT, 0.45, zc)); fr.push(frameFA(f + 0.03, zc, 0.45)); }
+    for (const zc of [-0.84, 0.84]) { w.push(box(a - 0.03, a + 0.01, WB, WT, 0.36, zc)); fr.push(frameFA(a - 0.03, zc, 0.36)); }
+    for (const s of [-1, 1]) for (const [x0, x1] of [[3.5, 4.3], [4.5, 5.3]]) {
       w.push(box(a + x0, a + x1, WB, WT, 0.025, s * h)); fr.push(frameS(a + x0, a + x1, s * (h + 0.025)));
     }
     add('training_bridge_windows', 'window', merge(...w), 'later', { noEdges: true });
@@ -723,16 +844,16 @@ add('rudder', 'antifouling_red', merge(profileBlock([[5.6, -1.3], [7.9, -1.3], [
       sh.absarc(x + wd - r, y + ht - r, r, 0, Math.PI / 2); sh.lineTo(x + r, y + ht); sh.absarc(x + r, y + ht - r, r, Math.PI / 2, Math.PI);
       sh.lineTo(x, y + r); sh.absarc(x + r, y + r, r, Math.PI, 1.5 * Math.PI); return sh; };
     const plateX = (sh, depth, x, y, z) => { const g = new THREE.ExtrudeGeometry(sh, { depth, bevelEnabled: false, curveSegments: 6 }); g.translate(0, 0, -depth / 2); g.rotateY(Math.PI / 2); return at(g, x, y, z); };
-    const coaming = rr(0.9, 1.92, 0.4); coaming.holes.push(rr(0.72, 1.74, 0.33));
-    const dy = ROOF02 + 0.22 + 0.87;
+    const coaming = rr(0.9, 1.78, 0.4); coaming.holes.push(rr(0.72, 1.6, 0.33));
+    const dy = ROOF02 + 0.2 + 0.8;
     fr.push(plateX(coaming, 0.08, a - 0.02, dy, 0));
-    for (const [yy, zz] of [[0.25, -0.46], [0.9, -0.46], [1.5, -0.46], [0.25, 0.46], [0.9, 0.46], [1.5, 0.46]]) fr.push(box(a - 0.1, a - 0.04, ROOF02 + yy, ROOF02 + yy + 0.05, 0.025, zz));
+    for (const [yy, zz] of [[0.25, -0.46], [0.85, -0.46], [1.4, -0.46], [0.25, 0.46], [0.85, 0.46], [1.4, 0.46]]) fr.push(box(a - 0.1, a - 0.04, ROOF02 + yy, ROOF02 + yy + 0.05, 0.025, zz));
     add('training_bridge_frames', 'railing', merge(...fr), 'later');
-    add('training_bridge_doorway', 'pennant_black', plateX(rr(0.72, 1.74, 0.33), 0.02, a - 0.005, dy, 0), 'later', { noEdges: true });
+    add('training_bridge_doorway', 'pennant_black', plateX(rr(0.72, 1.6, 0.33), 0.02, a - 0.005, dy, 0), 'later', { noEdges: true });
     {
       const alpha = 0.95, phi = -(Math.PI / 2 + alpha), hx = X(a - 0.08), hz = 0.47;
       const place = (g) => { g.rotateY(phi); g.translate(hx, 0, hz); return g; };
-      const leafSh = rr(0.72, 1.72, 0.32);
+      const leafSh = rr(0.72, 1.6, 0.32);
       const lg = new THREE.ExtrudeGeometry(leafSh, { depth: 0.09, bevelEnabled: false, curveSegments: 6 }); lg.translate(0.37, dy, -0.045);
       const port = new THREE.TorusGeometry(0.11, 0.022, 6, 20); port.translate(0.42, dy + 0.5, 0.05);
       const latch = new THREE.BoxGeometry(0.22, 0.12, 0.05); latch.translate(0.4, dy - 0.05, 0.06);
@@ -803,7 +924,15 @@ add('rudder', 'antifouling_red', merge(profileBlock([[5.6, -1.3], [7.9, -1.3], [
         at(cyl(0.035, 0.035, 0.14, 8).rotateZ(Math.PI / 2), xf + 0.24, ROOF02 + 0.3, -2.15)];
       add('deckhouse02_front_hydrant', 'pipe_red', merge(...hyd), 'later');
     }
-    add('ceremonial_platform', 'superstructure', octagonBulwark(), 'later');
+    // Ceremonial platform (forward-exterior pass): the 2026 drone photographs show a guardrail, not a solid bulwark,
+    // round the octagonal outline on the bridge roof; low deck coaming kept along the outline.
+    {
+      const { cx, hx, hz, ch } = OCT, x0 = cx - hx, x1 = cx + hx;
+      const pts = [[x0, -hz + ch], [x0 + ch, -hz], [x1 - ch, -hz], [x1, -hz + ch], [x1, hz - ch], [x1 - ch, hz], [x0 + ch, hz], [x0, hz - ch]];
+      const co = []; for (let i = 1; i < pts.length; i++) co.push(plate(pts[i - 1], pts[i], ROOF02, 0.12, 0.06));
+      add('ceremonial_platform', 'superstructure', merge(...co), 'later');
+      add('ceremonial_platform_railing', 'railing', railing(pts.map(([x, z]) => [X(x), ROOF02 + 0.12, z]), { height: 0.95, courses: 2, spacing: 1.0 }), 'later', { noEdges: true });
+    }
   }
   // Y gun: two Bofors 40 mm/L70 mountings, port and starboard, at about ±3.9 m from the centreline (01 Deck
   // plan p.31, approximate). Shape from the 2026 photographs (SRC060) and the exhibition-board photograph

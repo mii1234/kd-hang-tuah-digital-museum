@@ -185,15 +185,22 @@
       "Config": "later",
       "Counterpart_ID": "EXT03",
       "Meshes": [
+        "gun_57mm_well",
         "gun_57mm",
-        "gun_57mm_well"
+        "gun_57mm_pedestal",
+        "gun_57mm_slot",
+        "gun_57mm_muzzle_cover",
+        "gun_57mm_tube_frames",
+        "gun_57mm_hatch",
+        "gun_57mm_hatch_window"
       ],
-      "Description": "The gun that replaced the twin 4-inch gun at the A position on the forecastle, in a raised circular well.",
+      "Description": "The gun that replaced the twin 4-inch gun at the A position on the forecastle. A smooth turret with a rounded front and flat sides, a vertical slot in the front from which the barrel projects, a frame of tubes on each side of the turret and an oval side hatch, on a dark pedestal inside a low open ring.",
       "Function": "",
       "History": "The TLDM briefing records the change but not its date. Its current-condition pages (2022) list the gun as not operational ('tidak beroperasi').",
-      "Model_Accuracy": "Approximate turret, well and barrel shapes, based on the TLDM briefing photographs (pp.21 and 26) and the No. 1 deck plan, which marks 'BOFORS 57MM MK I' at the A position.",
+      "Model_Accuracy": "Approximate reconstruction. Position from the No. 1 deck plan, which marks 'BOFORS 57MM MK I' at the A position; shape from the 2026 forecastle 360° panoramas and the bow drone photographs (forward-exterior pass, Dec 2026). Proportions are estimates; the function of the frames of tubes is not stated in the sources.",
       "Source_IDs": [
-        "SRC038"
+        "SRC038",
+        "SRC062"
       ],
       "Verification": "Verified",
       "Related_Space_ID": "CMP012",
@@ -209,17 +216,20 @@
       "Config": "shared",
       "Meshes": [
         "bridge",
-        "bridge_windows"
+        "bridge_windows",
+        "bridge_wing_bulwarks",
+        "bridge_wing_bulwark_capping"
       ],
-      "Description": "The ship's main bridge, from which she was conned and navigated: the enclosed bridge at the forward end of the 01 deck, with the chart room and nav cabin behind it and bridge wings on each side (TLDM 01 Deck plan, briefing p.31).",
+      "Description": "The ship's main bridge, from which she was conned and navigated: the enclosed bridge at the forward end of the 01 deck, with the chart room and nav cabin behind it and bridge wings on each side (TLDM 01 Deck plan, briefing p.31). The wings and a narrow strip across the front are enclosed by a solid bulwark with rounded forward corners.",
       "Function": "Conning and navigating the ship.",
       "History": "",
-      "Model_Accuracy": "Approximate reconstruction. Phase 3 correction: moved down one level onto the 01 deck, following the 01 Deck and 02 Signal Deck plans (pp.31–32); Phase 2 had it one level too high. Chamfered front and outward-leaning windows follow the plan and the bridge-front photographs; the number and size of the windows are simplified. The interior can be inspected.",
+      "Model_Accuracy": "Approximate reconstruction. Phase 3 correction: moved down one level onto the 01 deck, following the 01 Deck and 02 Signal Deck plans (pp.31–32); Phase 2 had it one level too high. Chamfered front and outward-leaning windows follow the plan and the bridge-front photographs; forward-exterior pass (Dec 2026): from the 2026 drone photographs, three front windows, one on each chamfer and two in the forward part of each side, and a solid bulwark round the wings in place of the earlier guardrail. Window sizes and the bulwark outline are estimates. The interior can be inspected.",
       "Source_IDs": [
         "SRC038",
         "SRC058",
         "SRC060",
-        "SRC004"
+        "SRC004",
+        "SRC062"
       ],
       "Verification": "Verified",
       "Related_Space_ID": "CMP001",
@@ -625,7 +635,7 @@
         "railing_foremast_platforms",
         "railing_anchor_platforms"
       ],
-      "Description": "Guardrails with stanchions and horizontal rails along the deck edges and around the upper decks, the bridge wings and the mast platforms, as seen in the TLDM photographs of the forecastle, the starboard passage and the quarterdeck (briefing, pp.25 and 26).",
+      "Description": "Guardrails with stanchions and horizontal rails along the deck edges and around the upper decks, the after edges of the bridge wings and the mast platforms, as seen in the TLDM photographs of the forecastle, the starboard passage and the quarterdeck (briefing, pp.25 and 26).",
       "Function": "Keeping people from falling overboard or off upper decks.",
       "History": "",
       "Model_Accuracy": "Approximate. The railings follow the modelled deck edges and levels; the stanchion spacing (about 1.6 m), the number of rails and the openings are conservative estimates. Each railing group is a separate part.",
@@ -648,10 +658,10 @@
       "Meshes": [
         "ladders"
       ],
-      "Description": "Inclined ladders: at the front of the superstructure from the forecastle to the 01 deck, from the 01 deck up to the 02 deck beside the training bridge (port and starboard), and aft to the Y gun position.",
+      "Description": "Inclined ladders from the 01 deck up to the 02 deck beside the training bridge (port and starboard) and aft to the Y gun position.",
       "Function": "Access between deck levels.",
       "History": "",
-      "Model_Accuracy": "Approximate reconstruction. The forward ladders follow the 2022 photograph; the 01-to-02 deck ladders follow the 02 Signal Deck plan (p.32, about frames 20 to 18½). Phase 3 removed two ladders at the after end of the 02 deck that the plan does not show. The aft ladder is an estimate.",
+      "Model_Accuracy": "Approximate reconstruction. The 01-to-02 deck ladders follow the 02 Signal Deck plan (p.32, about frames 20 to 18½). The two inclined ladders formerly drawn at the front of the superstructure were removed in Dec 2026: the owner and the 2026 bow drone photographs show none there. Phase 3 removed two ladders at the after end of the 02 deck that the plan does not show. The aft ladder is an estimate.",
       "Source_IDs": [
         "SRC038"
       ],
@@ -695,7 +705,7 @@
         "quarterdeck_fittings",
         "anchor_viewing_platforms"
       ],
-      "Description": "Deck fittings marked on the TLDM No. 1 deck plan (briefing, p.28): electric capstans forward and aft, bollards, hawse pipes and deck pipes, the anchor viewing platforms on both sides of the bow, the jackstaff, the vent intake house on the quarterdeck and the ensign staff.",
+      "Description": "Deck fittings marked on the TLDM No. 1 deck plan (briefing, p.28): electric capstans forward and aft, bollards, hawse pipes and deck pipes, the anchor viewing platforms on both sides of the bow, the jackstaff (taller than first drawn, from the 2026 bow drone photographs), the vent intake house on the quarterdeck and the ensign staff.",
       "Function": "Anchoring, mooring and towing.",
       "History": "",
       "Model_Accuracy": "Approximate. Positions along the ship follow the deck plan; the shapes and sizes are simplified estimates. Fairleads and the towing fittings are not modelled.",
@@ -929,16 +939,18 @@
       "Config": "later",
       "Layer": "exterior",
       "Meshes": [
-        "ceremonial_platform"
+        "ceremonial_platform",
+        "ceremonial_platform_railing"
       ],
-      "Description": "An open platform inside an octagonal enclosure on the 02 deck, forward of the training bridge, where the STD director stood (TLDM 02 Signal Deck plan, p.32).",
+      "Description": "An open platform on the bridge roof (02 deck), forward of the training bridge, where the STD director stood, with a guardrail round its octagonal outline (TLDM 02 Signal Deck plan, p.32; 2026 drone photographs).",
       "Function": "",
       "History": "",
-      "Model_Accuracy": "Approximate reconstruction. Octagonal bulwark drawn from the plan outline; its height is an estimate.",
+      "Model_Accuracy": "Approximate reconstruction. Octagonal outline from the plan. Forward-exterior pass (Dec 2026): a guardrail replaces the solid bulwark, as the 2026 drone photographs show; the solid bulwark is kept for the STD position in the 1977 configuration.",
       "Model_Status": "Approximate reconstruction",
       "Source_IDs": [
         "SRC038",
-        "SRC058"
+        "SRC058",
+        "SRC062"
       ],
       "Verification": "Verified",
       "Related_Space_ID": "",
@@ -2241,6 +2253,59 @@
       ],
       "Description": "On the port side of the 02 deck beside the training bridge: two air-conditioning outdoor units on a low frame inside a red deck marking, and a tall whip antenna by the guardrail, as seen in the 2026 360° panoramas and drone photographs.",
       "Model_Accuracy": "Approximate reconstruction. Positions read from the 2026 panoramas and the overhead drone photograph; sizes and the antenna height are estimates.",
+      "Source_IDs": [
+        "SRC062"
+      ]
+    },
+    {
+      "Group": "Superstructure",
+      "Config": "later",
+      "Layer": "exterior",
+      "Function": "",
+      "History": "",
+      "Model_Status": "Approximate reconstruction",
+      "Verification": "Verified",
+      "Related_Space_ID": "",
+      "Imagery": [],
+      "Name_MS": "",
+      "Component_ID": "EXT27",
+      "Name": "Bridge-wing fittings",
+      "Meshes": [
+        "bridge_visors",
+        "bridge_wing_doors",
+        "bridge_wing_door_paint",
+        "bridge_wing_openings",
+        "bridge_wing_awnings",
+        "bridge_wing_fittings",
+        "bridge_wing_lamps",
+        "bridge_wing_compass_repeaters",
+        "bridge_wing_lifebuoy"
+      ],
+      "Description": "Sun visors over the bridge windows; a watertight door with a round window from each wing into the bridge; canvas awnings on arched tubes over both wings; a signalling lamp and a compass repeater on each wing; a rectangular opening in the rounded corner of each wing screen; a lifebuoy on the port wing; a whip antenna at the after corner of each wing; a chain on short stanchions along the bulwark in front of the bridge.",
+      "Model_Accuracy": "Approximate reconstruction from the 2026 bridge-wing 360° panoramas and the bow and side drone photographs. Positions and sizes are estimates; no label or marking is reproduced. The lifebuoy was seen only on the port wing.",
+      "Source_IDs": [
+        "SRC062"
+      ]
+    },
+    {
+      "Group": "Deck fittings",
+      "Config": "later",
+      "Layer": "exterior",
+      "Function": "",
+      "History": "",
+      "Model_Status": "Approximate reconstruction",
+      "Verification": "Verified",
+      "Related_Space_ID": "",
+      "Imagery": [],
+      "Name_MS": "",
+      "Component_ID": "EXT28",
+      "Name": "Jackstaff lamp and fire hydrants (forecastle)",
+      "Meshes": [
+        "jackstaff_lamp",
+        "forecastle_lamps_hydrants"
+      ],
+      "Description": "An orange lamp at the top of the jackstaff, and red fire hydrant valves on the forecastle near the breakwater and beside the deck house, as seen in the 2026 drone photographs and forecastle 360° panoramas.",
+      "Model_Accuracy": "Approximate reconstruction; positions estimated from the 2026 photographs.",
       "Source_IDs": [
         "SRC062"
       ]
