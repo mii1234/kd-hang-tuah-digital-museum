@@ -117,7 +117,7 @@ test('Phase 2 (v6, v6.1): every change to the research register is logged — un
   for (const f of FILES) assert.deepEqual(undo(clone(res[f])), arc52[f], f);
   for (const f of FILES) {
     for (const r of Array.isArray(res[f]) ? res[f] : []) for (const c of r.Change_Log ?? []) {
-      assert.match(c.Version, /^(v6(\.[12])?|3d-p3|v7)$/); // v7: D-05 revised by the owner, 15 Dec 2026 // 3d-p3: sources added by the 3D Ship Explorer Phase 3 assert.ok(c.Evidence && c.Decision, `${f}: change without evidence or decision`);
+      assert.match(c.Version, /^(v6(\.[12])?|3d-p3|3d-p4|v7)$/); // v7: D-05 revised by the owner, 15 Dec 2026 // 3d-p3: sources added by the 3D Ship Explorer Phase 3 assert.ok(c.Evidence && c.Decision, `${f}: change without evidence or decision`);
     }
   }
 });
@@ -128,12 +128,16 @@ test('Phase 2: new sources start at SRC038, are not duplicates, and trace to a f
   assert.equal(new Set(ids).size, ids.length, 'no duplicate Source_ID');
   const titles = src.map((s) => s.Source_Title.toLowerCase());
   assert.equal(new Set(titles).size, titles.length, 'no duplicate source title');
-  const added = src.slice(arc52['sources.json'].length).filter((s) => !/3D Phase 3/.test(s.Phase1_Ref ?? ''));
+  const added = src.slice(arc52['sources.json'].length).filter((s) => !/3D Phase [34]/.test(s.Phase1_Ref ?? ''));
   assert.deepEqual(added.map((s) => s.Source_ID), Array.from({ length: 20 }, (_, i) => `SRC0${38 + i}`));
   // 3D Ship Explorer Phase 3: two exhibition boards and the site-visit photographs, added after SRC057
   const p3 = src.slice(arc52['sources.json'].length).filter((s) => /3D Phase 3/.test(s.Phase1_Ref ?? ''));
   assert.deepEqual(p3.map((s) => s.Source_ID), ['SRC058', 'SRC059', 'SRC060']);
   for (const s of p3) assert.match(s.Document_Reference, /gambar kdhangtuah\//, `${s.Source_ID}: file reference`);
+  // 3D Ship Explorer Phase 4: the general arrangement and the 360° panoramas
+  const p4 = src.slice(arc52['sources.json'].length).filter((s) => /3D Phase 4/.test(s.Phase1_Ref ?? ''));
+  assert.deepEqual(p4.map((s) => s.Source_ID), ['SRC061', 'SRC062']);
+  for (const s of p4) assert.match(s.Document_Reference, /gambar kdhangtuah\/|Dji 360 kdhangtuah\//, `${s.Source_ID}: file reference`);
   for (const s of added) assert.match(s.Document_Reference, /gambar kdhangtuah\//, `${s.Source_ID}: file reference`);
   assert.ok(added.every((s) => !/RESTRICTED|EQUIPMENT LIST|borang/i.test(JSON.stringify(s))), 'no restricted or personal file is a source');
 });

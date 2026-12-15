@@ -14,8 +14,8 @@ export type Display = 'exterior' | 'wireframe' | 'structural' | 'internal';
  */
 export type ComponentLayer = 'exterior' | 'structural' | 'internal' | 'interior';
 /** Spaces that can be inspected from the inside (Phase 3). */
-export type SpaceId = 'main_bridge' | 'training_bridge' | 'wheelhouse' | 'engine_room' | 'generator_room';
-export const SPACE_IDS: SpaceId[] = ['main_bridge', 'training_bridge', 'wheelhouse', 'engine_room', 'generator_room'];
+export type SpaceId = 'main_bridge' | 'training_bridge' | 'wheelhouse' | 'engine_room' | 'generator_room' | 'machinery_control_room' | 'steering_gear' | 'jr_dining_hall' | 'galley' | 'wardroom' | 'classroom' | 'surau' | 'library';
+export const SPACE_IDS: SpaceId[] = ['main_bridge', 'training_bridge', 'wheelhouse', 'engine_room', 'generator_room', 'machinery_control_room', 'steering_gear', 'jr_dining_hall', 'galley', 'wardroom', 'classroom', 'surau', 'library'];
 /** How the model of a part was made, as distinct from the record's Verification. */
 export type ModelStatus = 'Supported' | 'Approximate reconstruction' | 'Conceptual' | 'Pending verification';
 export type CameraView = 'three_quarter' | 'front' | 'rear' | 'side' | 'top';
@@ -217,6 +217,15 @@ export const SPACE_VIEWS: Record<SpaceId, { center: [number, number, number]; di
   wheelhouse: { center: [-3.4, 2.7, 0.3], dir: [-0.35, 0.55, -0.78], distance: 7.5 },
   engine_room: { center: [-15.6, -1.5, 0], dir: [-0.45, 0.6, -0.68], distance: 20 },
   generator_room: { center: [5.1, -1.7, 0], dir: [-0.4, 0.62, -0.7], distance: 16.5 },
+  // 3D Phase 4 (rooms from the 360° panoramas); rooms on one side are viewed from their open inboard side
+  machinery_control_room: { center: [-0.75, 0.4, 0], dir: [-0.5, 0.6, 0.62], distance: 8 },
+  steering_gear: { center: [-47.4, -0.4, 0], dir: [-0.6, 0.5, 0.62], distance: 9 },
+  jr_dining_hall: { center: [3.75, 2.8, -3.4], dir: [-0.25, 0.55, 0.8], distance: 10 },
+  galley: { center: [2.35, 2.8, 3.1], dir: [-0.25, 0.55, -0.8], distance: 7.5 },
+  wardroom: { center: [21.85, 2.9, -0.7], dir: [-0.25, 0.55, 0.8], distance: 9 },
+  classroom: { center: [-37.05, 2.8, -0.5], dir: [-0.25, 0.55, 0.8], distance: 9 },
+  surau: { center: [9.25, 2.8, -2.6], dir: [-0.25, 0.55, 0.8], distance: 6.5 },
+  library: { center: [27.5, 2.9, -2.8], dir: [-0.25, 0.55, 0.8], distance: 6.5 },
 };
 
 export const DIM_GEOMETRY = { HALF: 103.5 / 2, HALF_BEAM: 6.1, DRAUGHT: 4.9, BELOW: -7.0, PORT_OFF: -15, DRAUGHT_X: 57 } as const;

@@ -286,5 +286,22 @@
       "40 mm mountings moved from ±2.0 m to ±3.9 m; Y gun platform widened; mesh screens now later configuration only.",
       "Engine room no longer empty: approximate machinery added (the conceptual compartment remains in the Internal display)."
     ]
+  },
+  "Phase_4": {
+    "Date": "2026-12-15",
+    "Request": "Owner: add detail to the ship from the 360° panoramas (15 Dec 2026).",
+    "Added_Spaces": [
+      "machinery_control_room",
+      "steering_gear",
+      "jr_dining_hall",
+      "galley",
+      "wardroom",
+      "classroom",
+      "surau",
+      "library"
+    ],
+    "Positions": "Frames read from the Boustead general arrangement (SRC061); frames agree with FRAME_X in the build script (wheelhouse frames 41–39, MCR 38–36).",
+    "Discrepancy_For_Owner": "The GA labels frames 44–38 on the No. 3 deck 'MACHINERY ROOM'; the owner said on 10 Dec 2026 that the generator room is the GA machinery room beside the MCR. The Phase 3 model places the generator sets in a 'generator room' at frames 35½–30 (from SRC038 p.30). Not changed in Phase 4; needs the owner's decision.",
+    "Not_Reproduced": "No photograph, label, meter, switch or screen; boards and panels are plain."
   }
 }
