@@ -26,3 +26,4 @@ Change_Log with Version "v7"; `research/private-checks.json` no longer lists Sal
 
 - Life Onboard names: the owner chose the familiar names written on the deck floor plans (e.g. Seaman Mess, Stor Bosun, J.R Dining Hall, S.R Club & Mess) for both English and Bahasa Melayu. Each change is in the record's Change_Log.
 - CMP011 Stbd Boat Deck: photograph from the coffee-table book draft (fig. 3.7), approved by the owner.
+- Owner, 16 Dec 2026: chart room (CMP015) and two Bofors A gun photographs (CMP012) from the owner; the Machinery Room (CMP042) is the engine room, so it shows engine-room photographs; Life Onboard cards and the photo viewer slide between several photographs.

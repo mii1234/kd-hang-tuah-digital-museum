@@ -519,10 +519,12 @@
     "Description": "Forward deck carrying the forward gun position, conventionally called 'A'. Recorded on site as 'galadak Haluan (A gun)'.",
     "Ship_Section": "Deck 1",
     "Image_URLs": [
-      "/images/components/deck-1-forecastle-a-gun-1.jpg"
+      "/images/components/deck-1-forecastle-a-gun-1.jpg",
+      "/images/components/deck-1-forecastle-a-gun-2.jpg",
+      "/images/components/deck-1-forecastle-a-gun-3.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026 (photograph 1); owner's photographs, 16 Dec 2026 (photographs 2 and 3)",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -563,6 +565,30 @@
         "After": "Geladak Haluan (A Gun)",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Image_URLs",
+        "Before": [
+          "/images/components/deck-1-forecastle-a-gun-1.jpg"
+        ],
+        "After": [
+          "/images/components/deck-1-forecastle-a-gun-1.jpg",
+          "/images/components/deck-1-forecastle-a-gun-2.jpg",
+          "/images/components/deck-1-forecastle-a-gun-3.jpg"
+        ],
+        "Evidence": "Owner's photographs of the Bofors A gun and the forecastle",
+        "Decision": "Owner, 16 Dec 2026: add two photographs"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Photo_Credit",
+        "Before": "",
+        "After": "Project photograph, 360° survey on board, 26 Nov 2026 (photograph 1); owner's photographs, 16 Dec 2026 (photographs 2 and 3)",
+        "Evidence": "Owner's photographs",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -687,7 +713,7 @@
       "/images/components/deck-2-chart-room-1.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": "Owner's photograph, sent 16 Dec 2026",
     "Source_IDs": [
       "SRC004"
     ],
@@ -704,6 +730,15 @@
         "After": "Bilik Peta",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Photo_Credit",
+        "Before": "",
+        "After": "Owner's photograph, sent 16 Dec 2026",
+        "Evidence": "Owner's photograph of the chart room ('bilik peta')",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -1863,10 +1898,11 @@
     "Description": "Main propulsion machinery space. From 1997 it housed the two Wärtsilä 12SW28 main engines. Recorded on site as 'Engine Room'.",
     "Ship_Section": "Deck 3",
     "Image_URLs": [
-      "/images/components/deck-3-engine-room-1.jpg"
+      "/images/components/deck-3-engine-room-1.jpg",
+      "/images/components/deck-3-machinery-room-1.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": "Photograph 2: from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.31)",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -1907,6 +1943,29 @@
         "After": "Engine Room",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Image_URLs",
+        "Before": [
+          "/images/components/deck-3-engine-room-1.jpg"
+        ],
+        "After": [
+          "/images/components/deck-3-engine-room-1.jpg",
+          "/images/components/deck-3-machinery-room-1.jpg"
+        ],
+        "Evidence": "Coffee-table book draft fig. 3.31 (engine room)",
+        "Decision": "Owner, 16 Dec 2026: second engine-room photograph"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Photo_Credit",
+        "Before": "",
+        "After": "Photograph 2: from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.31)",
+        "Evidence": "Coffee-table book draft fig. 3.31",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -2025,13 +2084,14 @@
     "Component_Name": "Machinery Room",
     "Component_Name_MS": "Machinery Room",
     "Category": "Engine and Machinery",
-    "Description": "Auxiliary machinery space. Recorded on site as 'Machinery Room'.",
+    "Description": "Auxiliary machinery space. Recorded on site as 'Machinery Room'. The owner confirmed on 16 Dec 2026 that it is the engine room.",
     "Ship_Section": "Deck 3",
     "Image_URLs": [
-      "/images/components/deck-3-machinery-room-1.jpg"
+      "/images/components/deck-3-machinery-room-1.jpg",
+      "/images/components/deck-3-engine-room-1.jpeg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": "Photograph from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.31) (photograph 1); on-board photograph also shown under Engine Room (photograph 2)",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -2072,6 +2132,38 @@
         "After": "Machinery Room",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Description",
+        "Before": "Auxiliary machinery space. Recorded on site as 'Machinery Room'.",
+        "After": "Auxiliary machinery space. Recorded on site as 'Machinery Room'. The owner confirmed on 16 Dec 2026 that it is the engine room.",
+        "Evidence": "Owner, 16 Dec 2026: 'machinery room tu engine room'",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Image_URLs",
+        "Before": [
+          "/images/components/deck-3-machinery-room-1.jpg"
+        ],
+        "After": [
+          "/images/components/deck-3-machinery-room-1.jpg",
+          "/images/components/deck-3-engine-room-1.jpeg"
+        ],
+        "Evidence": "Engine-room photographs (coffee-table book draft fig. 3.31; on-board photograph used for CMP039)",
+        "Decision": "Owner, 16 Dec 2026: use engine-room photographs"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Photo_Credit",
+        "Before": "",
+        "After": "Photograph from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.31) (photograph 1); on-board photograph also shown under Engine Room (photograph 2)",
+        "Evidence": "see Image_URLs",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
