@@ -117,7 +117,7 @@ test('Phase 2 (v6, v6.1): every change to the research register is logged — un
   for (const f of FILES) assert.deepEqual(undo(clone(res[f])), arc52[f], f);
   for (const f of FILES) {
     for (const r of Array.isArray(res[f]) ? res[f] : []) for (const c of r.Change_Log ?? []) {
-      assert.match(c.Version, /^(v6(\.[12])?|3d-p3|3d-p4|v7)$/); // v7: D-05 revised by the owner, 15 Dec 2026 // 3d-p3: sources added by the 3D Ship Explorer Phase 3 assert.ok(c.Evidence && c.Decision, `${f}: change without evidence or decision`);
+      assert.match(c.Version, /^(v6(\.[12])?|3d-p3|3d-p4|v7|v8)$/); // v7: D-05 revised by the owner, 15 Dec 2026 // 3d-p3: sources added by the 3D Ship Explorer Phase 3 assert.ok(c.Evidence && c.Decision, `${f}: change without evidence or decision`);
     }
   }
 });
@@ -179,8 +179,9 @@ test('Phase 2 decisions D-01 to D-08 are applied to the public data', () => {
   assert.ok(!JSON.stringify(pub).includes('22 August 1995'), 'disputed contract date not shown');
   // D-07
   const cmp = Object.fromEntries(pub['ship_components.json'].map((c) => [c.Component_ID, c]));
-  assert.equal(cmp.CMP016.Component_Name_MS, 'Bilik Kuliah'); assert.equal(cmp.CMP035.Component_Name_MS, 'Anjungan Latihan');
-  assert.ok(!cmp.CMP023.Component_Name_MS, 'uncertain name not applied');
+  // v8 (16 Dec 2026): the owner chose the familiar names on the deck floor plans for both languages.
+  assert.equal(cmp.CMP016.Component_Name_MS, 'Classroom'); assert.equal(cmp.CMP035.Component_Name_MS, 'Training Bridge');
+  assert.equal(cmp.CMP023.Component_Name, 'S.R Club & Mess'); assert.equal(cmp.CMP045.Component_Name_MS, 'Seaman Mess');
   assert.ok(!cmp.CMP024, 'ship\'s office withheld: deck conflict');
   // D-08
   const co = pub['ship.json'].Commanding_Officers;

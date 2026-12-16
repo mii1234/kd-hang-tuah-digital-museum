@@ -21,3 +21,8 @@ the port calls at Salalah and Aden, the courtesy call on the Governor of Aden an
 are now published, as a second voyage (VOY002) on the map. Still not published: force composition, embarked teams
 and their numbers, convoy points, escorted ships and the task-group designation. Every change is in the records'
 Change_Log with Version "v7"; `research/private-checks.json` no longer lists Salalah or the Aden courtesy-call terms.
+
+## v8 (16 Dec 2026)
+
+- Life Onboard names: the owner chose the familiar names written on the deck floor plans (e.g. Seaman Mess, Stor Bosun, J.R Dining Hall, S.R Club & Mess) for both English and Bahasa Melayu. Each change is in the record's Change_Log.
+- CMP011 Stbd Boat Deck: photograph from the coffee-table book draft (fig. 3.7), approved by the owner.
