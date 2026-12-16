@@ -982,10 +982,11 @@
     "Description": "The ship's main electrical switchboard, distributing power from the generators. Recorded on site as 'FWD Switchboard' and 'AFT Switchboard'; the owner confirmed on 16 Dec 2026 that there is one switchboard.",
     "Ship_Section": "Deck 2",
     "Image_URLs": [
-      "/images/components/deck-2-forward-switchboard-1.jpg"
+      "/images/components/deck-2-switchboard-1.jpg",
+      "/images/components/deck-2-switchboard-2.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": "Owner's photographs, 16 Dec 2026",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -1052,6 +1053,29 @@
         "Before": "Electrical switchboard serving the forward part of the ship. Recorded on site as 'FWD Switchboard'.",
         "After": "The ship's main electrical switchboard, distributing power from the generators. Recorded on site as 'FWD Switchboard' and 'AFT Switchboard'; the owner confirmed on 16 Dec 2026 that there is one switchboard.",
         "Evidence": "Owner, 16 Dec 2026",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Image_URLs",
+        "Before": [
+          "/images/components/deck-2-forward-switchboard-1.jpg"
+        ],
+        "After": [
+          "/images/components/deck-2-switchboard-1.jpg",
+          "/images/components/deck-2-switchboard-2.jpg"
+        ],
+        "Evidence": "Owner's photographs of the switchboard room (door marked 'AFT SWITCH BOARD') and the switchboard panels",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Photo_Credit",
+        "Before": "",
+        "After": "Owner's photographs, 16 Dec 2026",
+        "Evidence": "Owner's photographs",
         "Decision": "Owner, 16 Dec 2026"
       }
     ]
@@ -1357,10 +1381,10 @@
   },
   {
     "Component_ID": "CMP023",
-    "Component_Name": "S.R Club & Mess",
-    "Component_Name_MS": "S.R Club & Mess",
+    "Component_Name": "Wisma Bintara",
+    "Component_Name_MS": "Wisma Bintara",
     "Category": "Living Quarters",
-    "Description": "Mess and recreation space for senior ratings. Recorded on site as 'S.R Club and Mess'.",
+    "Description": "Mess and recreation space for senior ratings (bintara). Known on board as 'Wisma Bintara'; recorded on site as 'S.R Club and Mess'.",
     "Ship_Section": "Deck 2",
     "Image_URLs": [
       "/images/components/deck-2-senior-rates-club-and-mess-1.jpg"
@@ -1422,6 +1446,33 @@
         "After": "S.R Club & Mess",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "S.R Club & Mess",
+        "After": "Wisma Bintara",
+        "Evidence": "Owner's labelled photograph 'WISMA BINTARA' shows this mess",
+        "Decision": "Owner, 16 Dec 2026: rename as written on the labelled photograph"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "S.R Club & Mess",
+        "After": "Wisma Bintara",
+        "Evidence": "Owner's labelled photograph 'WISMA BINTARA' shows this mess",
+        "Decision": "Owner, 16 Dec 2026: rename as written on the labelled photograph"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Description",
+        "Before": "Mess and recreation space for senior ratings. Recorded on site as 'S.R Club and Mess'.",
+        "After": "Mess and recreation space for senior ratings (bintara). Known on board as 'Wisma Bintara'; recorded on site as 'S.R Club and Mess'.",
+        "Evidence": "Owner, 16 Dec 2026",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ],
     "TLDM_Evidence": [
@@ -1676,10 +1727,10 @@
   },
   {
     "Component_ID": "CMP029",
-    "Component_Name": "Wardroom",
-    "Component_Name_MS": "Wardroom",
+    "Component_Name": "Wisma Pegawai",
+    "Component_Name_MS": "Wisma Pegawai",
     "Category": "Living Quarters",
-    "Description": "Officers' mess. Recorded on site as 'Wardroom'.",
+    "Description": "Officers' mess. Known on board as 'Wisma Pegawai'; recorded on site as 'Wardroom'.",
     "Ship_Section": "Deck 2",
     "Image_URLs": [
       "/images/components/deck-2-wardroom-1.jpg"
@@ -1726,6 +1777,33 @@
         "After": "Wardroom",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Wardroom",
+        "After": "Wisma Pegawai",
+        "Evidence": "Owner's labelled photograph 'WISMA PEGAWAI' shows this mess",
+        "Decision": "Owner, 16 Dec 2026: rename as written on the labelled photograph"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "Wardroom",
+        "After": "Wisma Pegawai",
+        "Evidence": "Owner's labelled photograph 'WISMA PEGAWAI' shows this mess",
+        "Decision": "Owner, 16 Dec 2026: rename as written on the labelled photograph"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Description",
+        "Before": "Officers' mess. Recorded on site as 'Wardroom'.",
+        "After": "Officers' mess. Known on board as 'Wisma Pegawai'; recorded on site as 'Wardroom'.",
+        "Evidence": "Owner, 16 Dec 2026",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -2922,7 +3000,7 @@
     "Verification": "Needs Verification",
     "Is_Demo_Data": false,
     "Public_Status": "Withheld",
-    "Public_Note": "D-07: name as written; deck and any match with an existing space need checking.",
+    "Public_Note": "Matched by the owner, 16 Dec 2026: CMP023 renamed 'Wisma Bintara'.",
     "Change_Log": [
       {
         "Version": "v6",
@@ -2932,6 +3010,15 @@
         "After": null,
         "Evidence": "SRC038 p.36",
         "Decision": "D-07 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Note",
+        "Before": "D-07: name as written; deck and any match with an existing space need checking.",
+        "After": "Matched by the owner, 16 Dec 2026: CMP023 renamed 'Wisma Bintara'.",
+        "Evidence": "Owner, 16 Dec 2026",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -3068,10 +3155,11 @@
     "Description": "Cold store for the ship's frozen provisions, behind an insulated stainless-steel door on the lower deck. Recorded on site as 'Deep Freeze' ('Stor Deep-Freeze').",
     "Ship_Section": "Deck 3",
     "Image_URLs": [
-      "/images/components/deck-3-deep-freeze-1.jpg"
+      "/images/components/deck-3-deep-freeze-1.jpg",
+      "/images/components/deck-3-deep-freeze-2.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026",
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026 (photograph 1); KD Hang Tuah coffee-table book draft, fig. 3.37 (photograph 2)",
     "Source_IDs": [
       "SRC062"
     ],
@@ -3088,6 +3176,29 @@
         "After": null,
         "Evidence": "360° panorama G3_DEEP-FREEZE_1 (door labelled 'STOR DEEP-FREEZE')",
         "Decision": "Owner, 16 Dec 2026: add this space to Life Onboard"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Image_URLs",
+        "Before": [
+          "/images/components/deck-3-deep-freeze-1.jpg"
+        ],
+        "After": [
+          "/images/components/deck-3-deep-freeze-1.jpg",
+          "/images/components/deck-3-deep-freeze-2.jpg"
+        ],
+        "Evidence": "Coffee-table book draft fig. 3.37 (inside the deep freeze, shelves), sent by the owner",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Photo_Credit",
+        "Before": "Project photograph, 360° survey on board, 26 Nov 2026",
+        "After": "Project photograph, 360° survey on board, 26 Nov 2026 (photograph 1); KD Hang Tuah coffee-table book draft, fig. 3.37 (photograph 2)",
+        "Evidence": "see Image_URLs",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
