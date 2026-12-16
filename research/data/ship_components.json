@@ -348,16 +348,18 @@
   },
   {
     "Component_ID": "CMP009",
-    "Component_Name": "Pejabat Pegawai Memerintah",
-    "Component_Name_MS": "Pejabat Pegawai Memerintah",
+    "Component_Name": "Pejabat & Kamar Pegawai Memerintah",
+    "Component_Name_MS": "Pejabat & Kamar Pegawai Memerintah",
     "Category": "Other Components",
-    "Description": "Office of the ship's commanding officer. Recorded on site as 'pejabat pegawai memerintah'.",
+    "Description": "Office and cabin of the ship's commanding officer. Recorded on site as 'pejabat pegawai memerintah' and 'kamar pegawai memerintah'.",
     "Ship_Section": "Deck 1",
     "Image_URLs": [
-      "/images/components/deck-1-commanding-officer-s-office-1.jpg"
+      "/images/components/deck-1-commanding-officer-s-office-1.jpg",
+      "/images/components/deck-1-kamar-pegawai-memerintah-1.jpg",
+      "/images/components/deck-1-kamar-pegawai-memerintah-2.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": "Photographs 2 and 3: Project photograph, 360° survey on board, 26 Nov 2026",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -389,6 +391,57 @@
         "After": "Pejabat Pegawai Memerintah",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Pejabat Pegawai Memerintah",
+        "After": "Pejabat & Kamar Pegawai Memerintah",
+        "Evidence": "Owner: add the commanding officer's cabin to the office card",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "Pejabat Pegawai Memerintah",
+        "After": "Pejabat & Kamar Pegawai Memerintah",
+        "Evidence": "Owner: add the commanding officer's cabin to the office card",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Description",
+        "Before": "Office of the ship's commanding officer. Recorded on site as 'pejabat pegawai memerintah'.",
+        "After": "Office and cabin of the ship's commanding officer. Recorded on site as 'pejabat pegawai memerintah' and 'kamar pegawai memerintah'.",
+        "Evidence": "Owner, 16 Dec 2026; 360° panorama G1_KAMAR_PEGAWAI_PEMERINTAH_1",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Image_URLs",
+        "Before": [
+          "/images/components/deck-1-commanding-officer-s-office-1.jpg"
+        ],
+        "After": [
+          "/images/components/deck-1-commanding-officer-s-office-1.jpg",
+          "/images/components/deck-1-kamar-pegawai-memerintah-1.jpg",
+          "/images/components/deck-1-kamar-pegawai-memerintah-2.jpg"
+        ],
+        "Evidence": "360° panorama G1_KAMAR_PEGAWAI_PEMERINTAH_1",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Photo_Credit",
+        "Before": "",
+        "After": "Photographs 2 and 3: Project photograph, 360° survey on board, 26 Nov 2026",
+        "Evidence": "360° panorama",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -665,8 +718,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Public_Status": "Published",
-    "Public_Note": "",
+    "Public_Status": "Withheld",
+    "Public_Note": "Combined into CMP018 'Switchboard' by the owner, 16 Dec 2026.",
     "Change_Log": [
       {
         "Version": "v6",
@@ -699,6 +752,24 @@
         "After": "Aft Switchboard",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Status",
+        "Before": "Published",
+        "After": "Withheld",
+        "Evidence": "Owner: one switchboard; combined into CMP018",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Note",
+        "Before": "",
+        "After": "Combined into CMP018 'Switchboard' by the owner, 16 Dec 2026.",
+        "Evidence": "Owner, 16 Dec 2026",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -905,10 +976,10 @@
   },
   {
     "Component_ID": "CMP018",
-    "Component_Name": "Fwd Switchboard",
-    "Component_Name_MS": "Fwd Switchboard",
+    "Component_Name": "Switchboard",
+    "Component_Name_MS": "Switchboard",
     "Category": "Engine and Machinery",
-    "Description": "Electrical switchboard serving the forward part of the ship. Recorded on site as 'FWD Switchboard'.",
+    "Description": "The ship's main electrical switchboard, distributing power from the generators. Recorded on site as 'FWD Switchboard' and 'AFT Switchboard'; the owner confirmed on 16 Dec 2026 that there is one switchboard.",
     "Ship_Section": "Deck 2",
     "Image_URLs": [
       "/images/components/deck-2-forward-switchboard-1.jpg"
@@ -955,6 +1026,33 @@
         "After": "Fwd Switchboard",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Fwd Switchboard",
+        "After": "Switchboard",
+        "Evidence": "Owner: the ship has only one switchboard; combine the two cards",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "Fwd Switchboard",
+        "After": "Switchboard",
+        "Evidence": "Owner: the ship has only one switchboard; combine the two cards",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Description",
+        "Before": "Electrical switchboard serving the forward part of the ship. Recorded on site as 'FWD Switchboard'.",
+        "After": "The ship's main electrical switchboard, distributing power from the generators. Recorded on site as 'FWD Switchboard' and 'AFT Switchboard'; the owner confirmed on 16 Dec 2026 that there is one switchboard.",
+        "Evidence": "Owner, 16 Dec 2026",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -2089,10 +2187,12 @@
     "Description": "Space housing the ship's electrical generators. Recorded on site as 'Generator Room'.",
     "Ship_Section": "Deck 3",
     "Image_URLs": [
-      "/images/components/deck-3-generator-room-1.jpg"
+      "/images/components/deck-3-generator-room-1.jpg",
+      "/images/components/deck-3-generator-room-2.jpg",
+      "/images/components/deck-3-generator-room-3.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026 (photograph 1); owner's photographs, 16 Dec 2026 (photographs 2 and 3)",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -2133,6 +2233,30 @@
         "After": "Generator Room",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Image_URLs",
+        "Before": [
+          "/images/components/deck-3-generator-room-1.jpg"
+        ],
+        "After": [
+          "/images/components/deck-3-generator-room-1.jpg",
+          "/images/components/deck-3-generator-room-2.jpg",
+          "/images/components/deck-3-generator-room-3.jpg"
+        ],
+        "Evidence": "Owner's photographs of the generator room",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Photo_Credit",
+        "Before": "",
+        "After": "Project photograph, 360° survey on board, 26 Nov 2026 (photograph 1); owner's photographs, 16 Dec 2026 (photographs 2 and 3)",
+        "Evidence": "Owner's photographs",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -2702,7 +2826,7 @@
     "Verification": "Needs Verification",
     "Is_Demo_Data": false,
     "Public_Status": "Withheld",
-    "Public_Note": "D-07: name as written; deck and any match with an existing space need checking.",
+    "Public_Note": "Matched by the owner, 16 Dec 2026: shown with the office under CMP009 'Pejabat & Kamar Pegawai Memerintah'.",
     "Change_Log": [
       {
         "Version": "v6",
@@ -2712,6 +2836,15 @@
         "After": null,
         "Evidence": "SRC038 p.34",
         "Decision": "D-07 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Note",
+        "Before": "D-07: name as written; deck and any match with an existing space need checking.",
+        "After": "Matched by the owner, 16 Dec 2026: shown with the office under CMP009 'Pejabat & Kamar Pegawai Memerintah'.",
+        "Evidence": "Owner, 16 Dec 2026",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -2847,7 +2980,7 @@
     "Verification": "Needs Verification",
     "Is_Demo_Data": false,
     "Public_Status": "Withheld",
-    "Public_Note": "D-07: name as written; deck and any match with an existing space need checking.",
+    "Public_Note": "Matched by the owner, 16 Dec 2026: CMP022 renamed 'Bengkel Teknikal'.",
     "Change_Log": [
       {
         "Version": "v6",
@@ -2857,6 +2990,15 @@
         "After": null,
         "Evidence": "SRC038 p.35",
         "Decision": "D-07 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Note",
+        "Before": "D-07: name as written; deck and any match with an existing space need checking.",
+        "After": "Matched by the owner, 16 Dec 2026: CMP022 renamed 'Bengkel Teknikal'.",
+        "Evidence": "Owner, 16 Dec 2026",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -2915,6 +3057,101 @@
         "After": null,
         "Evidence": "SRC038 p.38",
         "Decision": "D-07 (approved 4 Nov 2026)"
+      }
+    ]
+  },
+  {
+    "Component_ID": "CMP058",
+    "Component_Name": "Deep Freeze",
+    "Component_Name_MS": "Deep Freeze",
+    "Category": "Living Quarters",
+    "Description": "Cold store for the ship's frozen provisions, behind an insulated stainless-steel door on the lower deck. Recorded on site as 'Deep Freeze' ('Stor Deep-Freeze').",
+    "Ship_Section": "Deck 3",
+    "Image_URLs": [
+      "/images/components/deck-3-deep-freeze-1.jpg"
+    ],
+    "Image_Captions": [],
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026",
+    "Source_IDs": [
+      "SRC062"
+    ],
+    "Verification": "Verified",
+    "Is_Demo_Data": false,
+    "Public_Status": "Published",
+    "Public_Note": "",
+    "Change_Log": [
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "(record added)",
+        "Before": null,
+        "After": null,
+        "Evidence": "360° panorama G3_DEEP-FREEZE_1 (door labelled 'STOR DEEP-FREEZE')",
+        "Decision": "Owner, 16 Dec 2026: add this space to Life Onboard"
+      }
+    ]
+  },
+  {
+    "Component_ID": "CMP059",
+    "Component_Name": "ACU Room",
+    "Component_Name_MS": "ACU Room",
+    "Category": "Engine and Machinery",
+    "Description": "Air-conditioning unit (ACU) plant: compressors, motors and pumps that cool the ship's air. Recorded on site as 'ACU Room'.",
+    "Ship_Section": "Deck 3",
+    "Image_URLs": [
+      "/images/components/deck-3-acu-room-1.jpg",
+      "/images/components/deck-3-acu-room-2.jpg"
+    ],
+    "Image_Captions": [],
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026",
+    "Source_IDs": [
+      "SRC062"
+    ],
+    "Verification": "Verified",
+    "Is_Demo_Data": false,
+    "Public_Status": "Published",
+    "Public_Note": "",
+    "Change_Log": [
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "(record added)",
+        "Before": null,
+        "After": null,
+        "Evidence": "360° panorama G3_ACU_1 (plate 'ACU ROOM')",
+        "Decision": "Owner, 16 Dec 2026: add this space to Life Onboard"
+      }
+    ]
+  },
+  {
+    "Component_ID": "CMP060",
+    "Component_Name": "Shipwright",
+    "Component_Name_MS": "Shipwright",
+    "Category": "Engine and Machinery",
+    "Description": "Shipwright's office and store, where woodwork and hull repairs were organised, with workbenches, tool boards and parts bins. Recorded on site as 'Shipwright'.",
+    "Ship_Section": "Deck 02",
+    "Image_URLs": [
+      "/images/components/deck-02-shipwright-1.jpg",
+      "/images/components/deck-02-shipwright-2.jpg"
+    ],
+    "Image_Captions": [],
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026",
+    "Source_IDs": [
+      "SRC062"
+    ],
+    "Verification": "Verified",
+    "Is_Demo_Data": false,
+    "Public_Status": "Published",
+    "Public_Note": "",
+    "Change_Log": [
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "(record added)",
+        "Before": null,
+        "After": null,
+        "Evidence": "360° panoramas D02_SHIPWRIGHT_1 and _2 (owner's file names)",
+        "Decision": "Owner, 16 Dec 2026: add this space to Life Onboard"
       }
     ]
   }
