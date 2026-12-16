@@ -76,16 +76,18 @@
   },
   {
     "Component_ID": "CMP009",
-    "Component_Name": "Pejabat Pegawai Memerintah",
-    "Component_Name_MS": "Pejabat Pegawai Memerintah",
+    "Component_Name": "Pejabat & Kamar Pegawai Memerintah",
+    "Component_Name_MS": "Pejabat & Kamar Pegawai Memerintah",
     "Category": "Other Components",
-    "Description": "Office of the ship's commanding officer. Recorded on site as 'pejabat pegawai memerintah'.",
+    "Description": "Office and cabin of the ship's commanding officer. Recorded on site as 'pejabat pegawai memerintah' and 'kamar pegawai memerintah'.",
     "Ship_Section": "Deck 1",
     "Image_URLs": [
-      "/images/components/deck-1-commanding-officer-s-office-1.png"
+      "/images/components/deck-1-commanding-officer-s-office-1.png",
+      "/images/components/deck-1-kamar-pegawai-memerintah-1.jpg",
+      "/images/components/deck-1-kamar-pegawai-memerintah-2.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": "Photographs 2 and 3: Project photograph, 360° survey on board, 26 Nov 2026",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -173,25 +175,6 @@
     "Is_Demo_Data": false
   },
   {
-    "Component_ID": "CMP014",
-    "Component_Name": "Aft Switchboard",
-    "Component_Name_MS": "Aft Switchboard",
-    "Category": "Engine and Machinery",
-    "Description": "Electrical switchboard serving the after part of the ship. Recorded on site as 'AFT Switchboard'.",
-    "Ship_Section": "Deck 2",
-    "Image_URLs": [
-      "/images/components/deck-2-aft-switchboard-1.jpg"
-    ],
-    "Image_Captions": [],
-    "Photo_Credit": "",
-    "Source_IDs": [
-      "SRC004",
-      "SRC038"
-    ],
-    "Verification": "Verified",
-    "Is_Demo_Data": false
-  },
-  {
     "Component_ID": "CMP016",
     "Component_Name": "Classroom",
     "Component_Name_MS": "Classroom",
@@ -232,10 +215,10 @@
   },
   {
     "Component_ID": "CMP018",
-    "Component_Name": "Fwd Switchboard",
-    "Component_Name_MS": "Fwd Switchboard",
+    "Component_Name": "Switchboard",
+    "Component_Name_MS": "Switchboard",
     "Category": "Engine and Machinery",
-    "Description": "Electrical switchboard serving the forward part of the ship. Recorded on site as 'FWD Switchboard'.",
+    "Description": "The ship's main electrical switchboard, distributing power from the generators. Recorded on site as 'FWD Switchboard' and 'AFT Switchboard'; the owner confirmed on 16 Dec 2026 that there is one switchboard.",
     "Ship_Section": "Deck 2",
     "Image_URLs": [
       "/images/components/deck-2-forward-switchboard-1.jpg"
@@ -528,10 +511,12 @@
     "Description": "Space housing the ship's electrical generators. Recorded on site as 'Generator Room'.",
     "Ship_Section": "Deck 3",
     "Image_URLs": [
-      "/images/components/deck-3-generator-room-1.jpg"
+      "/images/components/deck-3-generator-room-1.jpg",
+      "/images/components/deck-3-generator-room-2.jpg",
+      "/images/components/deck-3-generator-room-3.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026",
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026 (photograph 1); owner's photographs, 16 Dec 2026 (photographs 2 and 3)",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -707,6 +692,62 @@
     "Source_IDs": [
       "SRC004",
       "SRC038"
+    ],
+    "Verification": "Verified",
+    "Is_Demo_Data": false
+  },
+  {
+    "Component_ID": "CMP058",
+    "Component_Name": "Deep Freeze",
+    "Component_Name_MS": "Deep Freeze",
+    "Category": "Living Quarters",
+    "Description": "Cold store for the ship's frozen provisions, behind an insulated stainless-steel door on the lower deck. Recorded on site as 'Deep Freeze' ('Stor Deep-Freeze').",
+    "Ship_Section": "Deck 3",
+    "Image_URLs": [
+      "/images/components/deck-3-deep-freeze-1.jpg"
+    ],
+    "Image_Captions": [],
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026",
+    "Source_IDs": [
+      "SRC062"
+    ],
+    "Verification": "Verified",
+    "Is_Demo_Data": false
+  },
+  {
+    "Component_ID": "CMP059",
+    "Component_Name": "ACU Room",
+    "Component_Name_MS": "ACU Room",
+    "Category": "Engine and Machinery",
+    "Description": "Air-conditioning unit (ACU) plant: compressors, motors and pumps that cool the ship's air. Recorded on site as 'ACU Room'.",
+    "Ship_Section": "Deck 3",
+    "Image_URLs": [
+      "/images/components/deck-3-acu-room-1.jpg",
+      "/images/components/deck-3-acu-room-2.jpg"
+    ],
+    "Image_Captions": [],
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026",
+    "Source_IDs": [
+      "SRC062"
+    ],
+    "Verification": "Verified",
+    "Is_Demo_Data": false
+  },
+  {
+    "Component_ID": "CMP060",
+    "Component_Name": "Shipwright",
+    "Component_Name_MS": "Shipwright",
+    "Category": "Engine and Machinery",
+    "Description": "Shipwright's office and store, where woodwork and hull repairs were organised, with workbenches, tool boards and parts bins. Recorded on site as 'Shipwright'.",
+    "Ship_Section": "Deck 02",
+    "Image_URLs": [
+      "/images/components/deck-02-shipwright-1.jpg",
+      "/images/components/deck-02-shipwright-2.jpg"
+    ],
+    "Image_Captions": [],
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026",
+    "Source_IDs": [
+      "SRC062"
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false
