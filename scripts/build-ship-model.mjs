@@ -395,6 +395,30 @@ function hullText(text, { side, centreX, centreY, height, slant = 0, offset = 0.
   return merge(...gs);
 }
 
+/**
+ * Text laid onto the raked transom, read from astern (left to right = port to starboard). Each vertex is put on
+ * the transom surface (x found from the stern profile at that height) plus a small offset aft.
+ */
+function transomText(text, { centreY, height, slant = 0, offset = 0.03, spacing = 0.18, shift = [0, 0] }) {
+  const widths = { F: 0.53, 7: 0.62, 6: 0.62 };
+  const total = [...text].reduce((w, ch) => w + widths[ch] + spacing, -spacing) * height;
+  const xAt = (y) => { for (let x = 0; x < 2.3; x += 0.005) if (bottom(x) <= y) return x; return 2.3; };
+  const gs = [];
+  let u = -total / 2;
+  for (const ch of text) {
+    for (const shape of glyphShapes(ch)) {
+      const g = new THREE.ShapeGeometry(shape, 12), p = g.attributes.position;
+      for (let i = 0; i < p.count; i++) {
+        const z = p.getX(i) * height + u + p.getY(i) * height * slant + shift[0], y = centreY + p.getY(i) * height - height / 2 + shift[1];
+        p.setXYZ(i, X(xAt(y)) - offset, y, z);
+      }
+      g.computeVertexNormals(); gs.push(g);
+    }
+    u += (widths[ch] + spacing) * height;
+  }
+  return merge(...gs);
+}
+
 // ---------------------------------------------------------------- parts
 // group: shared | as_built | later | internal; layer extras for the explorer.
 const parts = [];
@@ -729,12 +753,12 @@ const YG = { x0: 32.4, x1: 37.4, half: 5.15, gunX: 35.4, gunZ: 3.9 };
 }
 // Ladders (forward-exterior pass, Dec 2026: the two inclined ladders formerly drawn at the front of the
 // superstructure were removed; the owner and the 2026 bow drone photographs show none there): from the 01 deck up to the 02 deck at about frames 20 to 18½, port and starboard, outboard of
-// the 02 deck edge (p.32 'LADDER'); and from the main deck to the 01 deck aft (estimate). Phase 2 also had two
+// the 02 deck edge (p.32 'LADDER'). The estimated ladder from the main deck up to the Y gun position was also
+// removed (Dec 2026): the owner and the 2026 drone photographs from astern show none there. Phase 2 also had two
 // ladders at the after end of the 02 deck; the 02 deck plan shows none there, so they were removed.
 add('ladders', 'railing', merge(
   ladder([X(FRAME_X(20.6)), ROOF01, -4.58], [X(FRAME_X(18.6)), ROOF02, -4.58], 0.58), ladder([X(FRAME_X(20.6)), ROOF01, 4.58], [X(FRAME_X(18.6)), ROOF02, 4.58], 0.58),
   ...[-1, 1].map((s) => box(FRAME_X(18.6), FRAME_X(18.1), ROOF02 - 0.06, ROOF02, 0.32, s * 4.55)),
-  ladder([X(YG.x0 - 2.3), D(YG.x0 - 2.3) + 0.1, -2.4], [X(YG.x0), ROOF01, -2.4], 0.6),
 ), 'shared', { noEdges: true });
 
 // --- Underwater: two shafts (SRC015) with A-brackets, propellers, rudder (2022 slipping photographs)
@@ -963,6 +987,11 @@ for (const s of [-1, 1]) {
   add(`pennant_76_shadow_${n}`, 'pennant_shadow', hullText('76', { side: s, centreX: 92.4, centreY: 3.35, height: 2.2, slant: 0.22, offset: 0.02, shift: [0.07, -0.07] }), 'later', { noEdges: true });
   add(`pennant_76_${n}`, 'pennant_light', hullText('76', { side: s, centreX: 92.4, centreY: 3.35, height: 2.2, slant: 0.22, offset: 0.03 }), 'later', { noEdges: true });
 }
+// 76 on the transom (later configuration), seen in the 2026 drone photographs from astern; same style as the
+// side numerals; size and height estimated.
+add('pennant_76_stern_shadow', 'pennant_shadow', transomText('76', { centreY: 3.05, height: 1.3, slant: 0.22, offset: 0.02, shift: [0.06, -0.06] }), 'later', { noEdges: true });
+add('pennant_76_stern', 'pennant_light', transomText('76', { centreY: 3.05, height: 1.3, slant: 0.22, offset: 0.035 }), 'later', { noEdges: true });
+
 
 // ---- Internal structure (CONCEPTUAL): deck levels, watertight bulkheads (No. 3 deck plan, SRC038 p.30),
 //      keel, machinery spaces and shaft lines. Deck heights are estimates.
