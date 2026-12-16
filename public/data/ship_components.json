@@ -192,24 +192,6 @@
     "Is_Demo_Data": false
   },
   {
-    "Component_ID": "CMP015",
-    "Component_Name": "Bilik Peta",
-    "Component_Name_MS": "Bilik Peta",
-    "Category": "Bridge and Navigation",
-    "Description": "Where charts were kept and the ship's position was plotted. Recorded on site as 'Bilik Peta'.",
-    "Ship_Section": "Deck 2",
-    "Image_URLs": [
-      "/images/components/deck-2-chart-room-1.jpg"
-    ],
-    "Image_Captions": [],
-    "Photo_Credit": "Owner's photograph, sent 16 Dec 2026",
-    "Source_IDs": [
-      "SRC004"
-    ],
-    "Verification": "Verified",
-    "Is_Demo_Data": false
-  },
-  {
     "Component_ID": "CMP016",
     "Component_Name": "Classroom",
     "Component_Name_MS": "Classroom",
@@ -236,10 +218,11 @@
     "Description": "Centre for coordinating firefighting and damage control. Recorded on site as 'DCHQ'.",
     "Ship_Section": "Deck 2",
     "Image_URLs": [
-      "/images/components/deck-2-damage-control-headquarters-dchq-1.jpg"
+      "/images/components/deck-2-damage-control-headquarters-dchq-1.jpg",
+      "/images/components/deck-2-damage-control-headquarters-dchq-2.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026",
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026 (photograph 1); owner's photographs, 16 Dec 2026 (photograph 2)",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -325,16 +308,18 @@
   },
   {
     "Component_ID": "CMP022",
-    "Component_Name": "ME Workshop",
-    "Component_Name_MS": "ME Workshop",
+    "Component_Name": "Bengkel Teknikal",
+    "Component_Name_MS": "Bengkel Teknikal",
     "Category": "Engine and Machinery",
     "Description": "Workshop for maintaining the ship's machinery. Recorded on site as 'ME Workshop'.",
     "Ship_Section": "Deck 2",
     "Image_URLs": [
-      "/images/components/deck-2-marine-engineering-workshop-1.jpg"
+      "/images/components/deck-2-marine-engineering-workshop-1.jpg",
+      "/images/components/deck-2-bengkel-teknikal-2.jpg",
+      "/images/components/deck-2-bengkel-teknikal-3.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026",
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026 (photograph 1); owner's photographs, 16 Dec 2026 (photographs 2 and 3)",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -522,10 +507,11 @@
     "Ship_Section": "Deck 3",
     "Image_URLs": [
       "/images/components/deck-3-engine-room-1.jpeg",
-      "/images/components/deck-3-machinery-room-1.jpg"
+      "/images/components/deck-3-engine-room-2.jpg",
+      "/images/components/deck-3-engine-room-3.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "Photograph 2: from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.31)",
+    "Photo_Credit": "Photographs 2 and 3: owner's photographs, 16 Dec 2026",
     "Source_IDs": [
       "SRC004",
       "SRC002",
@@ -580,11 +566,11 @@
     "Description": "Auxiliary machinery space. Recorded on site as 'Machinery Room'. The owner confirmed on 16 Dec 2026 that it is the engine room.",
     "Ship_Section": "Deck 3",
     "Image_URLs": [
-      "/images/components/deck-3-machinery-room-1.jpg",
-      "/images/components/deck-3-engine-room-1.jpeg"
+      "/images/components/deck-3-engine-room-2.jpg",
+      "/images/components/deck-3-engine-room-3.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "Photograph from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.31) (photograph 1); on-board photograph also shown under Engine Room (photograph 2)",
+    "Photo_Credit": "Owner's photographs of the engine room, 16 Dec 2026 (also shown under Engine Room)",
     "Source_IDs": [
       "SRC004",
       "SRC038"

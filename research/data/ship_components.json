@@ -719,8 +719,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Public_Status": "Published",
-    "Public_Note": "",
+    "Public_Status": "Withheld",
+    "Public_Note": "Withdrawn from public view by the owner, 16 Dec 2026: the photograph was the DCHQ (now under CMP017).",
     "Change_Log": [
       {
         "Version": "v8",
@@ -738,6 +738,24 @@
         "Before": "",
         "After": "Owner's photograph, sent 16 Dec 2026",
         "Evidence": "Owner's photograph of the chart room ('bilik peta')",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Status",
+        "Before": "Published",
+        "After": "Withheld",
+        "Evidence": "Owner: the photograph filed as 'Bilik Peta' is the DCHQ; remove the Bilik Peta card",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Note",
+        "Before": "",
+        "After": "Withdrawn from public view by the owner, 16 Dec 2026: the photograph was the DCHQ (now under CMP017).",
+        "Evidence": "Owner, 16 Dec 2026",
         "Decision": "Owner, 16 Dec 2026"
       }
     ]
@@ -805,10 +823,11 @@
     "Description": "Centre for coordinating firefighting and damage control. Recorded on site as 'DCHQ'.",
     "Ship_Section": "Deck 2",
     "Image_URLs": [
-      "/images/components/deck-2-damage-control-headquarters-dchq-1.jpg"
+      "/images/components/deck-2-damage-control-headquarters-dchq-1.jpg",
+      "/images/components/deck-2-damage-control-headquarters-dchq-2.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026 (photograph 1); owner's photographs, 16 Dec 2026 (photograph 2)",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -858,6 +877,29 @@
         "After": "DCHQ",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Image_URLs",
+        "Before": [
+          "/images/components/deck-2-damage-control-headquarters-dchq-1.jpg"
+        ],
+        "After": [
+          "/images/components/deck-2-damage-control-headquarters-dchq-1.jpg",
+          "/images/components/deck-2-damage-control-headquarters-dchq-2.jpg"
+        ],
+        "Evidence": "Owner: the photograph filed as 'Bilik Peta' shows the DCHQ",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Photo_Credit",
+        "Before": "",
+        "After": "Project photograph, 360° survey on board, 26 Nov 2026 (photograph 1); owner's photographs, 16 Dec 2026 (photograph 2)",
+        "Evidence": "Owner's photograph",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -1096,16 +1138,18 @@
   },
   {
     "Component_ID": "CMP022",
-    "Component_Name": "ME Workshop",
-    "Component_Name_MS": "ME Workshop",
+    "Component_Name": "Bengkel Teknikal",
+    "Component_Name_MS": "Bengkel Teknikal",
     "Category": "Engine and Machinery",
     "Description": "Workshop for maintaining the ship's machinery. Recorded on site as 'ME Workshop'.",
     "Ship_Section": "Deck 2",
     "Image_URLs": [
-      "/images/components/deck-2-marine-engineering-workshop-1.jpg"
+      "/images/components/deck-2-marine-engineering-workshop-1.jpg",
+      "/images/components/deck-2-bengkel-teknikal-2.jpg",
+      "/images/components/deck-2-bengkel-teknikal-3.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": " (photograph 1); owner's photographs, 16 Dec 2026 (photographs 2 and 3)",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -1161,6 +1205,48 @@
         "After": "ME Workshop",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "ME Workshop",
+        "After": "Bengkel Teknikal",
+        "Evidence": "Owner: rename 'ME Workshop' to 'Bengkel Teknikal'",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "ME Workshop",
+        "After": "Bengkel Teknikal",
+        "Evidence": "Owner: rename 'ME Workshop' to 'Bengkel Teknikal'",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Image_URLs",
+        "Before": [
+          "/images/components/deck-2-marine-engineering-workshop-1.jpg"
+        ],
+        "After": [
+          "/images/components/deck-2-marine-engineering-workshop-1.jpg",
+          "/images/components/deck-2-bengkel-teknikal-2.jpg",
+          "/images/components/deck-2-bengkel-teknikal-3.jpg"
+        ],
+        "Evidence": "Owner's photographs of the workshop (lathe, drilling machine, workbench)",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Photo_Credit",
+        "Before": "",
+        "After": " (photograph 1); owner's photographs, 16 Dec 2026 (photographs 2 and 3)",
+        "Evidence": "Owner's photographs",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ],
     "TLDM_Evidence": [
@@ -1899,10 +1985,11 @@
     "Ship_Section": "Deck 3",
     "Image_URLs": [
       "/images/components/deck-3-engine-room-1.jpg",
-      "/images/components/deck-3-machinery-room-1.jpg"
+      "/images/components/deck-3-engine-room-2.jpg",
+      "/images/components/deck-3-engine-room-3.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "Photograph 2: from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.31)",
+    "Photo_Credit": "Photographs 2 and 3: owner's photographs, 16 Dec 2026",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -1965,6 +2052,31 @@
         "Before": "",
         "After": "Photograph 2: from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.31)",
         "Evidence": "Coffee-table book draft fig. 3.31",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Image_URLs",
+        "Before": [
+          "/images/components/deck-3-engine-room-1.jpg",
+          "/images/components/deck-3-machinery-room-1.jpg"
+        ],
+        "After": [
+          "/images/components/deck-3-engine-room-1.jpg",
+          "/images/components/deck-3-engine-room-2.jpg",
+          "/images/components/deck-3-engine-room-3.jpg"
+        ],
+        "Evidence": "Owner: remove the blurry coffee-table photograph; add owner's engine-room photographs",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Photo_Credit",
+        "Before": "Photograph 2: from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.31)",
+        "After": "Photographs 2 and 3: owner's photographs, 16 Dec 2026",
+        "Evidence": "Owner's photographs",
         "Decision": "Owner, 16 Dec 2026"
       }
     ]
@@ -2087,11 +2199,11 @@
     "Description": "Auxiliary machinery space. Recorded on site as 'Machinery Room'. The owner confirmed on 16 Dec 2026 that it is the engine room.",
     "Ship_Section": "Deck 3",
     "Image_URLs": [
-      "/images/components/deck-3-machinery-room-1.jpg",
-      "/images/components/deck-3-engine-room-1.jpeg"
+      "/images/components/deck-3-engine-room-2.jpg",
+      "/images/components/deck-3-engine-room-3.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "Photograph from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.31) (photograph 1); on-board photograph also shown under Engine Room (photograph 2)",
+    "Photo_Credit": "Owner's photographs of the engine room, 16 Dec 2026 (also shown under Engine Room)",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -2163,6 +2275,30 @@
         "Before": "",
         "After": "Photograph from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.31) (photograph 1); on-board photograph also shown under Engine Room (photograph 2)",
         "Evidence": "see Image_URLs",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Image_URLs",
+        "Before": [
+          "/images/components/deck-3-machinery-room-1.jpg",
+          "/images/components/deck-3-engine-room-1.jpeg"
+        ],
+        "After": [
+          "/images/components/deck-3-engine-room-2.jpg",
+          "/images/components/deck-3-engine-room-3.jpg"
+        ],
+        "Evidence": "Owner: remove the blurry coffee-table photograph; the machinery room is the engine room",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Photo_Credit",
+        "Before": "Photograph from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.31) (photograph 1); on-board photograph also shown under Engine Room (photograph 2)",
+        "After": "Owner's photographs of the engine room, 16 Dec 2026 (also shown under Engine Room)",
+        "Evidence": "Owner's photographs",
         "Decision": "Owner, 16 Dec 2026"
       }
     ]
