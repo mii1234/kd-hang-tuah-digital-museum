@@ -510,9 +510,35 @@ add('deck_forecastle', 'deck', deck(83.5, 103.5, 10));
 {
   const fit = [at(cyl(0.38, 0.3, 0.55, 14), 5.1, D(5.1) + 0.27, 0)]; // electric capstan
   for (const x of [8.7, 14.2]) for (const s of [-1, 1]) { const z = s * (halfDeck(x) - 0.6); fit.push(at(cyl(0.14, 0.14, 0.45, 10), x - 0.25, D(x) + 0.22, z), at(cyl(0.14, 0.14, 0.45, 10), x + 0.25, D(x) + 0.22, z)); }
-  fit.push(rbox(8.4, 11.0, D(9.7), D(9.7) + 1.7, 0.85, 0.08, 0.3)); // vent intake house
+  // vent intake house: low casing with a smaller box on top (aft-fittings pass, Dec 2026: the 2026 quarterdeck
+  // panorama shows it far lower than the 1.7 m first estimated)
+  const yq = D(9.7);
+  fit.push(rbox(8.6, 10.9, yq, yq + 0.45, 0.8, 0.04, 0.15), rbox(9.3, 10.2, yq + 0.45, yq + 0.95, 0.35, 0.03, 0.35));
   fit.push(at(cyl(0.05, 0.035, 4.5, 8), 0.6, D(0.6) + 2.25, 0)); // ensign staff
   add('quarterdeck_fittings', 'gun_grey', merge(...fit));
+  // Aft-fittings pass (Dec 2026, 2026 quarterdeck panorama and drone photographs from astern; positions estimated):
+  // a fan unit with a grille, a small junction box, a deck hatch shown CLOSED (coaming and cover with cross
+  // stiffeners), a rope reel near the stern and an orange lamp on the ensign staff.
+  {
+    const qd = [], dark = [];
+    qd.push(rbox(10.25, 10.65, yq, yq + 0.62, 0.38, 0.03, 1.35));                 // fan unit
+    dark.push(box(10.2, 10.25, yq + 0.1, yq + 0.55, 0.3, 1.35));                  // its grille, facing aft
+    qd.push(rbox(9.75, 10.05, yq, yq + 0.32, 0.18, 0.02, -0.95));                 // junction box
+    const hx = 9.5, hz = -1.75, hy = D(hx);
+    qd.push(box(hx - 0.5, hx + 0.5, hy, hy + 0.38, 0.5, hz));                    // coaming
+    qd.push(rbox(hx - 0.56, hx + 0.56, hy + 0.38, hy + 0.45, 0.56, 0.02, hz));   // cover, closed
+    qd.push(bar([X(hx - 0.5), hy + 0.46, hz - 0.5], [X(hx + 0.5), hy + 0.46, hz + 0.5], 0.025, 4), bar([X(hx - 0.5), hy + 0.46, hz + 0.5], [X(hx + 0.5), hy + 0.46, hz - 0.5], 0.025, 4));
+    for (const dz of [-0.35, 0.35]) qd.push(box(hx - 0.62, hx - 0.56, hy + 0.2, hy + 0.36, 0.05, hz + dz)); // dogs
+    // rope reel near the stern, starboard, axis fore-and-aft
+    const rx = 2.6, rz = 3.3, ry = D(rx);
+    for (const dx of [-0.45, 0.45]) { const disc = cyl(0.5, 0.5, 0.04, 20); disc.rotateZ(Math.PI / 2); qd.push(at(disc, rx + dx, ry + 0.6, rz)); }
+    qd.push(bar([X(rx - 0.45), ry, rz], [X(rx - 0.45), ry + 0.6, rz], 0.04, 6), bar([X(rx + 0.45), ry, rz], [X(rx + 0.45), ry + 0.6, rz], 0.04, 6));
+    const rope = cyl(0.34, 0.34, 0.86, 18); rope.rotateZ(Math.PI / 2);
+    add('quarterdeck_fittings_2026', 'gun_grey', merge(...qd), 'later');
+    add('quarterdeck_fan_grille', 'mast_black', merge(...dark), 'later', { noEdges: true });
+    add('quarterdeck_rope_reel', 'roof_white', at(rope, rx, ry + 0.6, rz), 'later', { noEdges: true });
+    add('ensign_staff_lamp', 'lamp_orange', at(cyl(0.1, 0.08, 0.24, 10), 0.6, D(0.6) + 4.6, 0), 'later', { noEdges: true });
+  }
 }
 
 // --- Superstructure: deckhouse on No. 1 deck (outline from the deck plan p.28), levels from the profile.
@@ -750,6 +776,29 @@ const YG = { x0: 32.4, x1: 37.4, half: 5.15, gunX: 35.4, gunZ: 3.9 };
   add('y_gun_screen_frames', 'railing', merge(...frame), 'later', { noEdges: true });
   const pillars = [-1, 1].flatMap((s) => [YG.x0 + 0.3, YG.x1 - 0.6].map((x) => at(cyl(0.11, 0.11, ROOF01 - D(x), 8), x, (ROOF01 + D(x)) / 2, s * (YG.half - 0.35))));
   add('y_gun_deck', 'deck', merge(box(YG.x0, YG.x1, ROOF01 - 0.1, ROOF01 + 0.06, YG.half), ...pillars), 'shared', { noEdges: true });
+}
+// Under the Y gun position (aft-fittings pass, Dec 2026, owner's photograph of 16 Dec): on the after face of the
+// No. 1 deck house, a watertight door shown CLOSED (raised panels, red-painted top), the ship's bell on a bracket,
+// a lifebuoy and a ventilation hood. Starboard of the centreline; positions and sizes estimated.
+{
+  const xf = 34.6, y0 = D(xf), dz = 2.3, dyc = y0 + 0.2 + 0.85;
+  const rr = (wd, ht, r) => { const sh = new THREE.Shape(), x = -wd / 2, y = -ht / 2;
+    sh.moveTo(x + r, y); sh.lineTo(x + wd - r, y); sh.absarc(x + wd - r, y + r, r, -Math.PI / 2, 0); sh.lineTo(x + wd, y + ht - r);
+    sh.absarc(x + wd - r, y + ht - r, r, 0, Math.PI / 2); sh.lineTo(x + r, y + ht); sh.absarc(x + r, y + ht - r, r, Math.PI / 2, Math.PI);
+    sh.lineTo(x, y + r); sh.absarc(x + r, y + r, r, Math.PI, 1.5 * Math.PI); return sh; };
+  const plateX = (sh, depth, x, y, z) => { const g = new THREE.ExtrudeGeometry(sh, { depth, bevelEnabled: false, curveSegments: 6 }); g.translate(0, 0, -depth / 2); g.rotateY(Math.PI / 2); return at(g, x, y, z); };
+  const fr = rr(0.92, 1.88, 0.4); fr.holes.push(rr(0.74, 1.7, 0.33));
+  const door = [plateX(fr, 0.07, xf - 0.03, dyc, dz), plateX(rr(0.74, 1.7, 0.33), 0.06, xf - 0.04, dyc, dz)];
+  for (let k = 0; k < 4; k++) door.push(rbox(xf - 0.13, xf - 0.06, dyc - 0.68 + k * 0.42, dyc - 0.36 + k * 0.42, 0.29, 0.07, dz));
+  for (const [yy, zz] of [[0.35, -0.48], [1.05, -0.48], [1.7, -0.48], [0.35, 0.48], [1.05, 0.48], [1.7, 0.48]]) door.push(box(xf - 0.1, xf - 0.03, y0 + yy, y0 + yy + 0.05, 0.025, dz + zz));
+  door.push(box(xf - 0.28, xf - 0.03, y0 + 2.15, y0 + 2.45, 0.22, dz - 1.25), box(xf - 0.3, xf - 0.03, y0 + 2.1, y0 + 2.15, 0.24, dz - 1.25)); // vent hood
+  add('yg_aft_door', 'gun_grey', merge(...door), 'later');
+  const cap = new THREE.Shape(); cap.moveTo(-0.37, 0.55); cap.lineTo(-0.37, 0.52); cap.absarc(-0.04, 0.52, 0.33, Math.PI, Math.PI / 2, true); cap.lineTo(0.04, 0.85); cap.absarc(0.04, 0.52, 0.33, Math.PI / 2, 0, true); cap.lineTo(0.37, 0.55); cap.closePath();
+  add('yg_aft_door_paint', 'pipe_red', plateX(cap, 0.065, xf - 0.045, dyc, dz), 'later', { noEdges: true });
+  const bell = cyl(0.07, 0.15, 0.24, 14);
+  add('yg_ships_bell', 'bronze', merge(at(bell, xf - 0.3, y0 + 1.95, dz - 1.15), at(cyl(0.03, 0.03, 0.06, 6), xf - 0.3, y0 + 2.1, dz - 1.15)), 'later');
+  const buoy = new THREE.TorusGeometry(0.3, 0.065, 6, 18); buoy.rotateY(Math.PI / 2);
+  add('yg_lifebuoy', 'roof_white', merge(at(buoy, xf - 0.08, y0 + 1.05, dz - 1.35), bar([X(xf - 0.03), y0 + 1.95, dz - 1.15], [X(xf - 0.3), y0 + 1.95, dz - 1.15], 0.02, 4)), 'later');
 }
 // Ladders (forward-exterior pass, Dec 2026: the two inclined ladders formerly drawn at the front of the
 // superstructure were removed; the owner and the 2026 bow drone photographs show none there): from the 01 deck up to the 02 deck at about frames 20 to 18½, port and starboard, outboard of

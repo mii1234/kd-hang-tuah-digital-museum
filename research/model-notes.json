@@ -336,8 +336,10 @@
     "Request": "Owner: add 76 on the stern; there is no ladder at the Y gun position; ignore the tent/banner covers seen in the 2026 photographs (recently fitted).",
     "Changes": [
       "Added 76 on the transom (later configuration), same style as the side numerals; size and height estimated.",
-      "Removed the estimated ladder from the main deck to the Y gun position."
+      "Removed the estimated ladder from the main deck to the Y gun position.",
+      "Door under the Y gun position (closed), ship's bell, lifebuoy, vent hood (owner photograph, 16 Dec 2026).",
+      "Quarterdeck: vent intake house lowered; fan unit, junction box, deck hatch (closed, per the owner), rope reel, ensign-staff lamp."
     ],
-    "Not_Modelled": "Temporary tent and banner covers over the forward part of the helideck and elsewhere, seen in the 2026 drone photographs (recently fitted, per the owner)."
+    "Not_Modelled": "Temporary tent and banner covers over the forward part of the helideck and elsewhere, seen in the 2026 drone photographs (recently fitted, per the owner). Red cabinets and the slatted bench beside the door under the Y gun position (loose items; not modelled pending the owner)."
   }
 }

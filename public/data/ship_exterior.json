@@ -708,7 +708,7 @@
         "quarterdeck_fittings",
         "anchor_viewing_platforms"
       ],
-      "Description": "Deck fittings marked on the TLDM No. 1 deck plan (briefing, p.28): electric capstans forward and aft, bollards, hawse pipes and deck pipes, the anchor viewing platforms on both sides of the bow, the jackstaff (taller than first drawn, from the 2026 bow drone photographs), the vent intake house on the quarterdeck and the ensign staff.",
+      "Description": "Deck fittings marked on the TLDM No. 1 deck plan (briefing, p.28): electric capstans forward and aft, bollards, hawse pipes and deck pipes, the anchor viewing platforms on both sides of the bow, the jackstaff (taller than first drawn, from the 2026 bow drone photographs), the vent intake house on the quarterdeck (a low casing with a smaller box on top, as in the 2026 panorama) and the ensign staff.",
       "Function": "Anchoring, mooring and towing.",
       "History": "",
       "Model_Accuracy": "Approximate. Positions along the ship follow the deck plan; the shapes and sizes are simplified estimates. Fairleads and the towing fittings are not modelled.",
@@ -2309,6 +2309,35 @@
       ],
       "Description": "An orange lamp at the top of the jackstaff, and red fire hydrant valves on the forecastle near the breakwater and beside the deck house, as seen in the 2026 drone photographs and forecastle 360° panoramas.",
       "Model_Accuracy": "Approximate reconstruction; positions estimated from the 2026 photographs.",
+      "Source_IDs": [
+        "SRC062"
+      ]
+    },
+    {
+      "Component_ID": "EXT29",
+      "Name": "Door under the Y gun position and quarterdeck fittings",
+      "Group": "Deck fittings",
+      "Config": "later",
+      "Layer": "exterior",
+      "Function": "",
+      "History": "",
+      "Model_Status": "Approximate reconstruction",
+      "Verification": "Verified",
+      "Related_Space_ID": "",
+      "Imagery": [],
+      "Name_MS": "",
+      "Meshes": [
+        "yg_aft_door",
+        "yg_aft_door_paint",
+        "yg_ships_bell",
+        "yg_lifebuoy",
+        "quarterdeck_fittings_2026",
+        "quarterdeck_fan_grille",
+        "quarterdeck_rope_reel",
+        "ensign_staff_lamp"
+      ],
+      "Description": "Under the Y gun position, on the after face of the deck house: a watertight door with raised panels and a red-painted top, the ship's bell, a lifebuoy and a ventilation hood. On the quarterdeck: a fan unit with a grille, a junction box, a deck hatch, a rope reel near the stern and an orange lamp on the ensign staff. The door and the hatch are shown closed.",
+      "Model_Accuracy": "Approximate reconstruction from the owner's 2026 photographs, the quarterdeck panorama and the drone photographs from astern. Positions and sizes are estimates. The red cabinets and the slatted bench beside the door are not modelled.",
       "Source_IDs": [
         "SRC062"
       ]
