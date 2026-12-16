@@ -330,5 +330,14 @@
       "The 1977 arrangement of the wing bulwarks is not documented; the same outline is used in both configurations."
     ],
     "Not_Reproduced": "No crest, nameboard, sign, label or photograph in the model."
+  },
+  "Phase_4d_Stern": {
+    "Date": "2026-12-16",
+    "Request": "Owner: add 76 on the stern; there is no ladder at the Y gun position; ignore the tent/banner covers seen in the 2026 photographs (recently fitted).",
+    "Changes": [
+      "Added 76 on the transom (later configuration), same style as the side numerals; size and height estimated.",
+      "Removed the estimated ladder from the main deck to the Y gun position."
+    ],
+    "Not_Modelled": "Temporary tent and banner covers over the forward part of the helideck and elsewhere, seen in the 2026 drone photographs (recently fitted, per the owner)."
   }
 }

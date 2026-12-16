@@ -598,15 +598,18 @@
         "pennant_76_port",
         "pennant_76_starboard",
         "pennant_76_shadow_port",
-        "pennant_76_shadow_starboard"
+        "pennant_76_shadow_starboard",
+        "pennant_76_stern",
+        "pennant_76_stern_shadow"
       ],
-      "Description": "The ship's pennant number (nombor penant), F76, painted on both sides of the forward hull. The ship kept it when she was commissioned into the TLDM in 1977.",
+      "Description": "The ship's pennant number (nombor penant), F76, painted on both sides of the forward hull. The ship kept it when she was commissioned into the TLDM in 1977. In the later configuration it reads 76 on both sides and on the transom, as in the 2026 photographs.",
       "Function": "Identifies the ship.",
       "History": "In the As built configuration the model shows 'F76', as painted in Royal Navy-era images. In the Later configuration it shows '76', as painted in the TLDM photographs (briefing, pp.19 and 25). When the painted marking changed is not recorded.",
       "Model_Accuracy": "Approximate. The numerals are hand-drawn block shapes, not the original lettering; their size and position are estimated from the photographs. The marking follows the hull surface like paint. The ship's crest painted near the bow in the TLDM photographs is not modelled.",
       "Source_IDs": [
         "SRC016",
-        "SRC038"
+        "SRC038",
+        "SRC062"
       ],
       "Verification": "Verified",
       "Related_Space_ID": "",
@@ -658,10 +661,10 @@
       "Meshes": [
         "ladders"
       ],
-      "Description": "Inclined ladders from the 01 deck up to the 02 deck beside the training bridge (port and starboard) and aft to the Y gun position.",
+      "Description": "Inclined ladders from the 01 deck up to the 02 deck beside the training bridge, port and starboard.",
       "Function": "Access between deck levels.",
       "History": "",
-      "Model_Accuracy": "Approximate reconstruction. The 01-to-02 deck ladders follow the 02 Signal Deck plan (p.32, about frames 20 to 18½). The two inclined ladders formerly drawn at the front of the superstructure were removed in Dec 2026: the owner and the 2026 bow drone photographs show none there. Phase 3 removed two ladders at the after end of the 02 deck that the plan does not show. The aft ladder is an estimate.",
+      "Model_Accuracy": "Approximate reconstruction. The 01-to-02 deck ladders follow the 02 Signal Deck plan (p.32, about frames 20 to 18½). Removed in Dec 2026, as the owner and the 2026 drone photographs show none: the two inclined ladders formerly drawn at the front of the superstructure, and the estimated ladder from the main deck up to the Y gun position. Phase 3 removed two ladders at the after end of the 02 deck that the plan does not show.",
       "Source_IDs": [
         "SRC038"
       ],
