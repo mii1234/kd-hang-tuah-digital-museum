@@ -42,8 +42,8 @@ export function OnboardPage() {
   const openId = params.get('component');
   const open = openId ? components.find((x) => x.Component_ID === openId) ?? null : null;
 
-  const openComponent = (id: string) => {
-    setImageIndex(0);
+  const openComponent = (id: string, index = 0) => {
+    setImageIndex(index);
     setParams({ component: id }, { replace: false });
   };
   const close = () => {
@@ -90,7 +90,7 @@ export function OnboardPage() {
         {filtered.length ? (
           <ul className="comp-grid">
             {filtered.map((x) => (
-              <li key={x.Component_ID}><ComponentCard component={x} onOpen={() => openComponent(x.Component_ID)} /></li>
+              <li key={x.Component_ID}><ComponentCard component={x} onOpen={(i) => openComponent(x.Component_ID, i ?? 0)} /></li>
             ))}
           </ul>
         ) : (

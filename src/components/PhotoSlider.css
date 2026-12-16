@@ -1,0 +1,20 @@
+.pslider { position: relative; width: 100%; }
+.pslider__viewport { position: relative; overflow: hidden; touch-action: pan-y; }
+.pslider__track { display: flex; transition: transform 480ms cubic-bezier(0.22, 0.61, 0.36, 1); will-change: transform; }
+.pslider__viewport.is-dragging .pslider__track { transition: none; }
+.pslider__slide { flex: 0 0 100%; min-width: 0; }
+.pslider__open { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.pslider__nav {
+  position: absolute; top: 50%; z-index: 2; transform: translateY(-50%);
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; border: 0; border-radius: 50%;
+  background: rgba(7, 26, 43, 0.62); color: #fff; cursor: pointer;
+  opacity: 0.85; transition: opacity 160ms ease, background 160ms ease;
+}
+.pslider__nav:hover, .pslider__nav:focus-visible { opacity: 1; background: rgba(7, 26, 43, 0.85); }
+.pslider__nav--prev { left: 8px; }
+.pslider__nav--next { right: 8px; }
+.pslider__dots { display: flex; justify-content: center; gap: 6px; padding-top: 8px; }
+.pslider__dot { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 50%; background: var(--c-rule, #c9c2b4); cursor: pointer; transition: background 160ms ease, transform 160ms ease; }
+.pslider__dot[aria-current='true'] { background: var(--c-brass, #a07a3c); transform: scale(1.25); }
+@media (prefers-reduced-motion: reduce) { .pslider__track { transition: none; } }

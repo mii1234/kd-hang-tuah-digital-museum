@@ -20,3 +20,11 @@
 .comp-card__section { font-size: var(--fs-xs); color: var(--c-ink-soft); }
 .comp-card__foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s-2); margin-top: auto; padding-top: var(--s-2); border-top: 1px solid var(--c-rule); }
 .comp-card__count { display: inline-flex; align-items: center; gap: var(--s-1); font-size: var(--fs-xs); color: var(--c-ink-soft); }
+
+/* cards with several photographs: a slider above, the text as the open button */
+.comp-card--multi { gap: 0; }
+.comp-card__open { display: flex; flex: 1; width: 100%; padding: 0; border: 0; background: transparent; text-align: left; color: inherit; font: inherit; cursor: pointer; }
+.comp-card__open:hover .comp-card__name { text-decoration: underline; text-decoration-color: var(--c-brass); text-underline-offset: 0.2em; }
+.comp-card--multi .pslider__dots { position: absolute; left: 0; right: 0; bottom: 8px; padding: 0; }
+.comp-card--multi .pslider__dot { background: rgba(255, 255, 255, 0.6); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25); }
+.comp-card--multi .pslider__dot[aria-current='true'] { background: #fff; }

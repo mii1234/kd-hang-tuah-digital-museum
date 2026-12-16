@@ -139,10 +139,12 @@
     "Description": "Forward deck carrying the forward gun position, conventionally called 'A'. Recorded on site as 'galadak Haluan (A gun)'.",
     "Ship_Section": "Deck 1",
     "Image_URLs": [
-      "/images/components/deck-1-forecastle-a-gun-1.jpg"
+      "/images/components/deck-1-forecastle-a-gun-1.jpg",
+      "/images/components/deck-1-forecastle-a-gun-2.jpg",
+      "/images/components/deck-1-forecastle-a-gun-3.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026",
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026 (photograph 1); owner's photographs, 16 Dec 2026 (photographs 2 and 3)",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -200,7 +202,7 @@
       "/images/components/deck-2-chart-room-1.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": "Owner's photograph, sent 16 Dec 2026",
     "Source_IDs": [
       "SRC004"
     ],
@@ -519,10 +521,11 @@
     "Description": "Main propulsion machinery space. From 1997 it housed the two Wärtsilä 12SW28 main engines. Recorded on site as 'Engine Room'.",
     "Ship_Section": "Deck 3",
     "Image_URLs": [
-      "/images/components/deck-3-engine-room-1.jpeg"
+      "/images/components/deck-3-engine-room-1.jpeg",
+      "/images/components/deck-3-machinery-room-1.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": "Photograph 2: from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.31)",
     "Source_IDs": [
       "SRC004",
       "SRC002",
@@ -574,13 +577,14 @@
     "Component_Name": "Machinery Room",
     "Component_Name_MS": "Machinery Room",
     "Category": "Engine and Machinery",
-    "Description": "Auxiliary machinery space. Recorded on site as 'Machinery Room'.",
+    "Description": "Auxiliary machinery space. Recorded on site as 'Machinery Room'. The owner confirmed on 16 Dec 2026 that it is the engine room.",
     "Ship_Section": "Deck 3",
     "Image_URLs": [
-      "/images/components/deck-3-machinery-room-1.jpg"
+      "/images/components/deck-3-machinery-room-1.jpg",
+      "/images/components/deck-3-engine-room-1.jpeg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": "Photograph from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.31) (photograph 1); on-board photograph also shown under Engine Room (photograph 2)",
     "Source_IDs": [
       "SRC004",
       "SRC038"

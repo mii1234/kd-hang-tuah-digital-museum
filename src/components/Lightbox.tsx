@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
-import { ImageFrame } from './ImageFrame';
+import { PhotoSlider } from './PhotoSlider';
 import { useLang } from '../i18n/LanguageContext';
 import './Lightbox.css';
 
@@ -85,8 +85,8 @@ export function Lightbox({ items, index, onChange, onClose, title }: Props) {
               <ChevronLeft size={28} aria-hidden="true" />
             </button>
           )}
-          <div className="lightbox__image" key={index}>
-            <ImageFrame src={item.src} alt={item.alt} caption={item.caption} ratio="3 / 2" eager tone="dark" />
+          <div className="lightbox__image">
+            <PhotoSlider photos={items.map((x) => ({ src: x.src, alt: x.alt, caption: x.caption }))} index={Math.min(index, count - 1)} onIndexChange={onChange} controls={false} ratio="3 / 2" tone="dark" />
           </div>
           {count > 1 && (
             <button type="button" className="icon-btn lightbox__nav lightbox__nav--next" onClick={() => go(1)} aria-label={t('next_image')}>
