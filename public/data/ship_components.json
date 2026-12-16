@@ -350,44 +350,6 @@
     "Is_Demo_Data": false
   },
   {
-    "Component_ID": "CMP026",
-    "Component_Name": "Stor Bosun",
-    "Component_Name_MS": "Stor Bosun",
-    "Category": "Other Components",
-    "Description": "Store for deck equipment and supplies. Recorded on site as 'Stor Bosun'.",
-    "Ship_Section": "Deck 2",
-    "Image_URLs": [
-      "/images/components/deck-2-boatswain-s-store-1.jpg"
-    ],
-    "Image_Captions": [],
-    "Photo_Credit": "",
-    "Source_IDs": [
-      "SRC004",
-      "SRC038"
-    ],
-    "Verification": "Verified",
-    "Is_Demo_Data": false
-  },
-  {
-    "Component_ID": "CMP027",
-    "Component_Name": "Stor Teknikal",
-    "Component_Name_MS": "Stor Teknikal",
-    "Category": "Other Components",
-    "Description": "Store for technical spares and equipment. Recorded on site as 'Stor Teknikal'.",
-    "Ship_Section": "Deck 2",
-    "Image_URLs": [
-      "/images/components/deck-2-technical-store-1.jpg"
-    ],
-    "Image_Captions": [],
-    "Photo_Credit": "",
-    "Source_IDs": [
-      "SRC004",
-      "SRC038"
-    ],
-    "Verification": "Verified",
-    "Is_Demo_Data": false
-  },
-  {
     "Component_ID": "CMP028",
     "Component_Name": "Surau",
     "Component_Name_MS": "Surau",
@@ -526,25 +488,6 @@
     "Is_Demo_Data": false
   },
   {
-    "Component_ID": "CMP041",
-    "Component_Name": "Leading Hand Mess",
-    "Component_Name_MS": "Leading Hand Mess",
-    "Category": "Living Quarters",
-    "Description": "Mess for leading hands. Recorded on site as 'Leading Hand Mess'.",
-    "Ship_Section": "Deck 3",
-    "Image_URLs": [
-      "/images/components/deck-3-leading-hands-mess-1.jpg"
-    ],
-    "Image_Captions": [],
-    "Photo_Credit": "",
-    "Source_IDs": [
-      "SRC004",
-      "SRC038"
-    ],
-    "Verification": "Verified",
-    "Is_Demo_Data": false
-  },
-  {
     "Component_ID": "CMP042",
     "Component_Name": "Machinery Room",
     "Component_Name_MS": "Machinery Room",
@@ -584,44 +527,6 @@
     "Is_Demo_Data": false
   },
   {
-    "Component_ID": "CMP044",
-    "Component_Name": "OJT Mess",
-    "Component_Name_MS": "OJT Mess",
-    "Category": "Training Facilities",
-    "Description": "Mess for trainees on on-the-job training (OJT). Recorded on site as 'OJT Mess'.",
-    "Ship_Section": "Deck 3",
-    "Image_URLs": [
-      "/images/components/deck-3-on-the-job-training-mess-1.jpg"
-    ],
-    "Image_Captions": [],
-    "Photo_Credit": "",
-    "Source_IDs": [
-      "SRC004",
-      "SRC038"
-    ],
-    "Verification": "Verified",
-    "Is_Demo_Data": false
-  },
-  {
-    "Component_ID": "CMP045",
-    "Component_Name": "Seaman Mess",
-    "Component_Name_MS": "Seaman Mess",
-    "Category": "Living Quarters",
-    "Description": "Mess for seaman ratings. Recorded on site as 'Seaman Mess'.",
-    "Ship_Section": "Deck 3",
-    "Image_URLs": [
-      "/images/components/deck-3-seamen-s-mess-1.jpg"
-    ],
-    "Image_Captions": [],
-    "Photo_Credit": "",
-    "Source_IDs": [
-      "SRC004",
-      "SRC038"
-    ],
-    "Verification": "Verified",
-    "Is_Demo_Data": false
-  },
-  {
     "Component_ID": "CMP046",
     "Component_Name": "Steering Gear Compartment",
     "Component_Name_MS": "Steering Gear Compartment",
@@ -629,48 +534,12 @@
     "Description": "Houses the machinery that moves the rudders. Recorded on site as 'Steering Gear Compartment'.",
     "Ship_Section": "Deck 3",
     "Image_URLs": [
-      "/images/components/deck-3-steering-gear-compartment-1.jpg"
+      "/images/components/deck-3-steering-gear-compartment-1.jpg",
+      "/images/components/deck-3-steering-gear-compartment-2.jpg",
+      "/images/components/deck-3-steering-gear-compartment-3.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026",
-    "Source_IDs": [
-      "SRC004",
-      "SRC038"
-    ],
-    "Verification": "Verified",
-    "Is_Demo_Data": false
-  },
-  {
-    "Component_ID": "CMP047",
-    "Component_Name": "Supply Mess",
-    "Component_Name_MS": "Supply Mess",
-    "Category": "Living Quarters",
-    "Description": "Mess for supply branch ratings. Recorded on site as 'Supply Mess'.",
-    "Ship_Section": "Deck 3",
-    "Image_URLs": [
-      "/images/components/deck-3-supply-branch-mess-1.jpg"
-    ],
-    "Image_Captions": [],
-    "Photo_Credit": "",
-    "Source_IDs": [
-      "SRC004",
-      "SRC038"
-    ],
-    "Verification": "Verified",
-    "Is_Demo_Data": false
-  },
-  {
-    "Component_ID": "CMP048",
-    "Component_Name": "Technical Mess",
-    "Component_Name_MS": "Technical Mess",
-    "Category": "Living Quarters",
-    "Description": "Mess for technical branch ratings. Recorded on site as 'Technical Mess'.",
-    "Ship_Section": "Deck 3",
-    "Image_URLs": [
-      "/images/components/deck-3-technical-branch-mess-1.jpg"
-    ],
-    "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026 (photograph 1); owner's photographs, 16 Dec 2026 (photographs 2 and 3)",
     "Source_IDs": [
       "SRC004",
       "SRC038"

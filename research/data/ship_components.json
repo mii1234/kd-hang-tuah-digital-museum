@@ -1605,8 +1605,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Public_Status": "Published",
-    "Public_Note": "",
+    "Public_Status": "Withheld",
+    "Public_Note": "Removed from Life Onboard by the owner, 16 Dec 2026.",
     "Change_Log": [
       {
         "Version": "v6",
@@ -1630,6 +1630,24 @@
         "After": "Stor Bosun",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Status",
+        "Before": "Published",
+        "After": "Withheld",
+        "Evidence": "Owner: remove this card from Life Onboard (no photograph)",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Note",
+        "Before": "",
+        "After": "Removed from Life Onboard by the owner, 16 Dec 2026.",
+        "Evidence": "Owner, 16 Dec 2026",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -1651,8 +1669,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Public_Status": "Published",
-    "Public_Note": "",
+    "Public_Status": "Withheld",
+    "Public_Note": "Removed from Life Onboard by the owner, 16 Dec 2026.",
     "Change_Log": [
       {
         "Version": "v6",
@@ -1676,6 +1694,24 @@
         "After": "Stor Teknikal",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Status",
+        "Before": "Published",
+        "After": "Withheld",
+        "Evidence": "Owner: remove this card from Life Onboard (no photograph)",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Note",
+        "Before": "",
+        "After": "Removed from Life Onboard by the owner, 16 Dec 2026.",
+        "Evidence": "Owner, 16 Dec 2026",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -2356,8 +2392,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Public_Status": "Published",
-    "Public_Note": "",
+    "Public_Status": "Withheld",
+    "Public_Note": "Removed from Life Onboard by the owner, 16 Dec 2026.",
     "Change_Log": [
       {
         "Version": "v6",
@@ -2390,6 +2426,24 @@
         "After": "Leading Hand Mess",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Status",
+        "Before": "Published",
+        "After": "Withheld",
+        "Evidence": "Owner: remove this card from Life Onboard (no photograph)",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Note",
+        "Before": "",
+        "After": "Removed from Life Onboard by the owner, 16 Dec 2026.",
+        "Evidence": "Owner, 16 Dec 2026",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -2587,8 +2641,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Public_Status": "Published",
-    "Public_Note": "",
+    "Public_Status": "Withheld",
+    "Public_Note": "Removed from Life Onboard by the owner, 16 Dec 2026.",
     "Change_Log": [
       {
         "Version": "v6",
@@ -2621,6 +2675,24 @@
         "After": "OJT Mess",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Status",
+        "Before": "Published",
+        "After": "Withheld",
+        "Evidence": "Owner: remove this card from Life Onboard (no photograph)",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Note",
+        "Before": "",
+        "After": "Removed from Life Onboard by the owner, 16 Dec 2026.",
+        "Evidence": "Owner, 16 Dec 2026",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -2642,8 +2714,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Public_Status": "Published",
-    "Public_Note": "",
+    "Public_Status": "Withheld",
+    "Public_Note": "Removed from Life Onboard by the owner, 16 Dec 2026.",
     "Change_Log": [
       {
         "Version": "v6",
@@ -2676,6 +2748,24 @@
         "After": "Seaman Mess",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Status",
+        "Before": "Published",
+        "After": "Withheld",
+        "Evidence": "Owner: remove this card from Life Onboard (no photograph)",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Note",
+        "Before": "",
+        "After": "Removed from Life Onboard by the owner, 16 Dec 2026.",
+        "Evidence": "Owner, 16 Dec 2026",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -2687,10 +2777,12 @@
     "Description": "Houses the machinery that moves the rudders. Recorded on site as 'Steering Gear Compartment'.",
     "Ship_Section": "Deck 3",
     "Image_URLs": [
-      "/images/components/deck-3-steering-gear-compartment-1.jpg"
+      "/images/components/deck-3-steering-gear-compartment-1.jpg",
+      "/images/components/deck-3-steering-gear-compartment-2.jpg",
+      "/images/components/deck-3-steering-gear-compartment-3.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": "Project photograph, 360° survey on board, 26 Nov 2026 (photograph 1); owner's photographs, 16 Dec 2026 (photographs 2 and 3)",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -2746,6 +2838,30 @@
         "After": "Steering Gear Compartment",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Image_URLs",
+        "Before": [
+          "/images/components/deck-3-steering-gear-compartment-1.jpg"
+        ],
+        "After": [
+          "/images/components/deck-3-steering-gear-compartment-1.jpg",
+          "/images/components/deck-3-steering-gear-compartment-2.jpg",
+          "/images/components/deck-3-steering-gear-compartment-3.jpg"
+        ],
+        "Evidence": "Owner's photographs of the steering gear",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Photo_Credit",
+        "Before": "",
+        "After": "Project photograph, 360° survey on board, 26 Nov 2026 (photograph 1); owner's photographs, 16 Dec 2026 (photographs 2 and 3)",
+        "Evidence": "Owner's photographs",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ],
     "TLDM_Evidence": [
@@ -2774,8 +2890,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Public_Status": "Published",
-    "Public_Note": "",
+    "Public_Status": "Withheld",
+    "Public_Note": "Removed from Life Onboard by the owner, 16 Dec 2026.",
     "Change_Log": [
       {
         "Version": "v6",
@@ -2808,6 +2924,24 @@
         "After": "Supply Mess",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Status",
+        "Before": "Published",
+        "After": "Withheld",
+        "Evidence": "Owner: remove this card from Life Onboard (no photograph)",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Note",
+        "Before": "",
+        "After": "Removed from Life Onboard by the owner, 16 Dec 2026.",
+        "Evidence": "Owner, 16 Dec 2026",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
@@ -2829,8 +2963,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Public_Status": "Published",
-    "Public_Note": "",
+    "Public_Status": "Withheld",
+    "Public_Note": "Removed from Life Onboard by the owner, 16 Dec 2026.",
     "Change_Log": [
       {
         "Version": "v6",
@@ -2863,6 +2997,24 @@
         "After": "Technical Mess",
         "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
         "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Status",
+        "Before": "Published",
+        "After": "Withheld",
+        "Evidence": "Owner: remove this card from Life Onboard (no photograph)",
+        "Decision": "Owner, 16 Dec 2026"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Public_Note",
+        "Before": "",
+        "After": "Removed from Life Onboard by the owner, 16 Dec 2026.",
+        "Evidence": "Owner, 16 Dec 2026",
+        "Decision": "Owner, 16 Dec 2026"
       }
     ]
   },
