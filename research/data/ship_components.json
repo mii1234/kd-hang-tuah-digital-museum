@@ -2,7 +2,7 @@
   {
     "Component_ID": "CMP001",
     "Component_Name": "Bridge",
-    "Component_Name_MS": "Anjungan",
+    "Component_Name_MS": "Bridge",
     "Category": "Bridge and Navigation",
     "Description": "The ship's main control position, from which she was conned and navigated. Recorded on site as 'bridge'.",
     "Ship_Section": "Deck 01",
@@ -33,6 +33,15 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): 01 deck 'BRIDGE'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "Anjungan",
+        "After": "Bridge",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
@@ -58,8 +67,8 @@
   },
   {
     "Component_ID": "CMP003",
-    "Component_Name": "Y gun position",
-    "Component_Name_MS": "",
+    "Component_Name": "Y Gun",
+    "Component_Name_MS": "Y Gun",
     "Category": "Armament",
     "Description": "The after gun position, conventionally called 'Y'. Confirm which gun is mounted here today. Recorded on site as 'y gun'.",
     "Ship_Section": "Deck 01",
@@ -117,13 +126,31 @@
         "After": "D-07: position confirmed by the TLDM 01 deck plan; 'Confirm which gun is mounted here today' removed from the public text.",
         "Evidence": "SRC038 pp.28–32 (deck plans)",
         "Decision": "D-07 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Y gun position",
+        "After": "Y Gun",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "Y Gun",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP004",
-    "Component_Name": "Officer under training cabin 5",
-    "Component_Name_MS": "",
+    "Component_Name": "O.U.T Cabin 5",
+    "Component_Name_MS": "O.U.T Cabin 5",
     "Category": "Training Facilities",
     "Description": "Cabin for officers under training (OUT). Recorded on site as 'o.u.t cabin 5'.",
     "Ship_Section": "Deck 01",
@@ -138,12 +165,32 @@
     "Verification": "Verified",
     "Is_Demo_Data": false,
     "Public_Status": "Published",
-    "Public_Note": ""
+    "Public_Note": "",
+    "Change_Log": [
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Officer under training cabin 5",
+        "After": "O.U.T Cabin 5",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "O.U.T Cabin 5",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      }
+    ]
   },
   {
     "Component_ID": "CMP005",
-    "Component_Name": "Officers under training wardroom",
-    "Component_Name_MS": "",
+    "Component_Name": "OUT Wardroom",
+    "Component_Name_MS": "OUT Wardroom",
     "Category": "Training Facilities",
     "Description": "Mess and lounge for officers under training (OUT). Recorded on site as 'out wardroom'.",
     "Ship_Section": "Deck 01",
@@ -174,6 +221,24 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): 01 deck 'OUT WARDROOM'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Officers under training wardroom",
+        "After": "OUT Wardroom",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "OUT Wardroom",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
@@ -219,8 +284,8 @@
   },
   {
     "Component_ID": "CMP008",
-    "Component_Name": "Communications centre (COMCEN)",
-    "Component_Name_MS": "Bilik Pusat Komunikasi",
+    "Component_Name": "COMCEN",
+    "Component_Name_MS": "COMCEN",
     "Category": "Communication Equipment",
     "Description": "Where signals were sent, received and handled. Recorded on site as 'comcen'.",
     "Ship_Section": "Deck 1",
@@ -260,12 +325,30 @@
         "After": "Bilik Pusat Komunikasi",
         "Evidence": "SRC038 p.34",
         "Decision": "D-07 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Communications centre (COMCEN)",
+        "After": "COMCEN",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "Bilik Pusat Komunikasi",
+        "After": "COMCEN",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP009",
-    "Component_Name": "Commanding officer's office",
+    "Component_Name": "Pejabat Pegawai Memerintah",
     "Component_Name_MS": "Pejabat Pegawai Memerintah",
     "Category": "Other Components",
     "Description": "Office of the ship's commanding officer. Recorded on site as 'pejabat pegawai memerintah'.",
@@ -297,13 +380,22 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.1 deck 'PEJABAT PEGAWAI MEMERINTAH'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Commanding officer's office",
+        "After": "Pejabat Pegawai Memerintah",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP010",
-    "Component_Name": "Port boat deck",
-    "Component_Name_MS": "",
+    "Component_Name": "Port Boat Deck",
+    "Component_Name_MS": "Port Boat Deck",
     "Category": "Deck",
     "Description": "Deck area on the port (left) side where the ship's boats were carried. Recorded on site as 'port boat deck'.",
     "Ship_Section": "Deck 1",
@@ -334,13 +426,31 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.1 deck 'PORT BOAT DECK'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Port boat deck",
+        "After": "Port Boat Deck",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "Port Boat Deck",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP011",
-    "Component_Name": "Starboard boat deck",
-    "Component_Name_MS": "",
+    "Component_Name": "Stbd Boat Deck",
+    "Component_Name_MS": "Stbd Boat Deck",
     "Category": "Deck",
     "Description": "Deck area on the starboard (right) side where the ship's boats were carried. Recorded on site as 'stbd boat deck'.",
     "Ship_Section": "Deck 1",
@@ -348,7 +458,7 @@
       "/images/components/deck-1-starboard-boat-deck-1.jpg"
     ],
     "Image_Captions": [],
-    "Photo_Credit": "",
+    "Photo_Credit": "Photograph from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.7), approved by the owner 16 Dec 2026",
     "Source_IDs": [
       "SRC004",
       "SRC038"
@@ -371,13 +481,40 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.1 deck 'STBD BOAT DECK'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Starboard boat deck",
+        "After": "Stbd Boat Deck",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "Stbd Boat Deck",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Photo_Credit",
+        "Before": "",
+        "After": "Photograph from the KD Hang Tuah coffee-table book draft (template 2, fig. 3.7), approved by the owner 16 Dec 2026",
+        "Evidence": "Coffee-table book draft 'Copy of coffee table template2.pdf' p.4, fig. 3.7 (boat deck; sea side, no jetty in view, so starboard)",
+        "Decision": "Owner approved candidate A, 16 Dec 2026"
       }
     ]
   },
   {
     "Component_ID": "CMP012",
-    "Component_Name": "Forecastle (A gun)",
-    "Component_Name_MS": "Geladak Haluan (A gun)",
+    "Component_Name": "Geladak Haluan (A Gun)",
+    "Component_Name_MS": "Geladak Haluan (A Gun)",
     "Category": "Armament",
     "Description": "Forward deck carrying the forward gun position, conventionally called 'A'. Recorded on site as 'galadak Haluan (A gun)'.",
     "Ship_Section": "Deck 1",
@@ -408,13 +545,31 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.1 deck 'GELADAK HALUAN (A GUN)'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Forecastle (A gun)",
+        "After": "Geladak Haluan (A Gun)",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "Geladak Haluan (A gun)",
+        "After": "Geladak Haluan (A Gun)",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP013",
-    "Component_Name": "Helicopter deck",
-    "Component_Name_MS": "",
+    "Component_Name": "Helideck",
+    "Component_Name_MS": "Helideck",
     "Category": "Deck",
     "Description": "Landing platform for a light helicopter; the ship had no hangar. Recorded on site as 'helideck'.",
     "Ship_Section": "Deck 1",
@@ -445,13 +600,31 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.1 deck 'HELIDECK'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Helicopter deck",
+        "After": "Helideck",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "Helideck",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP014",
-    "Component_Name": "Aft switchboard",
-    "Component_Name_MS": "",
+    "Component_Name": "Aft Switchboard",
+    "Component_Name_MS": "Aft Switchboard",
     "Category": "Engine and Machinery",
     "Description": "Electrical switchboard serving the after part of the ship. Recorded on site as 'AFT Switchboard'.",
     "Ship_Section": "Deck 2",
@@ -482,12 +655,30 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.2 deck 'AFT SWITCHBOARD'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Aft switchboard",
+        "After": "Aft Switchboard",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "Aft Switchboard",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP015",
-    "Component_Name": "Chart room",
+    "Component_Name": "Bilik Peta",
     "Component_Name_MS": "Bilik Peta",
     "Category": "Bridge and Navigation",
     "Description": "Where charts were kept and the ship's position was plotted. Recorded on site as 'Bilik Peta'.",
@@ -503,12 +694,23 @@
     "Verification": "Verified",
     "Is_Demo_Data": false,
     "Public_Status": "Published",
-    "Public_Note": ""
+    "Public_Note": "",
+    "Change_Log": [
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Chart room",
+        "After": "Bilik Peta",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      }
+    ]
   },
   {
     "Component_ID": "CMP016",
     "Component_Name": "Classroom",
-    "Component_Name_MS": "Bilik Kuliah",
+    "Component_Name_MS": "Classroom",
     "Category": "Training Facilities",
     "Description": "Teaching space used during the ship's training role. Recorded on site as 'Classroom'.",
     "Ship_Section": "Deck 2",
@@ -548,13 +750,22 @@
         "After": "Bilik Kuliah",
         "Evidence": "SRC038 p.36",
         "Decision": "D-07 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "Bilik Kuliah",
+        "After": "Classroom",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP017",
-    "Component_Name": "Damage control headquarters (DCHQ)",
-    "Component_Name_MS": "Bilik Kawalan Kerosakan",
+    "Component_Name": "DCHQ",
+    "Component_Name_MS": "DCHQ",
     "Category": "Safety Equipment",
     "Description": "Centre for coordinating firefighting and damage control. Recorded on site as 'DCHQ'.",
     "Ship_Section": "Deck 2",
@@ -594,13 +805,31 @@
         "After": "Bilik Kawalan Kerosakan",
         "Evidence": "SRC038 p.35",
         "Decision": "D-07 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Damage control headquarters (DCHQ)",
+        "After": "DCHQ",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "Bilik Kawalan Kerosakan",
+        "After": "DCHQ",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP018",
-    "Component_Name": "Forward switchboard",
-    "Component_Name_MS": "",
+    "Component_Name": "Fwd Switchboard",
+    "Component_Name_MS": "Fwd Switchboard",
     "Category": "Engine and Machinery",
     "Description": "Electrical switchboard serving the forward part of the ship. Recorded on site as 'FWD Switchboard'.",
     "Ship_Section": "Deck 2",
@@ -631,13 +860,31 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.2 deck 'FWD SWITCHBOARD'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Forward switchboard",
+        "After": "Fwd Switchboard",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "Fwd Switchboard",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP019",
     "Component_Name": "Galley",
-    "Component_Name_MS": "",
+    "Component_Name_MS": "Galley",
     "Category": "Living Quarters",
     "Description": "The ship's kitchen. Recorded on site as 'Galley'.",
     "Ship_Section": "Deck 2",
@@ -668,13 +915,22 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.2 deck 'GALLEY'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "Galley",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP020",
-    "Component_Name": "Junior rates' dining hall",
-    "Component_Name_MS": "",
+    "Component_Name": "J.R Dining Hall",
+    "Component_Name_MS": "J.R Dining Hall",
     "Category": "Living Quarters",
     "Description": "Dining hall for junior ratings. Recorded on site as 'J.R Dining Hall'.",
     "Ship_Section": "Deck 2",
@@ -720,6 +976,24 @@
         ],
         "Evidence": "see TLDM_Evidence",
         "Decision": "Phase 2 review"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Junior rates' dining hall",
+        "After": "J.R Dining Hall",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "J.R Dining Hall",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ],
     "TLDM_Evidence": [
@@ -733,7 +1007,7 @@
   {
     "Component_ID": "CMP021",
     "Component_Name": "Library",
-    "Component_Name_MS": "Perpustakaan Kapal",
+    "Component_Name_MS": "Library",
     "Category": "Training Facilities",
     "Description": "Reading and study space. Recorded on site as 'Library'.",
     "Ship_Section": "Deck 2",
@@ -773,13 +1047,22 @@
         "After": "Perpustakaan Kapal",
         "Evidence": "SRC038 p.34",
         "Decision": "D-07 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "Perpustakaan Kapal",
+        "After": "Library",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP022",
-    "Component_Name": "Marine engineering workshop",
-    "Component_Name_MS": "",
+    "Component_Name": "ME Workshop",
+    "Component_Name_MS": "ME Workshop",
     "Category": "Engine and Machinery",
     "Description": "Workshop for maintaining the ship's machinery. Recorded on site as 'ME Workshop'.",
     "Ship_Section": "Deck 2",
@@ -825,6 +1108,24 @@
         ],
         "Evidence": "see TLDM_Evidence",
         "Decision": "Phase 2 review"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Marine engineering workshop",
+        "After": "ME Workshop",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "ME Workshop",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ],
     "TLDM_Evidence": [
@@ -837,8 +1138,8 @@
   },
   {
     "Component_ID": "CMP023",
-    "Component_Name": "Senior rates' club and mess",
-    "Component_Name_MS": "",
+    "Component_Name": "S.R Club & Mess",
+    "Component_Name_MS": "S.R Club & Mess",
     "Category": "Living Quarters",
     "Description": "Mess and recreation space for senior ratings. Recorded on site as 'S.R Club and Mess'.",
     "Ship_Section": "Deck 2",
@@ -884,6 +1185,24 @@
         ],
         "Evidence": "see TLDM_Evidence",
         "Decision": "Phase 2 review"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Senior rates' club and mess",
+        "After": "S.R Club & Mess",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "S.R Club & Mess",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ],
     "TLDM_Evidence": [
@@ -945,7 +1264,7 @@
   },
   {
     "Component_ID": "CMP025",
-    "Component_Name": "Sickbay",
+    "Component_Name": "Sick Bay",
     "Component_Name_MS": "Sick Bay",
     "Category": "Living Quarters",
     "Description": "The ship's medical treatment room. Recorded on site as 'Sickbay'.",
@@ -986,12 +1305,21 @@
         "After": "Sick Bay",
         "Evidence": "SRC038 p.38 (English term as written)",
         "Decision": "D-07 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Sickbay",
+        "After": "Sick Bay",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP026",
-    "Component_Name": "Boatswain's store",
+    "Component_Name": "Stor Bosun",
     "Component_Name_MS": "Stor Bosun",
     "Category": "Other Components",
     "Description": "Store for deck equipment and supplies. Recorded on site as 'Stor Bosun'.",
@@ -1023,12 +1351,21 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.2 deck 'STOR BOSUN'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Boatswain's store",
+        "After": "Stor Bosun",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP027",
-    "Component_Name": "Technical store",
+    "Component_Name": "Stor Teknikal",
     "Component_Name_MS": "Stor Teknikal",
     "Category": "Other Components",
     "Description": "Store for technical spares and equipment. Recorded on site as 'Stor Teknikal'.",
@@ -1060,12 +1397,21 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.2 deck 'STOR TEKNIKAL'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Technical store",
+        "After": "Stor Teknikal",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP028",
-    "Component_Name": "Prayer room (surau)",
+    "Component_Name": "Surau",
     "Component_Name_MS": "Surau",
     "Category": "Living Quarters",
     "Description": "Prayer room for Muslim crew members. Recorded on site as 'Surau'.",
@@ -1097,13 +1443,22 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.2 deck 'SURAU'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Prayer room (surau)",
+        "After": "Surau",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP029",
     "Component_Name": "Wardroom",
-    "Component_Name_MS": "Wisma Pegawai",
+    "Component_Name_MS": "Wardroom",
     "Category": "Living Quarters",
     "Description": "Officers' mess. Recorded on site as 'Wardroom'.",
     "Ship_Section": "Deck 2",
@@ -1143,13 +1498,22 @@
         "After": "Wisma Pegawai",
         "Evidence": "SRC038 p.38",
         "Decision": "D-07 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "Wisma Pegawai",
+        "After": "Wardroom",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP030",
-    "Component_Name": "Wheelhouse",
-    "Component_Name_MS": "Wheelhouse",
+    "Component_Name": "Wheel House",
+    "Component_Name_MS": "Wheel House",
     "Category": "Bridge and Navigation",
     "Description": "Where the ship was steered. Recorded on site as 'Wheel House'.",
     "Ship_Section": "Deck 2",
@@ -1189,6 +1553,24 @@
         "After": "Wheelhouse",
         "Evidence": "SRC038 p.35 (English term as written)",
         "Decision": "D-07 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Wheelhouse",
+        "After": "Wheel House",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "Wheelhouse",
+        "After": "Wheel House",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
@@ -1274,8 +1656,8 @@
   },
   {
     "Component_ID": "CMP035",
-    "Component_Name": "Training bridge",
-    "Component_Name_MS": "Anjungan Latihan",
+    "Component_Name": "Training Bridge",
+    "Component_Name_MS": "Training Bridge",
     "Category": "Training Facilities",
     "Description": "Bridge used for training officers in navigation and ship handling. Recorded on site as 'training brigde'.",
     "Ship_Section": "Deck 02",
@@ -1324,6 +1706,24 @@
         "After": "Phase 2 (D-07): STD history added from SRC038 p.12.",
         "Evidence": "SRC038 p.12",
         "Decision": "D-07 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Training bridge",
+        "After": "Training Bridge",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "Anjungan Latihan",
+        "After": "Training Bridge",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
@@ -1393,8 +1793,8 @@
   },
   {
     "Component_ID": "CMP038",
-    "Component_Name": "Cable locker",
-    "Component_Name_MS": "Bilik Penyimpanan Rantai Sauh",
+    "Component_Name": "Cable Locker",
+    "Component_Name_MS": "Cable Locker",
     "Category": "Deck",
     "Description": "Compartment where the anchor cable is stowed. Recorded on site as 'Cable Locker'.",
     "Ship_Section": "Deck 3",
@@ -1434,13 +1834,31 @@
         "After": "Bilik Penyimpanan Rantai Sauh",
         "Evidence": "SRC038 p.37",
         "Decision": "D-07 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Cable locker",
+        "After": "Cable Locker",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "Bilik Penyimpanan Rantai Sauh",
+        "After": "Cable Locker",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP039",
-    "Component_Name": "Engine room",
-    "Component_Name_MS": "",
+    "Component_Name": "Engine Room",
+    "Component_Name_MS": "Engine Room",
     "Category": "Engine and Machinery",
     "Description": "Main propulsion machinery space. From 1997 it housed the two Wärtsilä 12SW28 main engines. Recorded on site as 'Engine Room'.",
     "Ship_Section": "Deck 3",
@@ -1471,13 +1889,31 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.3 deck 'ENGINE ROOM'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Engine room",
+        "After": "Engine Room",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "Engine Room",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP040",
-    "Component_Name": "Generator room",
-    "Component_Name_MS": "",
+    "Component_Name": "Generator Room",
+    "Component_Name_MS": "Generator Room",
     "Category": "Engine and Machinery",
     "Description": "Space housing the ship's electrical generators. Recorded on site as 'Generator Room'.",
     "Ship_Section": "Deck 3",
@@ -1508,13 +1944,31 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.3 deck 'GENERATOR ROOM'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Generator room",
+        "After": "Generator Room",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "Generator Room",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP041",
-    "Component_Name": "Leading hands' mess",
-    "Component_Name_MS": "",
+    "Component_Name": "Leading Hand Mess",
+    "Component_Name_MS": "Leading Hand Mess",
     "Category": "Living Quarters",
     "Description": "Mess for leading hands. Recorded on site as 'Leading Hand Mess'.",
     "Ship_Section": "Deck 3",
@@ -1545,13 +1999,31 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.3 deck 'LEADING HAND MESS'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Leading hands' mess",
+        "After": "Leading Hand Mess",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "Leading Hand Mess",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP042",
-    "Component_Name": "Machinery room",
-    "Component_Name_MS": "",
+    "Component_Name": "Machinery Room",
+    "Component_Name_MS": "Machinery Room",
     "Category": "Engine and Machinery",
     "Description": "Auxiliary machinery space. Recorded on site as 'Machinery Room'.",
     "Ship_Section": "Deck 3",
@@ -1582,13 +2054,31 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.3 deck 'MACHINERY ROOM'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Machinery room",
+        "After": "Machinery Room",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "Machinery Room",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP043",
-    "Component_Name": "Machinery control room (MCR)",
-    "Component_Name_MS": "Bilik Kawalan Jentera Utama",
+    "Component_Name": "MCR",
+    "Component_Name_MS": "MCR",
     "Category": "Engine and Machinery",
     "Description": "Where engineers monitored and controlled the ship's machinery. Recorded on site as 'MCR'.",
     "Ship_Section": "Deck 3",
@@ -1628,13 +2118,31 @@
         "After": "Bilik Kawalan Jentera Utama",
         "Evidence": "SRC038 p.37",
         "Decision": "D-07 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Machinery control room (MCR)",
+        "After": "MCR",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "Bilik Kawalan Jentera Utama",
+        "After": "MCR",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP044",
-    "Component_Name": "On-the-job training mess",
-    "Component_Name_MS": "",
+    "Component_Name": "OJT Mess",
+    "Component_Name_MS": "OJT Mess",
     "Category": "Training Facilities",
     "Description": "Mess for trainees on on-the-job training (OJT). Recorded on site as 'OJT Mess'.",
     "Ship_Section": "Deck 3",
@@ -1665,13 +2173,31 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.3 deck 'OJT MESS'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "On-the-job training mess",
+        "After": "OJT Mess",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "OJT Mess",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP045",
-    "Component_Name": "Seamen's mess",
-    "Component_Name_MS": "",
+    "Component_Name": "Seaman Mess",
+    "Component_Name_MS": "Seaman Mess",
     "Category": "Living Quarters",
     "Description": "Mess for seaman ratings. Recorded on site as 'Seaman Mess'.",
     "Ship_Section": "Deck 3",
@@ -1702,13 +2228,31 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.3 deck 'SEAMAN MESS'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Seamen's mess",
+        "After": "Seaman Mess",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "Seaman Mess",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP046",
-    "Component_Name": "Steering gear compartment",
-    "Component_Name_MS": "",
+    "Component_Name": "Steering Gear Compartment",
+    "Component_Name_MS": "Steering Gear Compartment",
     "Category": "Engine and Machinery",
     "Description": "Houses the machinery that moves the rudders. Recorded on site as 'Steering Gear Compartment'.",
     "Ship_Section": "Deck 3",
@@ -1754,6 +2298,24 @@
         ],
         "Evidence": "see TLDM_Evidence",
         "Decision": "Phase 2 review"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Steering gear compartment",
+        "After": "Steering Gear Compartment",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "Steering Gear Compartment",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ],
     "TLDM_Evidence": [
@@ -1766,8 +2328,8 @@
   },
   {
     "Component_ID": "CMP047",
-    "Component_Name": "Supply branch mess",
-    "Component_Name_MS": "",
+    "Component_Name": "Supply Mess",
+    "Component_Name_MS": "Supply Mess",
     "Category": "Living Quarters",
     "Description": "Mess for supply branch ratings. Recorded on site as 'Supply Mess'.",
     "Ship_Section": "Deck 3",
@@ -1798,13 +2360,31 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.3 deck 'SUPPLY MESS'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Supply branch mess",
+        "After": "Supply Mess",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "Supply Mess",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
   {
     "Component_ID": "CMP048",
-    "Component_Name": "Technical branch mess",
-    "Component_Name_MS": "",
+    "Component_Name": "Technical Mess",
+    "Component_Name_MS": "Technical Mess",
     "Category": "Living Quarters",
     "Description": "Mess for technical branch ratings. Recorded on site as 'Technical Mess'.",
     "Ship_Section": "Deck 3",
@@ -1835,6 +2415,24 @@
         ],
         "Evidence": "SRC038 pp.28–32 (deck plans): No.3 deck 'TECHNICAL MESS'",
         "Decision": "Phase 2: deck plan agrees"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name",
+        "Before": "Technical branch mess",
+        "After": "Technical Mess",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-16",
+        "Field": "Component_Name_MS",
+        "Before": "",
+        "After": "Technical Mess",
+        "Evidence": "Owner's deck floor plans (WhatsApp photographs, 10 Dec 2026, 'PELAN LANTAI KAPAL' No.1, 01, No.2, No.3 decks)",
+        "Decision": "Owner, 16 Dec 2026: use the familiar names on the floor plans, in English and Bahasa Melayu"
       }
     ]
   },
