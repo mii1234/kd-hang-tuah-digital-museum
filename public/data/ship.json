@@ -65,9 +65,9 @@
         "SRC017",
         "SRC038"
       ],
-      "Image_URL": "",
-      "Image_Caption": "",
-      "Image_Credit": ""
+      "Image_URL": "/images/ship/kd-hang-tuah-lumut-drone-profile.jpg",
+      "Image_Caption": "The hull that Yarrow built at Scotstoun as Black Star, seen at Lumut naval base on 26 November 2026.",
+      "Image_Credit": "Project drone photograph"
     },
     {
       "Section_ID": "hms-mermaid",
@@ -83,9 +83,9 @@
         "SRC051",
         "SRC038"
       ],
-      "Image_URL": "",
-      "Image_Caption": "",
-      "Image_Credit": ""
+      "Image_URL": "/images/events/evt012-icgv-baldur-1976.jpg",
+      "Image_Caption": "HMS Mermaid and the Icelandic Coast Guard vessel Baldur, 6 May 1976, during the Cod Wars.",
+      "Image_Credit": "Photography by G. Wicks (as printed); ship's archive"
     },
     {
       "Section_ID": "voyage-home",
@@ -102,9 +102,9 @@
         "SRC007",
         "SRC009"
       ],
-      "Image_URL": "",
-      "Image_Caption": "",
-      "Image_Credit": ""
+      "Image_URL": "/images/archive/southampton-commissioning-parade-1977.jpg",
+      "Image_Caption": "The ship's company paraded beside KD Hang Tuah at Southampton for her naming and commissioning ceremony, July 1977.",
+      "Image_Credit": "Ship's archive (Album F76)"
     },
     {
       "Section_ID": "malaysian-service",
@@ -122,9 +122,9 @@
         "SRC050",
         "SRC040"
       ],
-      "Image_URL": "",
-      "Image_Caption": "",
-      "Image_Credit": ""
+      "Image_URL": "/images/archive/kd-hang-tuah-under-way-2009.jpg",
+      "Image_Caption": "KD Hang Tuah (76) under way; the camera dates the photograph to 7 February 2009, at the start of the Op Fajar deployment.",
+      "Image_Credit": "Ship's archive"
     },
     {
       "Section_ID": "re-engining",
@@ -135,9 +135,9 @@
         "SRC002",
         "SRC038"
       ],
-      "Image_URL": "",
-      "Image_Caption": "",
-      "Image_Credit": ""
+      "Image_URL": "/images/components/deck-3-engine-room-3.jpg",
+      "Image_Caption": "One of the ship's main engines in the engine room, photographed in 2026; the ship was re-engined in 1994–1997.",
+      "Image_Credit": "Owner's photograph, 16 December 2026"
     },
     {
       "Section_ID": "preservation",
@@ -151,9 +151,9 @@
         "SRC012",
         "SRC014"
       ],
-      "Image_URL": "",
-      "Image_Caption": "",
-      "Image_Credit": ""
+      "Image_URL": "/images/events/27julyperak.png",
+      "Image_Caption": "KD Hang Tuah is handed over to the Perak state government at Lumut, 27 July 2026.",
+      "Image_Credit": "Handover photograph; photographer not recorded"
     }
   ],
   "Specifications": [

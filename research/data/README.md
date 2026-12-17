@@ -32,3 +32,4 @@ Change_Log with Version "v7"; `research/private-checks.json` no longer lists Sal
 - Owner, 16 Dec 2026 (later): Switchboard photographs; inside-the-deep-freeze photograph (coffee-table fig. 3.37); CMP023 renamed Wisma Bintara and CMP029 renamed Wisma Pegawai, as written on the owner's labelled photographs (CMP053 matched).
 - Owner, 16 Dec 2026 (afternoon): Leading Hand Mess, OJT Mess, Seaman Mess, Supply Mess, Technical Mess, Stor Bosun and Stor Teknikal removed from Life Onboard (withheld; records kept); two owner photographs added to the Steering Gear Compartment.
 - Owner, 17 Dec 2026: planned museum site LOC028 (4.235167, 100.6405) from the owner's coordinates, source SRC063.
+- Owner, 17 Dec 2026: a photograph beside each chapter of the ship's story (ship.json Sections); two new archive images (Southampton commissioning parade 1977; KD Hang Tuah under way, camera date 7 Feb 2009).
