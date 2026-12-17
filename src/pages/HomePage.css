@@ -1,5 +1,22 @@
-/* ---- Hero */
-.hero { position: relative; padding-top: var(--s-8); overflow: hidden; }
+/* ---- Hero: full first screen under the sticky header */
+.hero--full { min-height: calc(100svh - var(--header-h)); padding: 0; display: flex; align-items: flex-end; isolation: isolate; }
+.hero__media { position: absolute; inset: 0; z-index: -1; background: var(--c-midnight); }
+.hero__video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.hero__shade {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(90deg, rgba(7, 26, 43, 0.86) 0%, rgba(7, 26, 43, 0.5) 45%, rgba(7, 26, 43, 0.08) 80%),
+    linear-gradient(0deg, rgba(7, 26, 43, 0.55) 0%, rgba(7, 26, 43, 0) 40%);
+}
+.hero--full .hero__inner { width: 100%; padding-block: var(--s-8) clamp(3rem, 9vh, 7rem); }
+.hero--full .hero__name { font-size: clamp(3rem, 7.2vw + 0.5rem, 7.8rem); line-height: 0.98; }
+.hero__tagline { font-family: var(--f-serif); font-size: var(--fs-lg); line-height: 1.45; color: var(--c-offwhite); margin: var(--s-4) 0 var(--s-5); max-width: 40ch; }
+.hero__film-toggle--hidden { position: absolute; right: var(--s-4); bottom: var(--s-4); }
+.hero__film-toggle--hidden:not(:focus-visible) { clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; border: 0; padding: 0; }
+.hero-intro { background: var(--c-midnight); padding-top: var(--s-6); }
+.hero-intro .hero__body { grid-template-columns: minmax(0, 1.4fr) auto; padding-block: var(--s-5) var(--s-5); }
+.hero-intro .hero__coords { padding-block: 0 var(--s-5); }
+.hero { position: relative; overflow: hidden; }
 .hero__inner { position: relative; }
 .hero__kicker { font-size: var(--fs-sm); color: var(--c-brass); margin-bottom: var(--s-3); }
 .hero__name {
@@ -142,7 +159,8 @@
 .home-legacy__links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-5); }
 
 @media (max-width: 900px) {
-  .hero__body { grid-template-columns: 1fr; }
+  .hero__body, .hero-intro .hero__body { grid-template-columns: 1fr; }
+  .hero__shade { background: linear-gradient(0deg, rgba(7, 26, 43, 0.9) 0%, rgba(7, 26, 43, 0.55) 55%, rgba(7, 26, 43, 0.15) 100%); }
   .home-split, .home-voyage__head, .home-legacy { grid-template-columns: 1fr; gap: var(--s-5); }
   .home-components { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero__photo .imgframe__media { aspect-ratio: 4 / 3 !important; }

@@ -53,59 +53,63 @@ export function HomePage() {
 
   return (
     <>
-      {/* Hero: the ship's name set on a waterline scale, above the main photograph */}
-      <section className="hero on-dark" aria-labelledby="hero-title">
+      {/* Hero: the drone film fills the first screen under the header, with the name over it; the full
+          introduction follows straight after (owner's choice, 17 Dec 2026) */}
+      <section className="hero hero--full on-dark" aria-labelledby="hero-title">
+        <div className="hero__media">
+          {showVideo ? (
+            <video
+              ref={videoRef}
+              className="hero__video"
+              src={assetUrl(data.ship.Hero_Video_URL)}
+              poster={assetUrl(data.ship.Hero_Image_URL)}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              aria-label={data.ship.Hero_Image_Caption || data.ship.Ship_Name}
+              onClick={toggleVideo}
+            />
+          ) : (
+            <img className="hero__video" src={assetUrl(data.ship.Hero_Image_URL)} alt={data.ship.Hero_Image_Caption || data.ship.Ship_Name} />
+          )}
+          <div className="hero__shade" aria-hidden="true" />
+        </div>
         <div className="wrap hero__inner">
           <p className="hero__kicker">{c('hero_kicker')}</p>
           <h1 id="hero-title" className="hero__name">{data.ship.Ship_Name}</h1>
+          <p className="hero__tagline">{c('hero_tagline')}</p>
+          <div className="hero__ctas">
+            <Link to="/story" className="btn btn--primary">
+              <ScrollText size={17} aria-hidden="true" /> {t('explore_history')}
+            </Link>
+            <Link to="/voyage" className="btn btn--ghost hero__secondary">
+              <Compass size={17} aria-hidden="true" /> {t('trace_voyages')}
+            </Link>
+          </div>
+        </div>
+        {showVideo && (
+          // no visible control (owner's choice); keyboard and screen-reader users can still pause the film,
+          // and a click on the film pauses or resumes it
+          <button type="button" className="hero__film-toggle hero__film-toggle--hidden" onClick={toggleVideo} aria-label={videoPaused ? t('play') : t('pause')}>
+            {videoPaused ? <Play size={16} aria-hidden="true" /> : <Pause size={16} aria-hidden="true" />}
+          </button>
+        )}
+      </section>
+
+      {/* The full introduction and its sources, right after the film */}
+      <section className="hero-intro on-dark" aria-label={c('hero_kicker')}>
+        <div className="wrap">
           <div className="hero__waterline" aria-hidden="true">
             <span className="hero__waterline-scale" />
           </div>
           <div className="hero__body">
             <p className="hero__intro">{c('hero_intro')}</p>
             <PageSources textKey="hero_intro" />
-            <div className="hero__ctas">
-              <Link to="/story" className="btn btn--primary">
-                <ScrollText size={17} aria-hidden="true" /> {t('explore_history')}
-              </Link>
-              <Link to="/voyage" className="btn btn--ghost hero__secondary">
-                <Compass size={17} aria-hidden="true" /> {t('trace_voyages')}
-              </Link>
-            </div>
           </div>
-        </div>
-        <div className="hero__photo">
-          {showVideo ? (
-            <figure className="imgframe hero__film">
-              <div className="imgframe__media" style={{ aspectRatio: '21 / 8' }}>
-                <video
-                  ref={videoRef}
-                  src={assetUrl(data.ship.Hero_Video_URL)}
-                  poster={assetUrl(data.ship.Hero_Image_URL)}
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
-                  preload="metadata"
-                  aria-label={data.ship.Hero_Image_Caption || data.ship.Ship_Name}
-                />
-                <button type="button" className="hero__film-toggle" onClick={toggleVideo} aria-label={videoPaused ? t('play') : t('pause')}>
-                  {videoPaused ? <Play size={16} aria-hidden="true" /> : <Pause size={16} aria-hidden="true" />}
-                </button>
-              </div>
-            </figure>
-          ) : (
-            <ImageFrame
-              src={data.ship.Hero_Image_URL}
-              alt={data.ship.Hero_Image_Caption || data.ship.Ship_Name}
-              caption={data.ship.Hero_Image_Caption}
-              ratio="21 / 8"
-              eager
-              tone="dark"
-            />
-          )}
           {coords && (
-            <p className="hero__coords mono wrap">
+            <p className="hero__coords mono">
               <span>{formatPosition(coords.Latitude, coords.Longitude)}</span>
               <span>{coords.Label}</span>
               {data.ship.Hero_Image_Credit && <span>{t('credit')}: {data.ship.Hero_Image_Credit}</span>}
