@@ -128,7 +128,7 @@ test('Phase 2: new sources start at SRC038, are not duplicates, and trace to a f
   assert.equal(new Set(ids).size, ids.length, 'no duplicate Source_ID');
   const titles = src.map((s) => s.Source_Title.toLowerCase());
   assert.equal(new Set(titles).size, titles.length, 'no duplicate source title');
-  const added = src.slice(arc52['sources.json'].length).filter((s) => !/3D Phase [34]/.test(s.Phase1_Ref ?? ''));
+  const added = src.slice(arc52['sources.json'].length).filter((s) => !/3D Phase [34]|owner statement/.test(s.Phase1_Ref ?? ''));
   assert.deepEqual(added.map((s) => s.Source_ID), Array.from({ length: 20 }, (_, i) => `SRC0${38 + i}`));
   // 3D Ship Explorer Phase 3: two exhibition boards and the site-visit photographs, added after SRC057
   const p3 = src.slice(arc52['sources.json'].length).filter((s) => /3D Phase 3/.test(s.Phase1_Ref ?? ''));
@@ -138,6 +138,9 @@ test('Phase 2: new sources start at SRC038, are not duplicates, and trace to a f
   const p4 = src.slice(arc52['sources.json'].length).filter((s) => /3D Phase 4/.test(s.Phase1_Ref ?? ''));
   assert.deepEqual(p4.map((s) => s.Source_ID), ['SRC061', 'SRC062']);
   for (const s of p4) assert.match(s.Document_Reference, /gambar kdhangtuah\/|Dji 360 kdhangtuah\//, `${s.Source_ID}: file reference`);
+  // v8: the owner's statement of the planned museum site (17 Dec 2026)
+  const own = src.slice(arc52['sources.json'].length).filter((s) => /owner statement/.test(s.Phase1_Ref ?? ''));
+  assert.deepEqual(own.map((s) => s.Source_ID), ['SRC063']);
   for (const s of added) assert.match(s.Document_Reference, /gambar kdhangtuah\//, `${s.Source_ID}: file reference`);
   assert.ok(added.every((s) => !/RESTRICTED|EQUIPMENT LIST|borang/i.test(JSON.stringify(s))), 'no restricted or personal file is a source');
 });

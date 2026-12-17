@@ -1177,5 +1177,23 @@
     "Verification_Notes": "Used to model the visible forms of eight rooms (furniture, equipment, colours). Room identities were checked against the general arrangement. No label, screen or control layout is reproduced.",
     "Is_Placeholder": false,
     "Relied_On": true
+  },
+  {
+    "Source_ID": "SRC063",
+    "Source_Title": "Planned museum site coordinates (project owner, 17 December 2026)",
+    "Author_or_Organisation": "Project owner",
+    "Source_Type": "Primary — project owner's statement",
+    "Publication_Date": "2026-12-17",
+    "Source_URL": "",
+    "Document_Reference": "Coordinates 4°14'06.6\"N 100°38'25.8\"E, given by the project owner on 17 December 2026 as the site where the ship will be taken to become a museum.",
+    "Related_Event_IDs": [],
+    "Related_Location_IDs": [
+      "LOC028"
+    ],
+    "Image_Credit": "",
+    "Rights_Status": "Project record.",
+    "Verification_Notes": "The owner's statement of the planned site. The exact berth and the opening date are not yet officially published.",
+    "Is_Placeholder": false,
+    "Relied_On": true
   }
 ]

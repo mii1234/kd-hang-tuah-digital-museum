@@ -1865,5 +1865,36 @@
         "Decision": "Owner's request (15 Dec 2026): add detail to the 3D ship from the 360° panoramas"
       }
     ]
+  },
+  {
+    "Source_ID": "SRC063",
+    "Source_Title": "Planned museum site coordinates (project owner, 17 December 2026)",
+    "Author_or_Organisation": "Project owner",
+    "Source_Type": "Primary — project owner's statement",
+    "Publication_Date": "2026-12-17",
+    "Source_URL": "",
+    "Document_Reference": "Coordinates 4°14'06.6\"N 100°38'25.8\"E, given by the project owner on 17 December 2026 as the site where the ship will be taken to become a museum.",
+    "Related_Event_IDs": [],
+    "Related_Location_IDs": [
+      "LOC028"
+    ],
+    "Image_Credit": "",
+    "Rights_Status": "Project record.",
+    "Verification_Notes": "The owner's statement of the planned site. The exact berth and the opening date are not yet officially published.",
+    "Is_Placeholder": false,
+    "Phase1_Ref": "owner statement v8",
+    "Public_Status": "Listed: relied on",
+    "Public_Note": "Added 17 Dec 2026 for the planned museum site.",
+    "Change_Log": [
+      {
+        "Version": "v8",
+        "Date": "2026-12-17",
+        "Field": "(record added)",
+        "Before": null,
+        "After": null,
+        "Evidence": "Coordinates 4°14'06.6\"N 100°38'25.8\"E, given by the project owner on 17 December 2026 as the site where the ship will be taken to become a museum.",
+        "Decision": "Owner, 17 Dec 2026: show the planned museum site on the Legacy page"
+      }
+    ]
   }
 ]
