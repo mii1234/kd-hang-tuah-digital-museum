@@ -1,6 +1,5 @@
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronLeft, ChevronRight, Link2, MapPin, Printer, X } from 'lucide-react';
+import { ChevronLeft, ChevronRight, MapPin, X } from 'lucide-react';
 import type { HistoricalEvent } from '../../data/types';
 import { useMuseum } from '../../data/DataContext';
 import { useLang } from '../../i18n/LanguageContext';
@@ -24,21 +23,9 @@ interface Props {
 export function EventDetail({ event, onSelect, prevId, nextId, onClose, onOpenImage, headingLevel = 'h2' }: Props) {
   const { locationById, eventById, sourceById } = useMuseum();
   const { t, lang, eventTitle, eventDescription, cat, locName } = useLang();
-  const [copied, setCopied] = useState(false);
   const loc = event.Location_ID ? locationById.get(event.Location_ID) : undefined;
   const H = headingLevel;
   const precision = precisionLabel(event.Date_Precision, lang);
-
-  const copyLink = async () => {
-    const url = `${window.location.origin}${window.location.pathname}#/story?event=${event.Event_ID}`;
-    try {
-      await navigator.clipboard.writeText(url);
-    } catch {
-      window.prompt(t('copy_link'), url);
-    }
-    setCopied(true);
-    window.setTimeout(() => setCopied(false), 2000);
-  };
 
   return (
     <article className="event-detail print-record" aria-labelledby={`ed-title-${event.Event_ID}`}>
@@ -153,12 +140,6 @@ export function EventDetail({ event, onSelect, prevId, nextId, onClose, onOpenIm
             <MapPin size={15} aria-hidden="true" /> {t('show_on_map')}
           </Link>
         )}
-        <button type="button" className="btn btn--small btn--ghost" onClick={copyLink}>
-          <Link2 size={15} aria-hidden="true" /> {copied ? t('link_copied') : t('copy_link')}
-        </button>
-        <button type="button" className="btn btn--small btn--ghost" onClick={() => window.print()}>
-          <Printer size={15} aria-hidden="true" /> {t('print')}
-        </button>
       </div>
 
       <nav className="event-detail__pager no-print" aria-label={`${t('previous_event')} / ${t('next_event')}`}>
