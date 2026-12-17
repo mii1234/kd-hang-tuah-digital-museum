@@ -187,7 +187,7 @@
     "Latitude": 4.22833,
     "Longitude": 100.61167,
     "Location_Type": "Naval Base",
-    "Description": "Royal Malaysian Navy base at Lumut, Perak, to which the navy moved from Woodlands in 1984. Scene of the 2018 museum-ship designation, the 2025 decommissioning and the 2026 handover. Provisional pin: its coordinates come from Wikipedia and have not been independently verified, so it shows the general location of the base, not an exact position. The museum's future berth has not been published.",
+    "Description": "Royal Malaysian Navy base at Lumut, Perak, to which the navy moved from Woodlands in 1984. Scene of the 2018 museum-ship designation, the 2025 decommissioning and the 2026 handover. Provisional pin: its coordinates come from Wikipedia and have not been independently verified, so it shows the general location of the base, not an exact position. The planned museum site is shown separately (LOC028).",
     "Source_IDs": [
       "SRC006",
       "SRC007",
@@ -488,5 +488,22 @@
     "Is_Demo_Data": false,
     "Coordinate_Basis": "Approximate port position — not the ship's berth",
     "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+  },
+  {
+    "Location_ID": "LOC028",
+    "Location_Name": "Planned museum site, Lumut",
+    "Location_Name_MS": "Tapak muzium yang dirancang, Lumut",
+    "Country": "Malaysia",
+    "Latitude": 4.235167,
+    "Longitude": 100.6405,
+    "Location_Type": "Museum",
+    "Description": "The site where KD Hang Tuah is to be taken to become a museum ship, as given by the project owner. Opening hours, admission and the opening date will be added once they are officially published.",
+    "Source_IDs": [
+      "SRC063"
+    ],
+    "Verification": "Verified",
+    "Is_Demo_Data": false,
+    "Coordinate_Basis": "Planned museum site given by the project owner (4°14'06.6\"N 100°38'25.8\"E); not independently verified",
+    "Coordinate_Basis_MS": "Tapak muzium yang dirancang, diberi oleh pemilik projek (4°14'06.6\"U 100°38'25.8\"T); belum disahkan secara bebas"
   }
 ]

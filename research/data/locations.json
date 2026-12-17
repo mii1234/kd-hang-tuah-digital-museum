@@ -1497,5 +1497,35 @@
         "Decision": "D-05 revised by the owner (15 Dec 2026): route and ports of call published; force composition, embarked teams, escorted ships and convoy points still withheld"
       }
     ]
+  },
+  {
+    "Location_ID": "LOC028",
+    "Location_Name": "Planned museum site, Lumut",
+    "Location_Name_MS": "Tapak muzium yang dirancang, Lumut",
+    "Country": "Malaysia",
+    "Latitude": 4.235167,
+    "Longitude": 100.6405,
+    "Location_Type": "Museum",
+    "Description": "The site where KD Hang Tuah is to be taken to become a museum ship, as given by the project owner. Opening hours, admission and the opening date will be added once they are officially published.",
+    "Source_IDs": [
+      "SRC063"
+    ],
+    "Verification": "Verified",
+    "Is_Demo_Data": false,
+    "Coordinate_Basis": "Planned museum site given by the project owner (4°14'06.6\"N 100°38'25.8\"E); not independently verified",
+    "Coordinate_Basis_MS": "Tapak muzium yang dirancang, diberi oleh pemilik projek (4°14'06.6\"U 100°38'25.8\"T); belum disahkan secara bebas",
+    "Public_Status": "Published",
+    "Public_Note": "Added 17 Dec 2026 from the owner's coordinates.",
+    "Change_Log": [
+      {
+        "Version": "v8",
+        "Date": "2026-12-17",
+        "Field": "(record added)",
+        "Before": null,
+        "After": null,
+        "Evidence": "SRC063",
+        "Decision": "Owner, 17 Dec 2026: show the planned museum site on the Legacy page"
+      }
+    ]
   }
 ]
