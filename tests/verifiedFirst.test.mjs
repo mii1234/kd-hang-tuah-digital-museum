@@ -181,7 +181,7 @@ test('Phase 2 decisions D-01 to D-08 are applied to the public data', () => {
   const cmp = Object.fromEntries(pub['ship_components.json'].map((c) => [c.Component_ID, c]));
   // v8 (16 Dec 2026): the owner chose the familiar names on the deck floor plans for both languages.
   assert.equal(cmp.CMP016.Component_Name_MS, 'Classroom'); assert.equal(cmp.CMP035.Component_Name_MS, 'Training Bridge');
-  assert.equal(cmp.CMP023.Component_Name, 'Wisma Bintara'); assert.equal(cmp.CMP029.Component_Name, 'Wisma Pegawai'); assert.equal(cmp.CMP045.Component_Name_MS, 'Seaman Mess');
+  assert.equal(cmp.CMP023.Component_Name, 'Wisma Bintara'); assert.equal(cmp.CMP029.Component_Name, 'Wisma Pegawai'); assert.ok(!cmp.CMP045, 'Seaman Mess removed by the owner, 16 Dec 2026');
   assert.ok(!cmp.CMP024, 'ship\'s office withheld: deck conflict');
   // D-08
   const co = pub['ship.json'].Commanding_Officers;
