@@ -1,6 +1,6 @@
 {
   "_comment": "Editable page text in English (en) and Malay (ms). Historical claims belong in events.json and ship.json, not here. Have Malay text reviewed by a fluent speaker before publishing. Verified_First: the public data contains only records and details supported by their cited sources; everything else is in research/data.",
-  "Show_Demo_Notice": true,
+  "Show_Demo_Notice": false,
   "Institution_Name": "KD Hang Tuah Digital Maritime Museum",
   "Institution_Note": "A student heritage documentation project. Not an official publication of the Royal Malaysian Navy.",
   "Home_Coordinates": {
