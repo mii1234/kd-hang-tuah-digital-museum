@@ -80,9 +80,9 @@
         "SRC016",
         "SRC017"
       ],
-      "Image_URL": "",
-      "Image_Caption": "",
-      "Image_Credit": "",
+      "Image_URL": "/images/ship/kd-hang-tuah-lumut-drone-profile.jpg",
+      "Image_Caption": "The hull that Yarrow built at Scotstoun as Black Star, seen at Lumut naval base on 26 November 2026.",
+      "Image_Credit": "Project drone photograph",
       "Public_Status": "Published (trimmed)",
       "Public_Note": "R1: 'in February 1966' removed (Wikipedia only); 'lay unsold' reworded to the source's 'kept at anchor'. Phase 2 (D-03): public text updated from SRC038 p.4.",
       "Change_Log": [
@@ -94,6 +94,33 @@
           "After": "R1: 'in February 1966' removed (Wikipedia only); 'lay unsold' reworded to the source's 'kept at anchor'. Phase 2 (D-03): public text updated from SRC038 p.4.",
           "Evidence": "SRC038 p.4",
           "Decision": "D-03"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_URL",
+          "Before": "",
+          "After": "/images/ship/kd-hang-tuah-lumut-drone-profile.jpg",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_Caption",
+          "Before": "",
+          "After": "The hull that Yarrow built at Scotstoun as Black Star, seen at Lumut naval base on 26 November 2026.",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_Credit",
+          "Before": "",
+          "After": "Project drone photograph",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
         }
       ]
     },
@@ -109,9 +136,9 @@
         "SRC022",
         "SRC023"
       ],
-      "Image_URL": "",
-      "Image_Caption": "",
-      "Image_Credit": "",
+      "Image_URL": "/images/events/evt012-icgv-baldur-1976.jpg",
+      "Image_Caption": "HMS Mermaid and the Icelandic Coast Guard vessel Baldur, 6 May 1976, during the Cod Wars.",
+      "Image_Credit": "Photography by G. Wicks (as printed); ship's archive",
       "Public_Status": "Published (trimmed)",
       "Public_Note": "Audit: collisions with Icelandic vessels withheld (EVT011/EVT012 unconfirmed); 'Third Cod War' rested on Wikipedia. Phase 2 (D-02, D-03): public text updated from SRC046, SRC051, SRC038 p.5.",
       "Change_Log": [
@@ -123,6 +150,33 @@
           "After": "Audit: collisions with Icelandic vessels withheld (EVT011/EVT012 unconfirmed); 'Third Cod War' rested on Wikipedia. Phase 2 (D-02, D-03): public text updated from SRC046, SRC051, SRC038 p.5.",
           "Evidence": "SRC046, SRC051, SRC038 p.5",
           "Decision": "D-02, D-03"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_URL",
+          "Before": "",
+          "After": "/images/events/evt012-icgv-baldur-1976.jpg",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_Caption",
+          "Before": "",
+          "After": "HMS Mermaid and the Icelandic Coast Guard vessel Baldur, 6 May 1976, during the Cod Wars.",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_Credit",
+          "Before": "",
+          "After": "Photography by G. Wicks (as printed); ship's archive",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
         }
       ]
     },
@@ -136,9 +190,9 @@
         "SRC007",
         "SRC009"
       ],
-      "Image_URL": "",
-      "Image_Caption": "",
-      "Image_Credit": "",
+      "Image_URL": "/images/archive/southampton-commissioning-parade-1977.jpg",
+      "Image_Caption": "The ship's company paraded beside KD Hang Tuah at Southampton for her naming and commissioning ceremony, July 1977.",
+      "Image_Credit": "Ship's archive (Album F76)",
       "Public_Status": "Published (trimmed)",
       "Public_Note": "D3: Abu Dhabi withheld; the list is introduced as 'included' so it does not claim to be complete. Phase 2 (D-01): public text updated from SRC038 pp.5–6, SRC041–SRC044.",
       "Change_Log": [
@@ -150,6 +204,33 @@
           "After": "D3: Abu Dhabi withheld; the list is introduced as 'included' so it does not claim to be complete. Phase 2 (D-01): public text updated from SRC038 pp.5–6, SRC041–SRC044.",
           "Evidence": "SRC038 pp.5–6, SRC041–SRC044",
           "Decision": "D-01"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_URL",
+          "Before": "",
+          "After": "/images/archive/southampton-commissioning-parade-1977.jpg",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_Caption",
+          "Before": "",
+          "After": "The ship's company paraded beside KD Hang Tuah at Southampton for her naming and commissioning ceremony, July 1977.",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_Credit",
+          "Before": "",
+          "After": "Ship's archive (Album F76)",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
         }
       ]
     },
@@ -164,9 +245,9 @@
         "SRC007",
         "SRC019"
       ],
-      "Image_URL": "",
-      "Image_Caption": "",
-      "Image_Credit": "",
+      "Image_URL": "/images/archive/kd-hang-tuah-under-way-2009.jpg",
+      "Image_Caption": "KD Hang Tuah (76) under way; the camera dates the photograph to 7 February 2009, at the start of the Op Fajar deployment.",
+      "Image_Credit": "Ship's archive",
       "Public_Status": "Published (trimmed)",
       "Public_Note": "D5: only the 1984 move (SRC006) and the 21st Frigate Squadron (SRC007) are published; the rest stays in research. Phase 2 (D-04): public text updated from SRC038 pp.8, 16, 17; SRC045; SRC047–SRC050; SRC040.",
       "Change_Log": [
@@ -178,6 +259,33 @@
           "After": "D5: only the 1984 move (SRC006) and the 21st Frigate Squadron (SRC007) are published; the rest stays in research. Phase 2 (D-04): public text updated from SRC038 pp.8, 16, 17; SRC045; SRC047–SRC050; SRC040.",
           "Evidence": "SRC038 pp.8, 16, 17; SRC045; SRC047–SRC050; SRC040",
           "Decision": "D-04"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_URL",
+          "Before": "",
+          "After": "/images/archive/kd-hang-tuah-under-way-2009.jpg",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_Caption",
+          "Before": "",
+          "After": "KD Hang Tuah (76) under way; the camera dates the photograph to 7 February 2009, at the start of the Op Fajar deployment.",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_Credit",
+          "Before": "",
+          "After": "Ship's archive",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
         }
       ]
     },
@@ -189,9 +297,9 @@
       "Source_IDs": [
         "SRC002"
       ],
-      "Image_URL": "",
-      "Image_Caption": "",
-      "Image_Credit": "",
+      "Image_URL": "/images/components/deck-3-engine-room-3.jpg",
+      "Image_Caption": "One of the ship's main engines in the engine room, photographed in 2026; the ship was re-engined in 1994–1997.",
+      "Image_Credit": "Owner's photograph, 16 December 2026",
       "Public_Status": "Published",
       "Public_Note": " Phase 2 (D-03, D-06): public text updated from SRC038 pp.9, 11, 12.",
       "Change_Log": [
@@ -203,6 +311,33 @@
           "After": " Phase 2 (D-03, D-06): public text updated from SRC038 pp.9, 11, 12.",
           "Evidence": "SRC038 pp.9, 11, 12",
           "Decision": "D-03, D-06"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_URL",
+          "Before": "",
+          "After": "/images/components/deck-3-engine-room-3.jpg",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_Caption",
+          "Before": "",
+          "After": "One of the ship's main engines in the engine room, photographed in 2026; the ship was re-engined in 1994–1997.",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_Credit",
+          "Before": "",
+          "After": "Owner's photograph, 16 December 2026",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
         }
       ]
     },
@@ -218,11 +353,40 @@
         "SRC012",
         "SRC014"
       ],
-      "Image_URL": "",
-      "Image_Caption": "",
-      "Image_Credit": "",
+      "Image_URL": "/images/events/27julyperak.png",
+      "Image_Caption": "KD Hang Tuah is handed over to the Perak state government at Lumut, 27 July 2026.",
+      "Image_Credit": "Handover photograph; photographer not recorded",
       "Public_Status": "Published",
-      "Public_Note": ""
+      "Public_Note": "",
+      "Change_Log": [
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_URL",
+          "Before": "",
+          "After": "/images/events/27julyperak.png",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_Caption",
+          "Before": "",
+          "After": "KD Hang Tuah is handed over to the Perak state government at Lumut, 27 July 2026.",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
+        },
+        {
+          "Version": "v8",
+          "Date": "2026-12-17",
+          "Field": "Image_Credit",
+          "Before": "",
+          "After": "Handover photograph; photographer not recorded",
+          "Evidence": "Approved photographs already published (events, Life Onboard, drone) and the ship's archive (Chapter by chapter folder)",
+          "Decision": "Owner, 17 Dec 2026: add a photograph beside each chapter of the ship's story"
+        }
+      ]
     }
   ],
   "Specifications": [
