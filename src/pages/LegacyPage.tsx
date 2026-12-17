@@ -1,8 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ExternalLink } from 'lucide-react';
-import { MapContainer, Marker, TileLayer } from 'react-leaflet';
-import L from 'leaflet';
 import { useMuseum } from '../data/DataContext';
 import { useLang } from '../i18n/LanguageContext';
 import { useContent } from '../hooks/useContent';
@@ -11,11 +9,9 @@ import { VerificationBadge } from '../components/VerificationBadge';
 import { SourceRefs } from '../components/SourceRefs';
 import { Lightbox } from '../components/Lightbox';
 import { Reveal } from '../components/Reveal';
-import { TILE_ATTRIBUTION, TILE_URL } from '../features/map/mapConfig';
 import { formatRange } from '../utils/dates';
 import { formatPosition } from '../utils/geo';
 import { isUsableUrl } from '../utils/assets';
-import '../features/map/VoyageMap.css';
 import { PageSources } from '../components/PageSources';
 import './LegacyPage.css';
 
@@ -26,13 +22,6 @@ const VISITOR_FIELDS = [
   ['Address', 'address'],
   ['Contact', 'contact'],
 ] as const;
-
-const museumIcon = L.divIcon({
-  className: 'loc-pin-wrap',
-  html: '<span class="loc-pin loc-pin--needs is-selected"><span class="loc-pin__dot"></span></span>',
-  iconSize: [26, 26],
-  iconAnchor: [13, 13],
-});
 
 export function LegacyPage() {
   const { events, gallery, locations, content } = useMuseum();
@@ -129,12 +118,25 @@ export function LegacyPage() {
                 <p className="legacy-visit__place">{locName(museumLoc)}</p>
                 <p className="mono muted">{formatPosition(museumLoc.Latitude, museumLoc.Longitude)}</p>
                 <VerificationBadge status={museumLoc.Verification} demo={museumLoc.Is_Demo_Data} showHelp />
+                {/* Google Maps embed (owner's choice, 17 Dec 2026): a pin at the planned museum site */}
                 <div className="legacy-visit__map">
-                  <MapContainer center={[museumLoc.Latitude, museumLoc.Longitude]} zoom={12} scrollWheelZoom={false} className="legacy-visit__canvas">
-                    <TileLayer url={TILE_URL} attribution={TILE_ATTRIBUTION} />
-                    <Marker position={[museumLoc.Latitude, museumLoc.Longitude]} icon={museumIcon} title={locName(museumLoc)} />
-                  </MapContainer>
+                  <iframe
+                    className="legacy-visit__canvas"
+                    title={`${t('google_map_of')} ${locName(museumLoc)}`}
+                    src={`https://www.google.com/maps?q=${museumLoc.Latitude},${museumLoc.Longitude}&z=15&output=embed`}
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    allowFullScreen
+                  />
                 </div>
+                <a
+                  href={`https://www.google.com/maps/search/?api=1&query=${museumLoc.Latitude},${museumLoc.Longitude}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn--ink legacy-visit__gmaps"
+                >
+                  {t('open_in_google_maps')} <ExternalLink size={15} aria-hidden="true" />
+                </a>
                 <Link to={`/voyage?location=${museumLoc.Location_ID}`} className="text-link">{t('show_on_map')}</Link>
               </>
             ) : <p className="muted">{t('visit_pending')}</p>}
