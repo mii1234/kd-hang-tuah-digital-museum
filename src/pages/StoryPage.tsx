@@ -11,12 +11,11 @@ import { TimelineList } from '../features/timeline/TimelineList';
 import { EventDetail } from '../features/timeline/EventDetail';
 import { LifeStrip } from '../features/timeline/LifeStrip';
 import { Lightbox } from '../components/Lightbox';
-import { VERIFICATION_VALUES, type Verification } from '../data/types';
 import './StoryPage.css';
 
 export function StoryPage() {
   const data = useMuseum();
-  const { t, cat, vLabel, eventTitle } = useLang();
+  const { t, cat, eventTitle } = useLang();
   const c = useContent();
   const [params, setParams] = useSearchParams();
   const isWide = useMediaQuery('(min-width: 960px)');
@@ -109,13 +108,6 @@ export function StoryPage() {
             <select id="tl-period" className="select" value={f.filters.decade ?? ''} onChange={(e) => f.setDecade(e.target.value === '' ? null : Number(e.target.value))}>
               <option value="">{t('all')}</option>
               {f.decades.map((d) => <option key={d} value={d}>{d}s</option>)}
-            </select>
-          </div>
-          <div className="field">
-            <label htmlFor="tl-status">{t('status')}</label>
-            <select id="tl-status" className="select" value={f.filters.status ?? ''} onChange={(e) => f.setStatus((e.target.value || null) as Verification | null)}>
-              <option value="">{t('all')}</option>
-              {VERIFICATION_VALUES.map((v) => <option key={v} value={v}>{vLabel(v)}</option>)}
             </select>
           </div>
         </div>
