@@ -54,7 +54,7 @@ export function ShipPage() {
                 <dd className="record-card__status"><VerificationBadge status={ship.Pennant_Number.Verification} /></dd>
               </div>
             )}
-            {ship.Specifications.map((s) => (
+            {ship.Specifications.filter((s) => s.Value).map((s) => (
               <div className="record-card__row" key={s.Key}>
                 <dt>{(lang === 'ms' && s.Label_MS) || s.Label}</dt>
                 <dd>

@@ -1,25 +1,17 @@
-import { useEffect, useMemo } from 'react';
+import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { AlertTriangle, CheckCircle2, ExternalLink, Info } from 'lucide-react';
 import { useMuseum } from '../data/DataContext';
 import { useLang } from '../i18n/LanguageContext';
 import { useContent } from '../hooks/useContent';
-import { VerificationBadge, DemoTag } from '../components/VerificationBadge';
-import { VERIFICATION_VALUES, type Source } from '../data/types';
+import { type Source } from '../data/types';
 import './SourcesPage.css';
 
 export function SourcesPage() {
   const data = useMuseum();
-  const { t, lang, eventTitle, locName, vHelp } = useLang();
+  const { t, lang, eventTitle, locName } = useLang();
   const c = useContent();
   useEffect(() => { document.title = `${t('nav_sources')} — KD Hang Tuah`; }, [t]);
-
-  const counts = useMemo(() => {
-    const all = [...data.events, ...data.locations, ...data.components];
-    const byStatus = Object.fromEntries(VERIFICATION_VALUES.map((v) => [v, all.filter((r) => r.Verification === v).length]));
-    const demo = all.filter((r) => r.Is_Demo_Data).length + data.routePoints.filter((p) => p.Is_Demo_Data).length;
-    return { byStatus, demo, total: all.length + data.routePoints.length };
-  }, [data]);
 
   const ms = lang === 'ms';
   const errors = data.issues.filter((i) => i.level === 'error');
@@ -80,51 +72,6 @@ export function SourcesPage() {
         <h1>{t('nav_sources')}</h1>
         <p className="lede">{c('sources_intro')}</p>
       </header>
-
-      <section className="wrap section" aria-labelledby="method-title">
-        <h2 id="method-title">{t('methodology')}</h2>
-        <div className="method">
-          <div className="method__text">
-            <p>
-              {data.content.Verified_First
-                ? (ms
-                  ? 'Setiap rekod yang dipaparkan dalam pameran ini telah disemak berdasarkan sumber yang dirujuk bersamanya. Rekod hanya dipaparkan apabila sumbernya menyokong setiap butirannya; butiran yang tidak disokong ditinggalkan, bukan digantikan.'
-                  : 'Every record shown in this exhibition has been checked against the sources cited with it. A record is shown only when its sources support each of its details; details that are not supported are left out, not replaced.')
-                : (ms
-                  ? 'Setiap rekod dalam pameran ini membawa status pengesahan. Status hanya boleh ditukar kepada "Disahkan" apabila sekurang-kurangnya satu sumber dalam daftar di bawah menyokongnya. Rekod contoh yang digunakan semasa pembangunan ditanda Demo dan tidak boleh dianggap sebagai bukti sejarah.'
-                  : 'Every record in this exhibition carries a verification status. A record may only be marked Verified when at least one source in the register below supports it. Example records used while the site is being built are marked Demo and must not be treated as historical evidence.')}
-            </p>
-            <p>
-              {data.content.Verified_First
-                ? (ms
-                  ? 'Peristiwa dan butiran yang sumbernya bercanggah, atau yang belum disahkan, disimpan dalam daftar penyelidikan projek dan tidak dipaparkan di sini. Tarikh yang hanya diketahui tahun atau bulannya dipaparkan begitu sahaja, tidak ditukar kepada hari tertentu.'
-                  : 'Events and details whose sources disagree, or that are not yet confirmed, are kept in the project\'s research register and are not shown here. Dates known only to the year or month are shown that way and are never turned into an exact day.')
-                : (ms
-                  ? 'Jika sumber memberikan tarikh yang berbeza, semua tarikh disenaraikan dan rekod ditanda Dipertikaikan. Tarikh yang hanya diketahui tahun atau bulannya dipaparkan begitu sahaja, tidak ditukar kepada hari tertentu.'
-                  : 'Where sources give different dates, every date is listed and the record is marked Disputed. Dates known only to the year or month are shown that way and are never turned into an exact day.')}
-            </p>
-            <p>
-              {ms
-                ? 'Laluan pelayaran di peta adalah skematik: ia menghubungkan pelabuhan mengikut urutan dan tidak mendakwa menunjukkan laluan sebenar kapal.'
-                : 'Voyage routes on the chart are schematic: they connect ports in order and do not claim to show the ship\'s actual track.'}
-              {' '}
-              {ms ? 'Pin bertanda Ilustrasi menunjukkan kawasan, bukan kedudukan yang direkodkan.' : 'A pin marked Illustrative shows an area, not a recorded position.'}
-            </p>
-          </div>
-          <dl className="method__statuses">
-            {VERIFICATION_VALUES.map((v) => (
-              <div key={v}>
-                <dt><VerificationBadge status={v} size="md" /></dt>
-                <dd>{vHelp(v)} <span className="mono method__count">{counts.byStatus[v]}</span></dd>
-              </div>
-            ))}
-            <div>
-              <dt><DemoTag /></dt>
-              <dd>{t('demo_title')}. <span className="mono method__count">{counts.demo} / {counts.total}</span></dd>
-            </div>
-          </dl>
-        </div>
-      </section>
 
       <section className="wrap section on-offwhite-block" id="register" aria-labelledby="reg-title">
         <h2 id="reg-title">{further.length ? t('sources_relied') : t('source_list')}</h2>

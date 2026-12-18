@@ -24,9 +24,12 @@ interface Props {
   showHelp?: boolean;
 }
 
-/** Status is always shown as icon + words, never colour alone. */
+/** Status is always shown as icon + words, never colour alone.
+ *  Verified records carry no badge: every published record is verified,
+ *  so only the exceptions (Illustrative, Demo, etc.) are labelled. */
 export function VerificationBadge({ status, demo, size = 'sm', showHelp = false }: Props) {
   const { vLabel, vHelp, t } = useLang();
+  if (status === 'Verified' && !demo) return null;
   const Icon = ICONS[status] ?? CircleHelp;
   return (
     <span className={`vbadge-group vbadge-group--${size}`}>
