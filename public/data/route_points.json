@@ -15,7 +15,17 @@
       "SRC001"
     ],
     "Is_Demo_Data": false,
-    "Notes": "Departed 3.00 pm local time (panel text). Panel map: 'ETD 15 AUG 1977 (3.00PM)'."
+    "Notes": "Departed 3.00 pm local time (panel text). Panel map: 'ETD 15 AUG 1977 (3.00PM)'.",
+    "Image_URLs": [
+      "/images/archive/southampton-commissioning-parade-1977.jpg"
+    ],
+    "Image_Captions": [
+      "Before the voyage: the ship's company paraded beside KD Hang Tuah at Southampton for her naming and commissioning ceremony, July 1977."
+    ],
+    "Image_Captions_MS": [
+      "Sebelum pelayaran: anak kapal berbaris di sisi KD Hang Tuah di Southampton untuk upacara penamaan dan pentauliahannya, Julai 1977."
+    ],
+    "Image_Credit": "Ship's archive (Album F76)"
   },
   {
     "Route_Point_ID": "RPT002",
@@ -785,7 +795,20 @@
       "SRC040"
     ],
     "Is_Demo_Data": false,
-    "Notes": "Sailed from Tambatan Pangkalan Lumut at night on 4 February 2009, after the order to sail that afternoon (account p.2)."
+    "Notes": "Sailed from Tambatan Pangkalan Lumut at night on 4 February 2009, after the order to sail that afternoon (account p.2).",
+    "Image_URLs": [
+      "/images/archive/kd-hang-tuah-under-way-2009.jpg",
+      "/images/voyage/opfajar-indian-ocean-2009.jpg"
+    ],
+    "Image_Captions": [
+      "KD Hang Tuah (76) under way; the camera dates the photograph to 7 February 2009, three days after she sailed from Lumut.",
+      "Spray breaks over the bow in the Indian Ocean during the deployment, 2009."
+    ],
+    "Image_Captions_MS": [
+      "KD Hang Tuah (76) sedang belayar; kamera merekodkan tarikh 7 Februari 2009, tiga hari selepas kapal bertolak dari Lumut.",
+      "Percikan ombak di haluan kapal di Lautan Hindi semasa penugasan, 2009."
+    ],
+    "Image_Credit": "Ship's archive (Op Fajar 3/08 journal)"
   },
   {
     "Route_Point_ID": "RPT048",
@@ -931,7 +954,17 @@
       "SRC040"
     ],
     "Is_Demo_Data": false,
-    "Notes": "Took over the task from KD Sri Indera Sakti in waters off Salalah on 13 February 2009, after ten days at sea (account p.4). The exact position is not recorded."
+    "Notes": "Took over the task from KD Sri Indera Sakti in waters off Salalah on 13 February 2009, after ten days at sea (account p.4). The exact position is not recorded.",
+    "Image_URLs": [
+      "/images/voyage/opfajar-seen-from-merchant-ship-2009.jpg"
+    ],
+    "Image_Captions": [
+      "KD Hang Tuah seen through binoculars from a merchant ship in the operation area; the camera dates the photograph to 12 April 2009."
+    ],
+    "Image_Captions_MS": [
+      "KD Hang Tuah dilihat melalui teropong dari sebuah kapal dagang di kawasan operasi; kamera merekodkan tarikh 12 April 2009."
+    ],
+    "Image_Credit": "Ship's archive (Op Fajar 3/08 journal)"
   },
   {
     "Route_Point_ID": "RPT057",
@@ -965,7 +998,20 @@
       "SRC040"
     ],
     "Is_Demo_Data": false,
-    "Notes": "Called at the port of Salalah to replenish and rest, about ten days after reaching the operating area (account p.7). The date is not recorded."
+    "Notes": "Called at the port of Salalah to replenish and rest, about ten days after reaching the operating area (account p.7). The date is not recorded.",
+    "Image_URLs": [
+      "/images/voyage/opfajar-salalah-port-2009.jpg",
+      "/images/voyage/opfajar-at-anchor-salalah-2009.jpg"
+    ],
+    "Image_Captions": [
+      "Container ships at the busy port of Salalah, Oman, 2009.",
+      "KD Hang Tuah at anchor off Salalah; the camera dates the photograph to 18 April 2009."
+    ],
+    "Image_Captions_MS": [
+      "Kapal kontena di Pelabuhan Salalah yang sibuk, Oman, 2009.",
+      "KD Hang Tuah berlabuh di perairan Salalah; kamera merekodkan tarikh 18 April 2009."
+    ],
+    "Image_Credit": "Ship's archive (Op Fajar 3/08 journal)"
   },
   {
     "Route_Point_ID": "RPT059",
@@ -983,7 +1029,17 @@
       "SRC055"
     ],
     "Is_Demo_Data": false,
-    "Notes": "Called at Aden, where the commanding officer called on the Governor of Aden (newspaper report). The date of the call, and its order among the other stops, are not recorded."
+    "Notes": "Called at Aden, where the commanding officer called on the Governor of Aden (newspaper report). The date of the call, and its order among the other stops, are not recorded.",
+    "Image_URLs": [
+      "/images/events/evt029-aden-courtesy-call-2009.jpg"
+    ],
+    "Image_Captions": [
+      "The commanding officer's courtesy call on the Governor of Aden during Op Fajar, 2009."
+    ],
+    "Image_Captions_MS": [
+      "Kunjungan hormat pegawai memerintah ke atas Gabenor Aden semasa Op Fajar, 2009."
+    ],
+    "Image_Credit": "Ship's archive (Op Fajar 3/08 journal)"
   },
   {
     "Route_Point_ID": "RPT060",
@@ -1001,7 +1057,17 @@
       "SRC040"
     ],
     "Is_Demo_Data": false,
-    "Notes": "Crew ceremony held at anchor in waters off Salalah before the end of the deployment (account p.15). The date and exact position are not recorded."
+    "Notes": "Crew ceremony held at anchor in waters off Salalah before the end of the deployment (account p.15). The date and exact position are not recorded.",
+    "Image_URLs": [
+      "/images/voyage/opfajar-at-anchor-salalah-bow-2009.jpg"
+    ],
+    "Image_Captions": [
+      "The bow of KD Hang Tuah, pennant number 76, at anchor off Salalah; the camera dates the photograph to 18 April 2009."
+    ],
+    "Image_Captions_MS": [
+      "Haluan KD Hang Tuah, nombor pennant 76, ketika berlabuh di perairan Salalah; kamera merekodkan tarikh 18 April 2009."
+    ],
+    "Image_Credit": "Ship's archive (Op Fajar 3/08 journal)"
   },
   {
     "Route_Point_ID": "RPT061",

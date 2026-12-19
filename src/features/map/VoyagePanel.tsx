@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Anchor, Waves } from 'lucide-react';
 import type { HistoricalEvent, Location, MuseumData } from '../../data/types';
@@ -8,6 +9,7 @@ import { useLang } from '../../i18n/LanguageContext';
 import { formatHistoricalDate } from '../../utils/dates';
 import { formatPosition } from '../../utils/geo';
 import { VerificationBadge } from '../../components/VerificationBadge';
+import { PhotoSlider } from '../../components/PhotoSlider';
 
 /** Works out what the panel should say for a given progress value. Shared with the scrubber label. */
 export function describePosition(data: MuseumData, route: VoyageRoute, progress: number, lang: 'en' | 'ms', t: ReturnType<typeof useLang>['t'], locName: (l: Location) => string) {
@@ -44,6 +46,36 @@ interface Props {
   focusEvent?: HistoricalEvent | null;
 }
 
+interface StopPhoto { src: string; caption: string }
+
+/** Photographs for the stop the ship is at (or sailing on from): the route point's own, else its event's. */
+function stopPhotos(point: { Image_URLs?: string[]; Image_Captions?: string[]; Image_Captions_MS?: string[]; Image_Credit?: string } | null, event: HistoricalEvent | null | undefined, lang: 'en' | 'ms'): { photos: StopPhoto[]; credit: string } {
+  if (point?.Image_URLs?.length) {
+    const caps = (lang === 'ms' && point.Image_Captions_MS?.length ? point.Image_Captions_MS : point.Image_Captions) ?? [];
+    return { photos: point.Image_URLs.map((src, i) => ({ src, caption: caps[i] ?? '' })), credit: point.Image_Credit ?? '' };
+  }
+  const raw = event?.Image_URL as unknown;
+  const urls = Array.isArray(raw) ? (raw as string[]) : typeof raw === 'string' && raw ? [raw] : [];
+  if (event && urls.length) return { photos: urls.map((src) => ({ src, caption: event.Image_Caption ?? '' })), credit: event.Image_Credit ?? '' };
+  return { photos: [], credit: '' };
+}
+
+function StopPhotos({ photos, credit }: { photos: StopPhoto[]; credit: string }) {
+  const [i, setI] = useState(0);
+  const cur = photos[Math.min(i, photos.length - 1)];
+  return (
+    <figure className="now-card__photos">
+      <PhotoSlider photos={photos.map((p) => ({ src: p.src, alt: p.caption }))} index={i} onIndexChange={setI} ratio="3 / 2" tone="dark" />
+      {(cur.caption || credit) && (
+        <figcaption>
+          {cur.caption}
+          {credit && <span className="now-card__credit"> {credit}</span>}
+        </figcaption>
+      )}
+    </figure>
+  );
+}
+
 export function CurrentPositionCard({ data, route, store, preferredEventId }: { data: MuseumData; route: VoyageRoute; store: PlaybackStore; preferredEventId?: string | null }) {
   const { t, lang, locName, eventTitle, eventDescription, cat } = useLang();
   const s = usePlaybackState(store);
@@ -53,6 +85,8 @@ export function CurrentPositionCard({ data, route, store, preferredEventId }: { 
   if (preferred && d.stop !== null && preferred.Location_ID && route.points[d.stop].Location_ID === preferred.Location_ID && d.pos.atPoint === d.stop) {
     d.event = preferred;
   }
+  const stopPoint = d.stop !== null ? route.points[d.stop] : null;
+  const photos = stopPhotos(stopPoint, d.event, lang);
   const legs = Math.max(route.stops.length - 1, 1);
   const legIndex = d.stop !== null ? Math.min(route.stops.indexOf(d.stop) + 1, legs) : 1;
   return (
@@ -77,6 +111,7 @@ export function CurrentPositionCard({ data, route, store, preferredEventId }: { 
           </span>
         </div>
       </div>
+      {photos.photos.length > 0 && <StopPhotos key={stopPoint?.Route_Point_ID} photos={photos.photos} credit={photos.credit} />}
       {d.event ? (
         <div className="now-card__event" key={d.event.Event_ID}>
           <p className="now-card__event-meta mono">{formatHistoricalDate(d.event.Date, d.event.Date_Precision, lang)} — {cat(d.event.Event_Category)}</p>

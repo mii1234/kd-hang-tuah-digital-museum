@@ -266,6 +266,12 @@ export function validateData(raw: RawData): CleanData {
       Source_IDs: strArr(r.Source_IDs),
       Is_Demo_Data: demoFlag(r.Is_Demo_Data, 'route_points.json', id, issues),
       Notes: str(r.Notes),
+      ...(strArr(r.Image_URLs).length ? {
+        Image_URLs: strArr(r.Image_URLs),
+        Image_Captions: strArr(r.Image_Captions),
+        Image_Captions_MS: strArr(r.Image_Captions_MS),
+        Image_Credit: str(r.Image_Credit),
+      } : {}),
     });
   });
   routePoints.sort((a, b) => a.Voyage_ID.localeCompare(b.Voyage_ID) || a.Sequence_No - b.Sequence_No);
