@@ -7,8 +7,8 @@
     "Date_Precision": "day",
     "Location_ID": "LOC002",
     "Related_Event_ID": "EVT017",
-    "Latitude": 50.801,
-    "Longitude": -1.109,
+    "Latitude": 50.798444,
+    "Longitude": -1.109333,
     "Position_Type": "Documented Location",
     "Route_Status": "Verified",
     "Source_IDs": [
@@ -777,8 +777,8 @@
     "Date_Precision": "day",
     "Location_ID": "LOC016",
     "Related_Event_ID": "EVT029",
-    "Latitude": 4.22833,
-    "Longitude": 100.61167,
+    "Latitude": 4.238083,
+    "Longitude": 100.613278,
     "Position_Type": "Documented Location",
     "Route_Status": "Verified",
     "Source_IDs": [
@@ -1091,8 +1091,8 @@
     "Date_Precision": "day",
     "Location_ID": "LOC016",
     "Related_Event_ID": null,
-    "Latitude": 4.22833,
-    "Longitude": 100.61167,
+    "Latitude": 4.238083,
+    "Longitude": 100.613278,
     "Position_Type": "Documented Location",
     "Route_Status": "Verified",
     "Source_IDs": [

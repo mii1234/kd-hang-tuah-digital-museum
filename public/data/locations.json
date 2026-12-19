@@ -22,19 +22,20 @@
     "Location_Name": "Portsmouth Dockyard",
     "Location_Name_MS": "Limbungan Portsmouth",
     "Country": "United Kingdom",
-    "Latitude": 50.801,
-    "Longitude": -1.109,
+    "Latitude": 50.798444,
+    "Longitude": -1.109333,
     "Location_Type": "Naval Dockyard",
-    "Description": "The ship was moved here from the Firth of Clyde in April 1972, and left from here on the 1977 voyage home. Approximate position; the ship's berth is not recorded.",
+    "Description": "The ship was moved here from the Firth of Clyde in April 1972, and left from here on the 1977 voyage home. The pin marks the position in the dockyard given by the project owner.",
     "Source_IDs": [
       "SRC015",
       "SRC016",
-      "SRC001"
+      "SRC001",
+      "SRC064"
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Coordinate_Basis": "Approximate position of the yard — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran limbungan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis": "Position in Portsmouth Dockyard given by the project owner (50°47'54.4\"N 1°06'33.6\"W); not independently verified",
+    "Coordinate_Basis_MS": "Kedudukan di Limbungan Portsmouth, diberi oleh pemilik projek (50°47'54.4\"U 1°06'33.6\"B); belum disahkan secara bebas"
   },
   {
     "Location_ID": "LOC003",
@@ -184,21 +185,22 @@
     "Location_Name": "Lumut Naval Base, Perak",
     "Location_Name_MS": "Pangkalan TLDM Lumut, Perak",
     "Country": "Malaysia",
-    "Latitude": 4.22833,
-    "Longitude": 100.61167,
+    "Latitude": 4.238083,
+    "Longitude": 100.613278,
     "Location_Type": "Naval Base",
-    "Description": "Royal Malaysian Navy base at Lumut, Perak, to which the navy moved from Woodlands in 1984. Scene of the 2018 museum-ship designation, the 2025 decommissioning and the 2026 handover. Provisional pin: its coordinates come from Wikipedia and have not been independently verified, so it shows the general location of the base, not an exact position. The planned museum site is shown separately (LOC028).",
+    "Description": "Royal Malaysian Navy base at Lumut, Perak, to which the navy moved from Woodlands in 1984. Scene of the 2018 museum-ship designation, the 2025 decommissioning and the 2026 handover. The pin marks the position at the base given by the project owner. The planned museum site is shown separately (LOC028).",
     "Source_IDs": [
       "SRC006",
       "SRC007",
       "SRC009",
       "SRC012",
-      "SRC027"
+      "SRC027",
+      "SRC064"
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Coordinate_Basis": "Provisional pin (Wikipedia coordinates, not independently verified)",
-    "Coordinate_Basis_MS": "Pin sementara (koordinat Wikipedia, belum disahkan secara bebas)"
+    "Coordinate_Basis": "Position at Lumut Naval Base given by the project owner (4°14'17.1\"N 100°36'47.8\"E); not independently verified",
+    "Coordinate_Basis_MS": "Kedudukan di Pangkalan TLDM Lumut, diberi oleh pemilik projek (4°14'17.1\"U 100°36'47.8\"T); belum disahkan secara bebas"
   },
   {
     "Location_ID": "LOC017",

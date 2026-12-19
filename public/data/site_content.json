@@ -4,10 +4,10 @@
   "Institution_Name": "KD Hang Tuah Digital Maritime Museum",
   "Institution_Note": "A student heritage documentation project. Not an official publication of the Royal Malaysian Navy.",
   "Home_Coordinates": {
-    "Label": "Lumut Naval Base, Perak (provisional pin)",
-    "Latitude": 4.22833,
-    "Longitude": 100.61167,
-    "Note": "Provisional coordinates for Lumut Naval Base, taken from Wikipedia and not independently verified. The museum's future berth has not been published."
+    "Label": "Lumut Naval Base, Perak",
+    "Latitude": 4.238083,
+    "Longitude": 100.613278,
+    "Note": "Position of the ship at Lumut Naval Base given by the project owner (4°14'17.1\"N 100°36'47.8\"E); not independently verified. The planned museum site is shown on The Legacy page."
   },
   "en": {
     "demo_notice": "Research edition. Each record shows its sources and verification status; some claims are still being checked.",
