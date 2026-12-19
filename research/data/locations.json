@@ -44,14 +44,15 @@
     "Location_Name": "Portsmouth Dockyard",
     "Location_Name_MS": "Limbungan Portsmouth",
     "Country": "United Kingdom",
-    "Latitude": 50.801,
-    "Longitude": -1.109,
+    "Latitude": 50.798444,
+    "Longitude": -1.109333,
     "Location_Type": "Naval Dockyard",
-    "Description": "Moved here from the Clyde in April 1972 for Royal Navy completion. Departure point of the 1977 voyage home. Pin placed at an approximate port position; the ship's berth is not recorded.",
+    "Description": "The ship was moved here from the Firth of Clyde in April 1972, and left from here on the 1977 voyage home. The pin marks the position in the dockyard given by the project owner.",
     "Source_IDs": [
       "SRC015",
       "SRC016",
-      "SRC001"
+      "SRC001",
+      "SRC064"
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
@@ -75,10 +76,73 @@
         "After": "Kedudukan anggaran limbungan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 50.801,
+        "After": 50.798444,
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: use the more precise coordinates for the ship at Portsmouth and at Lumut"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": -1.109,
+        "After": -1.109333,
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: use the more precise coordinates for the ship at Portsmouth and at Lumut"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Description",
+        "Before": "Moved here from the Clyde in April 1972 for Royal Navy completion. Departure point of the 1977 voyage home. Pin placed at an approximate port position; the ship's berth is not recorded.",
+        "After": "The ship was moved here from the Firth of Clyde in April 1972, and left from here on the 1977 voyage home. The pin marks the position in the dockyard given by the project owner.",
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: use the more precise coordinates for the ship at Portsmouth and at Lumut"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis",
+        "Before": "Approximate position of the yard — not the ship's berth",
+        "After": "Position in Portsmouth Dockyard given by the project owner (50°47'54.4\"N 1°06'33.6\"W); not independently verified",
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: use the more precise coordinates for the ship at Portsmouth and at Lumut"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis_MS",
+        "Before": "Kedudukan anggaran limbungan — bukan tempat kapal berlabuh",
+        "After": "Kedudukan di Limbungan Portsmouth, diberi oleh pemilik projek (50°47'54.4\"U 1°06'33.6\"B); belum disahkan secara bebas",
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: use the more precise coordinates for the ship at Portsmouth and at Lumut"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Source_IDs",
+        "Before": [
+          "SRC015",
+          "SRC016",
+          "SRC001"
+        ],
+        "After": [
+          "SRC015",
+          "SRC016",
+          "SRC001",
+          "SRC064"
+        ],
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: use the more precise coordinates for the ship at Portsmouth and at Lumut"
       }
     ],
-    "Coordinate_Basis": "Approximate position of the yard — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran limbungan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis": "Position in Portsmouth Dockyard given by the project owner (50°47'54.4\"N 1°06'33.6\"W); not independently verified",
+    "Coordinate_Basis_MS": "Kedudukan di Limbungan Portsmouth, diberi oleh pemilik projek (50°47'54.4\"U 1°06'33.6\"B); belum disahkan secara bebas"
   },
   {
     "Location_ID": "LOC003",
@@ -919,15 +983,16 @@
     "Location_Name": "Lumut Naval Base, Perak",
     "Location_Name_MS": "Pangkalan TLDM Lumut, Perak",
     "Country": "Malaysia",
-    "Latitude": 4.22833,
-    "Longitude": 100.61167,
+    "Latitude": 4.238083,
+    "Longitude": 100.613278,
     "Location_Type": "Naval Base",
-    "Description": "TLDM headquarters from 1984. Scene of the 2018 museum-ship designation, the 2025 decommissioning and the 2026 handover. Coordinates from Wikipedia; the museum's future berth has not been published.",
+    "Description": "Royal Malaysian Navy base at Lumut, Perak, to which the navy moved from Woodlands in 1984. Scene of the 2018 museum-ship designation, the 2025 decommissioning and the 2026 handover. The pin marks the position at the base given by the project owner. The planned museum site is shown separately (LOC028).",
     "Source_IDs": [
       "SRC027",
       "SRC007",
       "SRC009",
-      "SRC012"
+      "SRC012",
+      "SRC064"
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
@@ -951,10 +1016,75 @@
         "After": "Pin sementara (koordinat Wikipedia, belum disahkan secara bebas)",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 4.22833,
+        "After": 4.238083,
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: use the more precise coordinates for the ship at Portsmouth and at Lumut"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": 100.61167,
+        "After": 100.613278,
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: use the more precise coordinates for the ship at Portsmouth and at Lumut"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Description",
+        "Before": "TLDM headquarters from 1984. Scene of the 2018 museum-ship designation, the 2025 decommissioning and the 2026 handover. Coordinates from Wikipedia; the museum's future berth has not been published.",
+        "After": "Royal Malaysian Navy base at Lumut, Perak, to which the navy moved from Woodlands in 1984. Scene of the 2018 museum-ship designation, the 2025 decommissioning and the 2026 handover. The pin marks the position at the base given by the project owner. The planned museum site is shown separately (LOC028).",
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: use the more precise coordinates for the ship at Portsmouth and at Lumut"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis",
+        "Before": "Provisional pin (Wikipedia coordinates, not independently verified)",
+        "After": "Position at Lumut Naval Base given by the project owner (4°14'17.1\"N 100°36'47.8\"E); not independently verified",
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: use the more precise coordinates for the ship at Portsmouth and at Lumut"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis_MS",
+        "Before": "Pin sementara (koordinat Wikipedia, belum disahkan secara bebas)",
+        "After": "Kedudukan di Pangkalan TLDM Lumut, diberi oleh pemilik projek (4°14'17.1\"U 100°36'47.8\"T); belum disahkan secara bebas",
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: use the more precise coordinates for the ship at Portsmouth and at Lumut"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Source_IDs",
+        "Before": [
+          "SRC027",
+          "SRC007",
+          "SRC009",
+          "SRC012"
+        ],
+        "After": [
+          "SRC027",
+          "SRC007",
+          "SRC009",
+          "SRC012",
+          "SRC064"
+        ],
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: use the more precise coordinates for the ship at Portsmouth and at Lumut"
       }
     ],
-    "Coordinate_Basis": "Provisional pin (Wikipedia coordinates, not independently verified)",
-    "Coordinate_Basis_MS": "Pin sementara (koordinat Wikipedia, belum disahkan secara bebas)"
+    "Coordinate_Basis": "Position at Lumut Naval Base given by the project owner (4°14'17.1\"N 100°36'47.8\"E); not independently verified",
+    "Coordinate_Basis_MS": "Kedudukan di Pangkalan TLDM Lumut, diberi oleh pemilik projek (4°14'17.1\"U 100°36'47.8\"T); belum disahkan secara bebas"
   },
   {
     "Location_ID": "LOC017",

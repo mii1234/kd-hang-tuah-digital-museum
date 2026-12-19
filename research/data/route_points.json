@@ -7,8 +7,8 @@
     "Date_Precision": "day",
     "Location_ID": "LOC002",
     "Related_Event_ID": "EVT017",
-    "Latitude": 50.801,
-    "Longitude": -1.109,
+    "Latitude": 50.798444,
+    "Longitude": -1.109333,
     "Position_Type": "Documented Location",
     "Route_Status": "Verified",
     "Source_IDs": [
@@ -17,7 +17,27 @@
     "Is_Demo_Data": false,
     "Notes": "Departed 3.00 pm local time (panel text). Panel map: 'ETD 15 AUG 1977 (3.00PM)'.",
     "Public_Status": "Published",
-    "Public_Note": ""
+    "Public_Note": "",
+    "Change_Log": [
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 50.801,
+        "After": 50.798444,
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated location"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": -1.109,
+        "After": -1.109333,
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated location"
+      }
+    ]
   },
   {
     "Route_Point_ID": "RPT002",
@@ -1118,8 +1138,8 @@
     "Date_Precision": "day",
     "Location_ID": "LOC016",
     "Related_Event_ID": "EVT029",
-    "Latitude": 4.22833,
-    "Longitude": 100.61167,
+    "Latitude": 4.238083,
+    "Longitude": 100.613278,
     "Position_Type": "Documented Location",
     "Route_Status": "Verified",
     "Source_IDs": [
@@ -1138,6 +1158,24 @@
         "After": null,
         "Evidence": "SRC040; SRC055",
         "Decision": "D-05 revised by the owner (15 Dec 2026): route and ports of call published; force composition, embarked teams, escorted ships and convoy points still withheld"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 4.22833,
+        "After": 4.238083,
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated location"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": 100.61167,
+        "After": 100.613278,
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated location"
       }
     ]
   },
@@ -1679,8 +1717,8 @@
     "Date_Precision": "day",
     "Location_ID": "LOC016",
     "Related_Event_ID": null,
-    "Latitude": 4.22833,
-    "Longitude": 100.61167,
+    "Latitude": 4.238083,
+    "Longitude": 100.613278,
     "Position_Type": "Documented Location",
     "Route_Status": "Verified",
     "Source_IDs": [
@@ -1699,6 +1737,24 @@
         "After": null,
         "Evidence": "SRC040; SRC055",
         "Decision": "D-05 revised by the owner (15 Dec 2026): route and ports of call published; force composition, embarked teams, escorted ships and convoy points still withheld"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 4.22833,
+        "After": 4.238083,
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated location"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": 100.61167,
+        "After": 100.613278,
+        "Evidence": "SRC064",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated location"
       }
     ]
   }

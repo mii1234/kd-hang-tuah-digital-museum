@@ -140,7 +140,7 @@ test('Phase 2: new sources start at SRC038, are not duplicates, and trace to a f
   for (const s of p4) assert.match(s.Document_Reference, /gambar kdhangtuah\/|Dji 360 kdhangtuah\//, `${s.Source_ID}: file reference`);
   // v8: the owner's statement of the planned museum site (17 Dec 2026)
   const own = src.slice(arc52['sources.json'].length).filter((s) => /owner statement/.test(s.Phase1_Ref ?? ''));
-  assert.deepEqual(own.map((s) => s.Source_ID), ['SRC063']);
+  assert.deepEqual(own.map((s) => s.Source_ID), ['SRC063', 'SRC064']); // v8: owner's ship positions at Portsmouth and Lumut (19 Dec 2026)
   for (const s of added) assert.match(s.Document_Reference, /gambar kdhangtuah\//, `${s.Source_ID}: file reference`);
   assert.ok(added.every((s) => !/RESTRICTED|EQUIPMENT LIST|borang/i.test(JSON.stringify(s))), 'no restricted or personal file is a source');
 });
@@ -287,8 +287,10 @@ test('N4 applied to Woodlands and N5 not applied to Lumut; originals preserved i
   assert.deepEqual([stop.Latitude, stop.Longitude], [1.452821, 103.7785], 'voyage end stop drawn at the same pin');
   assert.deepEqual([resL.LOC015.Latitude, resL.LOC015.Longitude], [v4.LOC015.Latitude, v4.LOC015.Longitude], 'original Woodlands coordinate kept in research');
   // N5
-  assert.deepEqual([pub.LOC016.Latitude, pub.LOC016.Longitude], [v4.LOC016.Latitude, v4.LOC016.Longitude], 'Lumut public pin unchanged');
-  assert.match(pub.LOC016.Description, /Provisional pin: .*not been independently verified/);
+  // v8 (19 Dec 2026): the owner gave the ship's position at Lumut; it replaces the provisional Wikipedia pin
+  assert.deepEqual([pub.LOC016.Latitude, pub.LOC016.Longitude], [4.238083, 100.613278], 'Lumut pin at the owner position');
+  assert.ok(pub.LOC016.Source_IDs.includes('SRC064'));
+  assert.match(pub.LOC016.Coordinate_Basis, /not independently verified/);
   assert.match(content.Home_Coordinates.Note, /not independently verified/);
   assert.ok(!JSON.stringify(pub_locs()).includes('4.237654') && !JSON.stringify(pub_locs()).includes('4.237655'), 'Lumut candidate not in public data');
 });
@@ -311,6 +313,6 @@ test('v6.2: page texts with historical statements cite relied-on sources; the op
   for (const k of ['legacy_body', 'hero_intro', 'home_legacy_body', 'visit_body', 'ship_summary']) assert.ok(pts[k]?.length, k);
   const relied = new Set(pub['sources.json'].filter((s) => s.Relied_On).map((s) => s.Source_ID));
   for (const [k, ids] of Object.entries(pts)) for (const id of ids) assert.ok(relied.has(id), `${k}: ${id}`);
-  assert.match(content.Home_Coordinates.Label, /provisional/);
+  assert.match(content.Home_Coordinates.Note, /given by the project owner.*not independently verified/); // v8: owner position replaces the provisional pin
   assert.ok(privateTerms.length >= 8); // v7: Salalah and the Aden courtesy-call terms were removed when D-05 was revised
 });
