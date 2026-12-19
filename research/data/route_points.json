@@ -119,8 +119,8 @@
     "Date_Precision": null,
     "Location_ID": "LOC007",
     "Related_Event_ID": null,
-    "Latitude": 33.61,
-    "Longitude": -7.61,
+    "Latitude": 33.608194,
+    "Longitude": -7.610861,
     "Position_Type": "Approximate Position",
     "Route_Status": "Verified",
     "Source_IDs": [
@@ -176,6 +176,24 @@
         "After": "D-01: port confirmed; research keeps the original note.",
         "Evidence": "SRC041; SRC042; SRC043; SRC001",
         "Decision": "D-01 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 33.61,
+        "After": 33.608194,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated port"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": -7.61,
+        "After": -7.610861,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated port"
       }
     ]
   },
@@ -277,8 +295,8 @@
     "Date_Precision": null,
     "Location_ID": "LOC008",
     "Related_Event_ID": null,
-    "Latitude": 31.19,
-    "Longitude": 29.87,
+    "Latitude": 31.185194,
+    "Longitude": 29.855833,
     "Position_Type": "Approximate Position",
     "Route_Status": "Verified",
     "Source_IDs": [
@@ -334,6 +352,24 @@
         "After": "D-01: port confirmed; research keeps the original note.",
         "Evidence": "SRC041; SRC042; SRC043; SRC001",
         "Decision": "D-01 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 31.19,
+        "After": 31.185194,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated port"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": 29.87,
+        "After": 29.855833,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated port"
       }
     ]
   },
@@ -489,8 +525,8 @@
     "Date_Precision": "day",
     "Location_ID": "LOC009",
     "Related_Event_ID": "EVT018",
-    "Latitude": 21.47,
-    "Longitude": 39.17,
+    "Latitude": 21.467639,
+    "Longitude": 39.159556,
     "Position_Type": "Documented Location",
     "Route_Status": "Verified",
     "Source_IDs": [
@@ -499,7 +535,27 @@
     "Is_Demo_Data": false,
     "Notes": "In port 10–17 September 1977 (panel text). Panel map: 'ETA 10 SEP 1977, ETD 17 SEP 1977'.",
     "Public_Status": "Published",
-    "Public_Note": ""
+    "Public_Note": "",
+    "Change_Log": [
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 21.47,
+        "After": 21.467639,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated port"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": 39.17,
+        "After": 39.159556,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated port"
+      }
+    ]
   },
   {
     "Route_Point_ID": "RPT022",
@@ -675,8 +731,8 @@
     "Date_Precision": null,
     "Location_ID": "LOC010",
     "Related_Event_ID": null,
-    "Latitude": 24.52,
-    "Longitude": 54.38,
+    "Latitude": 24.529472,
+    "Longitude": 54.388889,
     "Position_Type": "Approximate Position",
     "Route_Status": "Verified",
     "Source_IDs": [
@@ -734,6 +790,24 @@
         "After": "D-01: port confirmed; research keeps the original note with the map label ('Abu Dabi, Saudi Arabia').",
         "Evidence": "SRC038; SRC041; SRC042; SRC043",
         "Decision": "D-01 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 24.52,
+        "After": 24.529472,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated port"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": 54.38,
+        "After": 54.388889,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated port"
       }
     ]
   },
@@ -895,8 +969,8 @@
     "Date_Precision": "day",
     "Location_ID": "LOC012",
     "Related_Event_ID": null,
-    "Latitude": 6.95,
-    "Longitude": 79.85,
+    "Latitude": 6.939056,
+    "Longitude": 79.846639,
     "Position_Type": "Documented Location",
     "Route_Status": "Verified",
     "Source_IDs": [
@@ -941,6 +1015,24 @@
         "After": "Phase 2: the 9 October date is now the recorded departure (SRC041, SRC042), not only the planned one.",
         "Evidence": "SRC041; SRC042",
         "Decision": "Phase 2"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 6.95,
+        "After": 6.939056,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated port"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": 79.85,
+        "After": 79.846639,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated port"
       }
     ]
   },
@@ -1024,8 +1116,8 @@
     "Date_Precision": "day",
     "Location_ID": "LOC013",
     "Related_Event_ID": "EVT019",
-    "Latitude": 3.0,
-    "Longitude": 101.39,
+    "Latitude": 2.99775,
+    "Longitude": 101.391556,
     "Position_Type": "Documented Location",
     "Route_Status": "Verified",
     "Source_IDs": [
@@ -1034,7 +1126,27 @@
     "Is_Demo_Data": false,
     "Notes": "Arrived 9.00 am, 14 October 1977 (panel text). Panel map gives departure (ETD) 16 October 1977.",
     "Public_Status": "Published (trimmed)",
-    "Public_Note": ""
+    "Public_Note": "",
+    "Change_Log": [
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 3.0,
+        "After": 2.99775,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated port"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": 101.39,
+        "After": 101.391556,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated port"
+      }
+    ]
   },
   {
     "Route_Point_ID": "RPT042",
@@ -1062,8 +1174,8 @@
     "Date_Precision": "day",
     "Location_ID": "LOC014",
     "Related_Event_ID": "EVT020",
-    "Latitude": 2.19,
-    "Longitude": 102.25,
+    "Latitude": 2.186361,
+    "Longitude": 102.241333,
     "Position_Type": "Documented Location",
     "Route_Status": "Verified",
     "Source_IDs": [
@@ -1072,7 +1184,27 @@
     "Is_Demo_Data": false,
     "Notes": "In port 16–17 October 1977 (panel text).",
     "Public_Status": "Published",
-    "Public_Note": ""
+    "Public_Note": "",
+    "Change_Log": [
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 2.19,
+        "After": 2.186361,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated port"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": 102.25,
+        "After": 102.241333,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: route point follows the updated port"
+      }
+    ]
   },
   {
     "Route_Point_ID": "RPT044",
