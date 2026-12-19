@@ -71,6 +71,11 @@ export interface RoutePoint {
   Source_IDs?: string[];
   Is_Demo_Data: boolean;
   Notes?: string;
+  /** Photographs shown in the voyage panel while the ship is at, or sailing on from, this stop. */
+  Image_URLs?: string[];
+  Image_Captions?: string[];
+  Image_Captions_MS?: string[];
+  Image_Credit?: string;
 }
 
 export interface Voyage {

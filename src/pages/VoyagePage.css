@@ -212,3 +212,9 @@
   .playback__primary { flex: 1; }
   .now-card__instrument { grid-template-columns: 1fr; }
 }
+
+/* Photographs of the current stop */
+.now-card__photos { margin: var(--s-4) 0 var(--s-3); animation: page-in var(--t-med) var(--ease-out); }
+.now-card__photos .imgframe { border-radius: 2px; }
+.now-card__photos figcaption { margin-top: var(--s-2); font-size: 0.85rem; line-height: 1.45; color: var(--on-dark-soft, #A9B4BD); }
+.now-card__credit { opacity: 0.8; font-style: italic; }
