@@ -429,15 +429,16 @@
     "Location_Name": "Casablanca",
     "Location_Name_MS": "Casablanca",
     "Country": "Morocco",
-    "Latitude": 33.61,
-    "Longitude": -7.61,
+    "Latitude": 33.608194,
+    "Longitude": -7.610861,
     "Location_Type": "Port",
-    "Description": "Port of call on the 1977 voyage home, named in a Ministry of Defence statement reported by Watan (13 October 1977), by Berita Harian (15 October 1977) and by the commanding officer (Utusan Malaysia, 15 October 1977), and labelled on the route map of the on-board panel. The dates of the call are not recorded. Pin placed at an approximate port position; the ship's berth is not recorded.",
+    "Description": "Port of call on the 1977 voyage home, named in a Ministry of Defence statement reported by Watan (13 October 1977), by Berita Harian (15 October 1977) and by the commanding officer (Utusan Malaysia, 15 October 1977), and labelled on the route map of the on-board panel. The dates of the call are not recorded. Pin placed at the port position given by the project owner; the ship's berth is not recorded.",
     "Source_IDs": [
       "SRC001",
       "SRC041",
       "SRC042",
-      "SRC043"
+      "SRC043",
+      "SRC065"
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
@@ -513,25 +514,91 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 33.61,
+        "After": 33.608194,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": -7.61,
+        "After": -7.610861,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis",
+        "Before": "Approximate port position — not the ship's berth",
+        "After": "Port position given by the project owner (33°36'29.5\"N 7°36'39.1\"W) — not the ship's berth",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis_MS",
+        "Before": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+        "After": "Kedudukan pelabuhan diberi oleh pemilik projek (33°36'29.5\"U 7°36'39.1\"B) — bukan tempat kapal berlabuh",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Description",
+        "Before": "Port of call on the 1977 voyage home, named in a Ministry of Defence statement reported by Watan (13 October 1977), by Berita Harian (15 October 1977) and by the commanding officer (Utusan Malaysia, 15 October 1977), and labelled on the route map of the on-board panel. The dates of the call are not recorded. Pin placed at an approximate port position; the ship's berth is not recorded.",
+        "After": "Port of call on the 1977 voyage home, named in a Ministry of Defence statement reported by Watan (13 October 1977), by Berita Harian (15 October 1977) and by the commanding officer (Utusan Malaysia, 15 October 1977), and labelled on the route map of the on-board panel. The dates of the call are not recorded. Pin placed at the port position given by the project owner; the ship's berth is not recorded.",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Source_IDs",
+        "Before": [
+          "SRC001",
+          "SRC041",
+          "SRC042",
+          "SRC043"
+        ],
+        "After": [
+          "SRC001",
+          "SRC041",
+          "SRC042",
+          "SRC043",
+          "SRC065"
+        ],
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
       }
     ],
-    "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis": "Port position given by the project owner (33°36'29.5\"N 7°36'39.1\"W) — not the ship's berth",
+    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (33°36'29.5\"U 7°36'39.1\"B) — bukan tempat kapal berlabuh"
   },
   {
     "Location_ID": "LOC008",
     "Location_Name": "Alexandria",
     "Location_Name_MS": "Iskandariah",
     "Country": "Egypt",
-    "Latitude": 31.19,
-    "Longitude": 29.87,
+    "Latitude": 31.185194,
+    "Longitude": 29.855833,
     "Location_Type": "Port",
-    "Description": "Port of call on the 1977 voyage home ('Aleksandariah' in Watan, 'Iskandariah' in Utusan Malaysia), named in a Ministry of Defence statement reported by Watan (13 October 1977), by Berita Harian (15 October 1977) and by the commanding officer (Utusan Malaysia, 15 October 1977), and labelled on the route map of the on-board panel. The dates of the call are not recorded. Pin placed at an approximate port position; the ship's berth is not recorded.",
+    "Description": "Port of call on the 1977 voyage home ('Aleksandariah' in Watan, 'Iskandariah' in Utusan Malaysia), named in a Ministry of Defence statement reported by Watan (13 October 1977), by Berita Harian (15 October 1977) and by the commanding officer (Utusan Malaysia, 15 October 1977), and labelled on the route map of the on-board panel. The dates of the call are not recorded. Pin placed at the port position given by the project owner; the ship's berth is not recorded.",
     "Source_IDs": [
       "SRC001",
       "SRC041",
       "SRC042",
-      "SRC043"
+      "SRC043",
+      "SRC065"
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
@@ -607,22 +674,88 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 31.19,
+        "After": 31.185194,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": 29.87,
+        "After": 29.855833,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis",
+        "Before": "Approximate port position — not the ship's berth",
+        "After": "Port position given by the project owner (31°11'06.7\"N 29°51'21.0\"E) — not the ship's berth",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis_MS",
+        "Before": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+        "After": "Kedudukan pelabuhan diberi oleh pemilik projek (31°11'06.7\"U 29°51'21.0\"T) — bukan tempat kapal berlabuh",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Description",
+        "Before": "Port of call on the 1977 voyage home ('Aleksandariah' in Watan, 'Iskandariah' in Utusan Malaysia), named in a Ministry of Defence statement reported by Watan (13 October 1977), by Berita Harian (15 October 1977) and by the commanding officer (Utusan Malaysia, 15 October 1977), and labelled on the route map of the on-board panel. The dates of the call are not recorded. Pin placed at an approximate port position; the ship's berth is not recorded.",
+        "After": "Port of call on the 1977 voyage home ('Aleksandariah' in Watan, 'Iskandariah' in Utusan Malaysia), named in a Ministry of Defence statement reported by Watan (13 October 1977), by Berita Harian (15 October 1977) and by the commanding officer (Utusan Malaysia, 15 October 1977), and labelled on the route map of the on-board panel. The dates of the call are not recorded. Pin placed at the port position given by the project owner; the ship's berth is not recorded.",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Source_IDs",
+        "Before": [
+          "SRC001",
+          "SRC041",
+          "SRC042",
+          "SRC043"
+        ],
+        "After": [
+          "SRC001",
+          "SRC041",
+          "SRC042",
+          "SRC043",
+          "SRC065"
+        ],
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
       }
     ],
-    "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis": "Port position given by the project owner (31°11'06.7\"N 29°51'21.0\"E) — not the ship's berth",
+    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (31°11'06.7\"U 29°51'21.0\"T) — bukan tempat kapal berlabuh"
   },
   {
     "Location_ID": "LOC009",
     "Location_Name": "Jeddah",
     "Location_Name_MS": "Jeddah",
     "Country": "Saudi Arabia",
-    "Latitude": 21.47,
-    "Longitude": 39.17,
+    "Latitude": 21.467639,
+    "Longitude": 39.159556,
     "Location_Type": "Port",
-    "Description": "Seven-day call from 10 to 17 September 1977, documented on the on-board panel. Pin placed at an approximate port position; the ship's berth is not recorded.",
+    "Description": "Seven-day call from 10 to 17 September 1977, documented on the on-board panel. Pin placed at the port position given by the project owner; the ship's berth is not recorded.",
     "Source_IDs": [
-      "SRC001"
+      "SRC001",
+      "SRC065"
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
@@ -646,26 +779,86 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 21.47,
+        "After": 21.467639,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": 39.17,
+        "After": 39.159556,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis",
+        "Before": "Approximate port position — not the ship's berth",
+        "After": "Port position given by the project owner (21°28'03.5\"N 39°09'34.4\"E) — not the ship's berth",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis_MS",
+        "Before": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+        "After": "Kedudukan pelabuhan diberi oleh pemilik projek (21°28'03.5\"U 39°09'34.4\"T) — bukan tempat kapal berlabuh",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Description",
+        "Before": "Seven-day call from 10 to 17 September 1977, documented on the on-board panel. Pin placed at an approximate port position; the ship's berth is not recorded.",
+        "After": "Seven-day call from 10 to 17 September 1977, documented on the on-board panel. Pin placed at the port position given by the project owner; the ship's berth is not recorded.",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Source_IDs",
+        "Before": [
+          "SRC001"
+        ],
+        "After": [
+          "SRC001",
+          "SRC065"
+        ],
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
       }
     ],
-    "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis": "Port position given by the project owner (21°28'03.5\"N 39°09'34.4\"E) — not the ship's berth",
+    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (21°28'03.5\"U 39°09'34.4\"T) — bukan tempat kapal berlabuh"
   },
   {
     "Location_ID": "LOC010",
     "Location_Name": "Abu Dhabi",
     "Location_Name_MS": "Abu Dhabi",
     "Country": "United Arab Emirates",
-    "Latitude": 24.52,
-    "Longitude": 54.38,
+    "Latitude": 24.529472,
+    "Longitude": 54.388889,
     "Location_Type": "Port",
-    "Description": "Port of call on the 1977 voyage home, named in the TLDM briefing (p.6) and in 1977 newspaper reports (a Ministry of Defence statement and the commanding officer). The route map on the on-board panel gives the country as Saudi Arabia; Abu Dhabi is in the United Arab Emirates. The dates of the call are not recorded. Pin placed at an approximate port position; the ship's berth is not recorded.",
+    "Description": "Port of call on the 1977 voyage home, named in the TLDM briefing (p.6) and in 1977 newspaper reports (a Ministry of Defence statement and the commanding officer). The route map on the on-board panel gives the country as Saudi Arabia; Abu Dhabi is in the United Arab Emirates. The dates of the call are not recorded. Pin placed at the port position given by the project owner; the ship's berth is not recorded.",
     "Source_IDs": [
       "SRC001",
       "SRC038",
       "SRC041",
       "SRC042",
-      "SRC043"
+      "SRC043",
+      "SRC065"
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
@@ -742,10 +935,77 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 24.52,
+        "After": 24.529472,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": 54.38,
+        "After": 54.388889,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis",
+        "Before": "Approximate port position — not the ship's berth",
+        "After": "Port position given by the project owner (24°31'46.1\"N 54°23'20.0\"E) — not the ship's berth",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis_MS",
+        "Before": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+        "After": "Kedudukan pelabuhan diberi oleh pemilik projek (24°31'46.1\"U 54°23'20.0\"T) — bukan tempat kapal berlabuh",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Description",
+        "Before": "Port of call on the 1977 voyage home, named in the TLDM briefing (p.6) and in 1977 newspaper reports (a Ministry of Defence statement and the commanding officer). The route map on the on-board panel gives the country as Saudi Arabia; Abu Dhabi is in the United Arab Emirates. The dates of the call are not recorded. Pin placed at an approximate port position; the ship's berth is not recorded.",
+        "After": "Port of call on the 1977 voyage home, named in the TLDM briefing (p.6) and in 1977 newspaper reports (a Ministry of Defence statement and the commanding officer). The route map on the on-board panel gives the country as Saudi Arabia; Abu Dhabi is in the United Arab Emirates. The dates of the call are not recorded. Pin placed at the port position given by the project owner; the ship's berth is not recorded.",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Source_IDs",
+        "Before": [
+          "SRC001",
+          "SRC038",
+          "SRC041",
+          "SRC042",
+          "SRC043"
+        ],
+        "After": [
+          "SRC001",
+          "SRC038",
+          "SRC041",
+          "SRC042",
+          "SRC043",
+          "SRC065"
+        ],
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
       }
     ],
-    "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis": "Port position given by the project owner (24°31'46.1\"N 54°23'20.0\"E) — not the ship's berth",
+    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (24°31'46.1\"U 54°23'20.0\"T) — bukan tempat kapal berlabuh"
   },
   {
     "Location_ID": "LOC011",
@@ -791,14 +1051,15 @@
     "Location_Name": "Colombo",
     "Location_Name_MS": "Colombo",
     "Country": "Sri Lanka",
-    "Latitude": 6.95,
-    "Longitude": 79.85,
+    "Latitude": 6.939056,
+    "Longitude": 79.846639,
     "Location_Type": "Port",
-    "Description": "Port of call on the 1977 voyage home, named in the panel text. The ship left Colombo on 9 October 1977 (Watan, 13 October 1977; Berita Harian, 15 October 1977); the panel map gives the same date as the planned departure. The arrival date is not recorded. Pin placed at an approximate port position; the ship's berth is not recorded.",
+    "Description": "Port of call on the 1977 voyage home, named in the panel text. The ship left Colombo on 9 October 1977 (Watan, 13 October 1977; Berita Harian, 15 October 1977); the panel map gives the same date as the planned departure. The arrival date is not recorded. Pin placed at the port position given by the project owner; the ship's berth is not recorded.",
     "Source_IDs": [
       "SRC001",
       "SRC041",
-      "SRC042"
+      "SRC042",
+      "SRC065"
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
@@ -855,22 +1116,86 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 6.95,
+        "After": 6.939056,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": 79.85,
+        "After": 79.846639,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis",
+        "Before": "Approximate port position — not the ship's berth",
+        "After": "Port position given by the project owner (6°56'20.6\"N 79°50'47.9\"E) — not the ship's berth",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis_MS",
+        "Before": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+        "After": "Kedudukan pelabuhan diberi oleh pemilik projek (6°56'20.6\"U 79°50'47.9\"T) — bukan tempat kapal berlabuh",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Description",
+        "Before": "Port of call on the 1977 voyage home, named in the panel text. The ship left Colombo on 9 October 1977 (Watan, 13 October 1977; Berita Harian, 15 October 1977); the panel map gives the same date as the planned departure. The arrival date is not recorded. Pin placed at an approximate port position; the ship's berth is not recorded.",
+        "After": "Port of call on the 1977 voyage home, named in the panel text. The ship left Colombo on 9 October 1977 (Watan, 13 October 1977; Berita Harian, 15 October 1977); the panel map gives the same date as the planned departure. The arrival date is not recorded. Pin placed at the port position given by the project owner; the ship's berth is not recorded.",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Source_IDs",
+        "Before": [
+          "SRC001",
+          "SRC041",
+          "SRC042"
+        ],
+        "After": [
+          "SRC001",
+          "SRC041",
+          "SRC042",
+          "SRC065"
+        ],
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
       }
     ],
-    "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis": "Port position given by the project owner (6°56'20.6\"N 79°50'47.9\"E) — not the ship's berth",
+    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (6°56'20.6\"U 79°50'47.9\"T) — bukan tempat kapal berlabuh"
   },
   {
     "Location_ID": "LOC013",
     "Location_Name": "Port Klang",
     "Location_Name_MS": "Pelabuhan Klang",
     "Country": "Malaysia",
-    "Latitude": 3.0,
-    "Longitude": 101.39,
+    "Latitude": 2.99775,
+    "Longitude": 101.391556,
     "Location_Type": "Port",
-    "Description": "First Malaysian port reached, at 9.00 am on 14 October 1977. Pin placed at an approximate port position; the ship's berth is not recorded.",
+    "Description": "First Malaysian port reached, at 9.00 am on 14 October 1977. Pin placed at the port position given by the project owner; the ship's berth is not recorded.",
     "Source_IDs": [
-      "SRC001"
+      "SRC001",
+      "SRC065"
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
@@ -894,22 +1219,82 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 3.0,
+        "After": 2.99775,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": 101.39,
+        "After": 101.391556,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis",
+        "Before": "Approximate port position — not the ship's berth",
+        "After": "Port position given by the project owner (2°59'51.9\"N 101°23'29.6\"E) — not the ship's berth",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis_MS",
+        "Before": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+        "After": "Kedudukan pelabuhan diberi oleh pemilik projek (2°59'51.9\"U 101°23'29.6\"T) — bukan tempat kapal berlabuh",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Description",
+        "Before": "First Malaysian port reached, at 9.00 am on 14 October 1977. Pin placed at an approximate port position; the ship's berth is not recorded.",
+        "After": "First Malaysian port reached, at 9.00 am on 14 October 1977. Pin placed at the port position given by the project owner; the ship's berth is not recorded.",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Source_IDs",
+        "Before": [
+          "SRC001"
+        ],
+        "After": [
+          "SRC001",
+          "SRC065"
+        ],
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
       }
     ],
-    "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis": "Port position given by the project owner (2°59'51.9\"N 101°23'29.6\"E) — not the ship's berth",
+    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (2°59'51.9\"U 101°23'29.6\"T) — bukan tempat kapal berlabuh"
   },
   {
     "Location_ID": "LOC014",
     "Location_Name": "Malacca",
     "Location_Name_MS": "Melaka",
     "Country": "Malaysia",
-    "Latitude": 2.19,
-    "Longitude": 102.25,
+    "Latitude": 2.186361,
+    "Longitude": 102.241333,
     "Location_Type": "Port",
-    "Description": "Two-day call on 16 and 17 October 1977. Pin placed at an approximate port position; the ship's berth is not recorded.",
+    "Description": "Two-day call on 16 and 17 October 1977. Pin placed at the port position given by the project owner; the ship's berth is not recorded.",
     "Source_IDs": [
-      "SRC001"
+      "SRC001",
+      "SRC065"
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
@@ -933,10 +1318,69 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Latitude",
+        "Before": 2.19,
+        "After": 2.186361,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Longitude",
+        "Before": 102.25,
+        "After": 102.241333,
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis",
+        "Before": "Approximate port position — not the ship's berth",
+        "After": "Port position given by the project owner (2°11'10.9\"N 102°14'28.8\"E) — not the ship's berth",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Coordinate_Basis_MS",
+        "Before": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+        "After": "Kedudukan pelabuhan diberi oleh pemilik projek (2°11'10.9\"U 102°14'28.8\"T) — bukan tempat kapal berlabuh",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Description",
+        "Before": "Two-day call on 16 and 17 October 1977. Pin placed at an approximate port position; the ship's berth is not recorded.",
+        "After": "Two-day call on 16 and 17 October 1977. Pin placed at the port position given by the project owner; the ship's berth is not recorded.",
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "Source_IDs",
+        "Before": [
+          "SRC001"
+        ],
+        "After": [
+          "SRC001",
+          "SRC065"
+        ],
+        "Evidence": "SRC065",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
       }
     ],
-    "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis": "Port position given by the project owner (2°11'10.9\"N 102°14'28.8\"E) — not the ship's berth",
+    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (2°11'10.9\"U 102°14'28.8\"T) — bukan tempat kapal berlabuh"
   },
   {
     "Location_ID": "LOC015",

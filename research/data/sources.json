@@ -1928,5 +1928,42 @@
         "Decision": "Owner, 19 Dec 2026: use the more precise coordinates for the ship at Portsmouth and at Lumut"
       }
     ]
+  },
+  {
+    "Source_ID": "SRC065",
+    "Source_Title": "Port coordinates for the 1977 voyage (project owner, 19 December 2026)",
+    "Author_or_Organisation": "Project owner",
+    "Source_Type": "Primary — project owner's statement",
+    "Publication_Date": "2026-12-19",
+    "Source_URL": "",
+    "Document_Reference": "Port coordinates given by the project owner on 19 December 2026: Casablanca 33°36'29.5\"N 7°36'39.1\"W; Alexandria 31°11'06.7\"N 29°51'21.0\"E; Jeddah 21°28'03.5\"N 39°09'34.4\"E; Abu Dhabi 24°31'46.1\"N 54°23'20.0\"E; Colombo 6°56'20.6\"N 79°50'47.9\"E; Port Klang 2°59'51.9\"N 101°23'29.6\"E; Malacca 2°11'10.9\"N 102°14'28.8\"E.",
+    "Related_Event_IDs": [],
+    "Related_Location_IDs": [
+      "LOC007",
+      "LOC008",
+      "LOC009",
+      "LOC010",
+      "LOC012",
+      "LOC013",
+      "LOC014"
+    ],
+    "Image_Credit": "",
+    "Rights_Status": "Project record.",
+    "Verification_Notes": "The owner's port positions for the 1977 ports of call. The ship's berths in 1977 are not recorded.",
+    "Is_Placeholder": false,
+    "Phase1_Ref": "owner statement v8",
+    "Public_Status": "Listed: relied on",
+    "Public_Note": "Added 19 Dec 2026 for the 1977 port pins.",
+    "Change_Log": [
+      {
+        "Version": "v8",
+        "Date": "2026-12-19",
+        "Field": "(record added)",
+        "Before": null,
+        "After": null,
+        "Evidence": "Port coordinates given by the project owner on 19 December 2026: Casablanca 33°36'29.5\"N 7°36'39.1\"W; Alexandria 31°11'06.7\"N 29°51'21.0\"E; Jeddah 21°28'03.5\"N 39°09'34.4\"E; Abu Dhabi 24°31'46.1\"N 54°23'20.0\"E; Colombo 6°56'20.6\"N 79°50'47.9\"E; Port Klang 2°59'51.9\"N 101°23'29.6\"E; Malacca 2°11'10.9\"N 102°14'28.8\"E.",
+        "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      }
+    ]
   }
 ]

@@ -140,7 +140,7 @@ test('Phase 2: new sources start at SRC038, are not duplicates, and trace to a f
   for (const s of p4) assert.match(s.Document_Reference, /gambar kdhangtuah\/|Dji 360 kdhangtuah\//, `${s.Source_ID}: file reference`);
   // v8: the owner's statement of the planned museum site (17 Dec 2026)
   const own = src.slice(arc52['sources.json'].length).filter((s) => /owner statement/.test(s.Phase1_Ref ?? ''));
-  assert.deepEqual(own.map((s) => s.Source_ID), ['SRC063', 'SRC064']); // v8: owner's ship positions at Portsmouth and Lumut (19 Dec 2026)
+  assert.deepEqual(own.map((s) => s.Source_ID), ['SRC063', 'SRC064', 'SRC065']); // v8: owner's ship positions at Portsmouth and Lumut, and the 1977 port positions (19 Dec 2026)
   for (const s of added) assert.match(s.Document_Reference, /gambar kdhangtuah\//, `${s.Source_ID}: file reference`);
   assert.ok(added.every((s) => !/RESTRICTED|EQUIPMENT LIST|borang/i.test(JSON.stringify(s))), 'no restricted or personal file is a source');
 });
