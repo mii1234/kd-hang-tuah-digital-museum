@@ -25,9 +25,12 @@ export interface HistoricalEvent {
   Description: string;
   Description_MS?: string;
   Historical_Notes?: string;
+  Historical_Notes_MS?: string;
   Image_URL?: string;
   Image_Caption?: string;
+  Image_Caption_MS?: string;
   Image_Credit?: string;
+  Image_Credit_MS?: string;
   Source_URL?: string;
   Source_IDs?: string[];
   Alternative_Dates?: AlternativeDate[];
@@ -46,6 +49,7 @@ export interface Location {
   Longitude: number;
   Location_Type?: string;
   Description?: string;
+  Description_MS?: string;
   /** What the pin's coordinates represent (e.g. "Approximate port position — not the ship's berth"). Shown next to the coordinates. */
   Coordinate_Basis?: string;
   Coordinate_Basis_MS?: string;
@@ -85,6 +89,7 @@ export interface Voyage {
   Start_Date?: string;
   End_Date?: string;
   Description?: string;
+  Description_MS?: string;
   Route_Point_IDs: string[];
   Related_Event_IDs?: string[];
   Source_IDs?: string[];
@@ -111,6 +116,7 @@ export interface GalleryImage {
   Image_ID: string;
   Image_URL: string;
   Caption: string;
+  Caption_MS?: string;
   Category: string;
   Date?: string | null;
   Date_Precision?: DatePrecision | null;
@@ -208,6 +214,7 @@ export interface ShipProfile {
   Commanding_Officers?: CommandingOfficers;
   Hero_Image_URL?: string;
   Hero_Image_Caption?: string;
+  Hero_Image_Caption_MS?: string;
   Hero_Image_Credit?: string;
   /** Optional looping hero film (muted). Hero_Image_URL is its poster and the fallback. */
   Hero_Video_URL?: string;
@@ -232,6 +239,7 @@ export interface SiteContent {
   Show_Demo_Notice: boolean;
   Institution_Name: string;
   Institution_Note: string;
+  Institution_Note_MS?: string;
   /** Credit used wherever a record says {project_photo_credit}. Change it here to update every credit at once. */
   Project_Photo_Credit?: string;
   /** true: public data holds only records supported by their cited sources (checked by checkVerifiedFirst). */
@@ -239,7 +247,7 @@ export interface SiteContent {
   /** Sources for page text that makes historical statements, keyed by the text key (e.g. legacy_body). */
   Page_Text_Sources?: Record<string, string[]>;
   Planned_Opening?: PlannedItem;
-  Home_Coordinates?: { Label: string; Latitude: number; Longitude: number; Note?: string };
+  Home_Coordinates?: { Label: string; Label_MS?: string; Latitude: number; Longitude: number; Note?: string };
   en: LocalisedContent;
   ms: LocalisedContent;
   Visitor_Info: Record<string, string>;

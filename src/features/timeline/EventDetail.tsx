@@ -22,7 +22,7 @@ interface Props {
 
 export function EventDetail({ event, onSelect, prevId, nextId, onClose, onOpenImage, headingLevel = 'h2' }: Props) {
   const { locationById, eventById, sourceById } = useMuseum();
-  const { t, lang, eventTitle, eventDescription, cat, locName } = useLang();
+  const { t, lang, eventTitle, eventDescription, cat, locName, tr } = useLang();
   const loc = event.Location_ID ? locationById.get(event.Location_ID) : undefined;
   const H = headingLevel;
   const precision = precisionLabel(event.Date_Precision, lang);
@@ -50,9 +50,9 @@ export function EventDetail({ event, onSelect, prevId, nextId, onClose, onOpenIm
       {event.Image_URL ? (
         <ImageFrame
           src={event.Image_URL}
-          alt={event.Image_Caption || eventTitle(event)}
-          caption={event.Image_Caption}
-          credit={event.Image_Credit}
+          alt={tr(event, 'Image_Caption') || eventTitle(event)}
+          caption={tr(event, 'Image_Caption')}
+          credit={tr(event, 'Image_Credit')}
           ratio="16 / 10"
           showCaption
           onOpen={onOpenImage}
@@ -102,10 +102,10 @@ export function EventDetail({ event, onSelect, prevId, nextId, onClose, onOpenIm
         </section>
       )}
 
-      {event.Historical_Notes && (
+      {tr(event, 'Historical_Notes') && (
         <section className="event-detail__block">
           <h4>{t('notes')}</h4>
-          <p>{event.Historical_Notes}</p>
+          <p>{tr(event, 'Historical_Notes')}</p>
         </section>
       )}
 

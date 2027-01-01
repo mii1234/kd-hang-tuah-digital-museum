@@ -38,7 +38,7 @@
     "Event_Category": "Construction and Origins",
     "Location_ID": "LOC001",
     "Description": "Yarrow decided to finish the ship in the hope of finding another buyer and launched her without ceremony on 29 December 1966.",
-    "Description_MS": "",
+    "Description_MS": "Yarrow memutuskan untuk menyiapkan kapal itu dengan harapan menemui pembeli lain, lalu melancarkannya tanpa upacara pada 29 Disember 1966.",
     "Historical_Notes": "",
     "Image_URL": "",
     "Image_Caption": "",
@@ -68,7 +68,7 @@
     "Event_Category": "Maintenance and Refits",
     "Location_ID": "LOC002",
     "Description": "In April 1972 the ship was moved from the Firth of Clyde to Portsmouth Dockyard, and then to Chatham Dockyard, where she was refitted to Royal Navy standards.",
-    "Description_MS": "",
+    "Description_MS": "Pada April 1972 kapal itu dipindahkan dari Firth of Clyde ke Limbungan Portsmouth, kemudian ke Limbungan Chatham, tempat ia dibaik pulih mengikut piawaian Tentera Laut Diraja British.",
     "Historical_Notes": "",
     "Image_URL": "",
     "Image_Caption": "",
@@ -97,7 +97,7 @@
     "Event_Category": "Commissioning",
     "Location_ID": null,
     "Description": "Commissioned into the Royal Navy as HMS Mermaid with the pennant number F76.",
-    "Description_MS": "",
+    "Description_MS": "Ditauliahkan ke dalam Tentera Laut Diraja British sebagai HMS Mermaid dengan nombor pennant F76.",
     "Historical_Notes": "The place of commissioning is not stated in the sources reviewed.",
     "Image_URL": "",
     "Image_Caption": "",
@@ -115,7 +115,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 8
+    "Display_Order": 8,
+    "Historical_Notes_MS": "Tempat pentauliahan tidak dinyatakan dalam sumber yang disemak."
   },
   {
     "Event_ID": "EVT009",
@@ -143,7 +144,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 9
+    "Display_Order": 9,
+    "Historical_Notes_MS": "Laporan sebuah akhbar Hong Kong tentang lawatan KD Hang Tuah kemudiannya menyatakan bahawa, sebagai HMS Mermaid, kapal itu 'berpangkalan di Singapura pada 1974 dan 1975'. Bila perkhidmatannya di Timur Jauh bermula belum disahkan."
   },
   {
     "Event_ID": "EVT012",
@@ -170,7 +172,10 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 12
+    "Display_Order": 12,
+    "Historical_Notes_MS": "Kapsyen dipetik seperti yang tertulis; gambar oleh G Wicks. Papan itu tidak menyatakan sama ada kapal-kapal itu berlanggar atau sama ada Mermaid mengalami kerosakan; perkara ini masih disemak.",
+    "Image_Caption_MS": "Papan gambar pertembungan HMS Mermaid dengan ICGV Baldur, 6 Mei 1976",
+    "Image_Credit_MS": "Gambar oleh G. Wicks (seperti dicetak); arkib kapal"
   },
   {
     "Event_ID": "EVT013",
@@ -182,7 +187,7 @@
     "Event_Category": "Naval Service",
     "Location_ID": null,
     "Description": "The minesweeper HMS Fittleton collided with Mermaid while coming alongside, capsized and sank. Twelve men died, eleven of them Royal Naval Reserve volunteers.",
-    "Description_MS": "",
+    "Description_MS": "Kapal penyapu periuk api HMS Fittleton berlanggar dengan Mermaid semasa merapatinya, lalu terbalik dan tenggelam. Dua belas orang terkorban, sebelas daripadanya sukarelawan Simpanan Tentera Laut Diraja British.",
     "Historical_Notes": "The collision happened during a NATO exercise (SRC016), on passage to Hamburg (SRC023). The exact position is not given in the sources reviewed.",
     "Image_URL": "",
     "Image_Caption": "",
@@ -197,7 +202,8 @@
     "Related_Event_IDs": [],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 13
+    "Display_Order": 13,
+    "Historical_Notes_MS": "Perlanggaran berlaku semasa latihan NATO (SRC016), dalam pelayaran ke Hamburg (SRC023). Kedudukan tepat tidak diberikan dalam sumber yang disemak."
   },
   {
     "Event_ID": "EVT015",
@@ -226,7 +232,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 15
+    "Display_Order": 15,
+    "Historical_Notes_MS": "Teks asal (taklimat TLDM, m.s. 5): 'HMS MERMAID diletakkan dalam perkhidmatan TLDM pada 16 Mei 77'. New Times Sabah (2007) memberikan tarikh yang sama. Upacara pentauliahan diadakan kemudian, pada 22 Julai 1977 (peristiwa seterusnya). Beberapa sumber awal memberikan April 1977 sebagai tarikh pemindahan; tarikh itu disimpan untuk semakan."
   },
   {
     "Event_ID": "EVT016",
@@ -259,7 +266,10 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 16
+    "Display_Order": 16,
+    "Historical_Notes_MS": "Tempat dan tarikh daripada taklimat TLDM (m.s. 5) dan Utusan Malaysia (19 Oktober 1977); album TLDM bagi upacara ini bertajuk 'Upacara Penamaan dan Pertauliahan KD Hang Tuah di Southamptom' dan menunjukkan White Ensign diturunkan dan Panji-panji Tentera Laut Malaysia dinaikkan. Sumber berbeza tentang gelaran wakil Malaysia dan bilangan anak kapal pertama; butiran ini disimpan untuk semakan.",
+    "Image_Caption_MS": "Perbarisan pentauliahan di Pelabuhan Southampton, 1977",
+    "Image_Credit_MS": "Arkib kapal (Album F76)"
   },
   {
     "Event_ID": "EVT017",
@@ -271,7 +281,7 @@
     "Event_Category": "Naval Service",
     "Location_ID": "LOC002",
     "Description": "KD Hang Tuah began her voyage home at 3.00 pm local time on Monday, 15 August 1977, leaving the British naval dockyard at Portsmouth. The passage took about two months.",
-    "Description_MS": "",
+    "Description_MS": "KD Hang Tuah memulakan pelayaran pulang ke tanah air pada jam 3.00 petang waktu tempatan, Isnin, 15 Ogos 1977, meninggalkan limbungan tentera laut British di Portsmouth. Pelayaran itu mengambil masa kira-kira dua bulan.",
     "Historical_Notes": "",
     "Image_URL": "",
     "Image_Caption": "",
@@ -300,7 +310,7 @@
     "Event_Category": "International Visits",
     "Location_ID": "LOC009",
     "Description": "During a seven-day stay at Jeddah from 10 to 17 September 1977, Muslim members of the crew were able to perform the Umrah and celebrate Hari Raya Aidilfitri in the Holy Land.",
-    "Description_MS": "",
+    "Description_MS": "Semasa persinggahan tujuh hari di Jeddah dari 10 hingga 17 September 1977, anak kapal yang beragama Islam dapat menunaikan umrah dan menyambut Hari Raya Aidilfitri di Tanah Suci.",
     "Historical_Notes": "",
     "Image_URL": "",
     "Image_Caption": "",
@@ -329,7 +339,7 @@
     "Event_Category": "Naval Service",
     "Location_ID": "LOC013",
     "Description": "KD Hang Tuah arrived at Port Klang at 9.00 am on 14 October 1977. She was welcomed by the Chief of the Armed Forces, General Tan Sri Ibrahim bin Ismail; the Chief of the Army, General Tan Sri Sany bin Abdul Ghaffar; the Chief of the Navy, Rear Admiral Datuk Mohd Zain bin Mohd Salleh; senior TLDM officers, members of the LLP and Ministry of Defence staff. The Chief of the Armed Forces performed the tepung tawar blessing on board (Utusan Malaysia and Berita Harian, 15 October 1977).",
-    "Description_MS": "",
+    "Description_MS": "KD Hang Tuah tiba di Pelabuhan Klang pada jam 9.00 pagi, 14 Oktober 1977. Kapal itu disambut oleh Panglima Angkatan Tentera, Jeneral Tan Sri Ibrahim bin Ismail; Panglima Tentera Darat, Jeneral Tan Sri Sany bin Abdul Ghaffar; Panglima Tentera Laut, Laksamana Muda Datuk Mohd Zain bin Mohd Salleh; pegawai kanan TLDM, ahli LLP dan kakitangan Kementerian Pertahanan. Panglima Angkatan Tentera melakukan upacara tepung tawar di atas kapal (Utusan Malaysia dan Berita Harian, 15 Oktober 1977).",
     "Historical_Notes": "Names, ranks and the abbreviation 'LLP' are given as written on the panel ('Laksamana Muda' translated as Rear Admiral). A photograph on the panel shows General Tan Sri Ibrahim bin Ismail performing the tepung tawar blessing on the ship at Port Klang.",
     "Image_URL": "/images/events/evt019-tepung-tawar-port-klang-1977.jpg",
     "Image_Caption": "Newspaper report of the tepung tawar ceremony for KD Hang Tuah at Port Klang, October 1977",
@@ -347,7 +357,10 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 19
+    "Display_Order": 19,
+    "Historical_Notes_MS": "Nama, pangkat dan singkatan 'LLP' diberikan seperti yang tertulis pada panel. Sekeping gambar pada panel menunjukkan Jeneral Tan Sri Ibrahim bin Ismail melakukan upacara tepung tawar ke atas kapal di Pelabuhan Klang.",
+    "Image_Caption_MS": "Laporan akhbar tentang upacara tepung tawar KD Hang Tuah di Pelabuhan Klang, Oktober 1977",
+    "Image_Credit_MS": "Keratan akhbar bertanda 'UM 15-10-77' (Utusan Malaysia); arkib kapal"
   },
   {
     "Event_ID": "EVT020",
@@ -359,7 +372,7 @@
     "Event_Category": "Naval Service",
     "Location_ID": "LOC014",
     "Description": "The ship called at Malacca on 16 and 17 October 1977 to commemorate the state's history and in honour of her name, before sailing for the TLDM base at Woodlands.",
-    "Description_MS": "",
+    "Description_MS": "Kapal itu singgah di Melaka pada 16 dan 17 Oktober 1977 untuk memperingati sejarah negeri itu dan sebagai penghormatan kepada namanya, sebelum belayar ke pangkalan TLDM di Woodlands.",
     "Historical_Notes": "",
     "Image_URL": "",
     "Image_Caption": "",
@@ -389,7 +402,7 @@
     "Event_Category": "Naval Service",
     "Location_ID": "LOC015",
     "Description": "On 18 October 1977 KD Hang Tuah berthed at the jetty of the TLDM base at Woodlands, Singapore, where the navy remained until its move to Lumut in 1984. She was welcomed by the Naval Region I commander, Commodore P. K. Nettur, the commanding officer of KD Malaya, M. W. Alvisse, and the families of the crew.",
-    "Description_MS": "",
+    "Description_MS": "Pada 18 Oktober 1977 KD Hang Tuah berlabuh di jeti pangkalan TLDM di Woodlands, Singapura, tempat tentera laut kekal sehingga berpindah ke Lumut pada 1984. Kapal itu disambut oleh Panglima Wilayah Laut I, Komodor P. K. Nettur, Pegawai Memerintah KD Malaya, M. W. Alvisse, dan keluarga anak kapal.",
     "Historical_Notes": "Names as written on the panel: 'Panglima Wilayah Laut I, Komodor P.K. Nettur' and 'Pegawai Memerintah KD MALAYA, Kolonel M. W. Alvisse' (rank 'Kolonel' as written).",
     "Image_URL": "",
     "Image_Caption": "",
@@ -407,7 +420,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 21
+    "Display_Order": 21,
+    "Historical_Notes_MS": "Nama seperti yang tertulis pada panel: 'Panglima Wilayah Laut I, Komodor P.K. Nettur' dan 'Pegawai Memerintah KD MALAYA, Kolonel M. W. Alvisse' (pangkat 'Kolonel' seperti yang tertulis)."
   },
   {
     "Event_ID": "EVT034",
@@ -433,7 +447,10 @@
     "Related_Event_IDs": [],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 24
+    "Display_Order": 24,
+    "Historical_Notes_MS": "Tarikh (5–9 Mei 1983) ditulis tangan pada halaman album di atas keratan akhbar; nama dan tarikh akhbar tidak kelihatan. Pegawai memerintah yang dinamakan, Nik Anis bin Nik Abdullah, memerintah sehingga 25 Mei 1983 (senarai TLDM).",
+    "Image_Caption_MS": "Halaman album bagi lawatan ke Kuching, 5–9 Mei 1983, dengan laporan akhbar \"Frigate KD Hang Tuah to call at Kuching\"",
+    "Image_Credit_MS": "Keratan akhbar, nama penerbitan tidak dikenal pasti; arkib kapal"
   },
   {
     "Event_ID": "EVT022",
@@ -445,7 +462,7 @@
     "Event_Category": "Naval Service",
     "Location_ID": "LOC016",
     "Description": "As the TLDM moved its headquarters from Woodlands to Lumut, the navy's royal colours (panji-panji Diraja) were transferred to the new KD Malaya at Lumut by the Fleet Materiel Commander, Captain Khoo Tee Chuan, travelling aboard KD Hang Tuah.",
-    "Description_MS": "",
+    "Description_MS": "Semasa TLDM memindahkan ibu pejabatnya dari Woodlands ke Lumut, panji-panji Diraja tentera laut dibawa ke KD Malaya yang baharu di Lumut oleh Panglima Materiel Armada, Kapten Khoo Tee Chuan, yang belayar dengan KD Hang Tuah.",
     "Historical_Notes": "From the TLDM website, which names the ship only as 'KD HANG TUAH'. It is identified as this ship because the earlier KD Hang Tuah (ex-HMS Loch Insh) left service in 1977 (SRC024).",
     "Image_URL": "",
     "Image_Caption": "",
@@ -461,7 +478,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 26
+    "Display_Order": 26,
+    "Historical_Notes_MS": "Daripada laman web TLDM, yang hanya menamakan kapal itu sebagai 'KD HANG TUAH'. Ia dikenal pasti sebagai kapal ini kerana KD Hang Tuah yang terdahulu (bekas HMS Loch Insh) telah keluar daripada perkhidmatan pada 1977 (SRC024)."
   },
   {
     "Event_ID": "EVT035",
@@ -489,7 +507,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 27
+    "Display_Order": 27,
+    "Historical_Notes_MS": "Tarikh persinggahan di Darwin, Suva dan Nuku'alofa tidak diberikan dalam keratan akhbar yang disemak."
   },
   {
     "Event_ID": "EVT036",
@@ -516,7 +535,9 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 28
+    "Display_Order": 28,
+    "Image_Caption_MS": "Laporan Post-Courier \"Malay warship arrives in POM\", 1985",
+    "Image_Credit_MS": "Post-Courier (Papua New Guinea); arkib kapal"
   },
   {
     "Event_ID": "EVT024",
@@ -528,7 +549,7 @@
     "Event_Category": "Maintenance and Refits",
     "Location_ID": null,
     "Description": "During Docking Essential Defect (DED) repairs at Naval Dockyard Sdn Bhd, the ship's 1940s-technology Admiralty Standard Range engines (eight ASR1 16 VTS main engines and four ASR1 8 LTS generators) were found worn, with genuine spare parts hard to obtain. In August 1994 a ministerial meeting approved the TLDM's proposal to fit new engines.",
-    "Description_MS": "",
+    "Description_MS": "Semasa pembaikan Docking Essential Defect (DED) di Naval Dockyard Sdn Bhd, enjin Admiralty Standard Range berteknologi tahun 1940-an (lapan enjin utama ASR1 16 VTS dan empat janakuasa ASR1 8 LTS) didapati haus, dan alat ganti tulen sukar diperoleh. Pada Ogos 1994 satu mesyuarat peringkat menteri meluluskan cadangan TLDM untuk memasang enjin baharu.",
     "Historical_Notes": "The panel text is cut off at the right edge in the photograph; the year of the docking after '1 September' is not visible. The panel names the meeting 'Mesyuarat Lembaga Menteri' (wording partly cut off). It also notes that spare parts supplied without certificates of origin were returned to the supplier.",
     "Image_URL": "",
     "Image_Caption": "",
@@ -542,7 +563,8 @@
     "Related_Event_IDs": [],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 30
+    "Display_Order": 30,
+    "Historical_Notes_MS": "Teks panel terpotong di tepi kanan gambar; tahun pengedokan selepas '1 September' tidak kelihatan. Panel menamakan mesyuarat itu 'Mesyuarat Lembaga Menteri' (sebahagian perkataan terpotong). Panel juga menyatakan bahawa alat ganti yang dibekalkan tanpa sijil asal-usul telah dipulangkan kepada pembekal."
   },
   {
     "Event_ID": "EVT026",
@@ -554,7 +576,7 @@
     "Event_Category": "Maintenance and Refits",
     "Location_ID": "LOC017",
     "Description": "The ship was towed to Malaysia Shipyard & Engineering (MSE), now Malaysia Marine and Heavy Engineering Sdn Bhd, at Pasir Gudang, Johor, where the re-engining was carried out.",
-    "Description_MS": "",
+    "Description_MS": "Kapal itu ditunda ke Malaysia Shipyard & Engineering (MSE), kini Malaysia Marine and Heavy Engineering Sdn Bhd, di Pasir Gudang, Johor, tempat kerja penggantian enjin dijalankan.",
     "Historical_Notes": "",
     "Image_URL": "",
     "Image_Caption": "",
@@ -581,7 +603,7 @@
     "Event_Category": "Maintenance and Refits",
     "Location_ID": null,
     "Description": "The re-engining, which cost RM24 million, was completed and the ship was accepted by the TLDM in February 1997.",
-    "Description_MS": "",
+    "Description_MS": "Kerja penggantian enjin yang bernilai RM24 juta siap, dan kapal itu diterima oleh TLDM pada Februari 1997.",
     "Historical_Notes": "",
     "Image_URL": "",
     "Image_Caption": "",
@@ -621,7 +643,8 @@
     "Related_Event_IDs": [],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 35
+    "Display_Order": 35,
+    "Historical_Notes_MS": "Teks asal (m.s. 10): 'Tahun 2000 merupakan tahun terakhir bagi pengoperasian sistem Mortar Limbo Mk10'."
   },
   {
     "Event_ID": "EVT037",
@@ -646,7 +669,10 @@
     "Related_Event_IDs": [],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 36
+    "Display_Order": 36,
+    "Historical_Notes_MS": "Laporan itu (27 Julai 2000) menyatakan bahawa kapal-kapal itu berlabuh 'semalam'.",
+    "Image_Caption_MS": "Laporan The Saigon Times \"Malaysian Navy visits HCMC\", Julai 2000",
+    "Image_Credit_MS": "The Saigon Times; arkib kapal"
   },
   {
     "Event_ID": "EVT039",
@@ -671,7 +697,8 @@
     "Related_Event_IDs": [],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 37
+    "Display_Order": 37,
+    "Historical_Notes_MS": "Teks asal (taklimat TLDM, m.s. 13): 'Penukaran Sea Boat Whaler dan Captain Barge kepada 7.62M Rigid Inflatable Boat (RHIB) pada Okt 01'."
   },
   {
     "Event_ID": "EVT040",
@@ -696,7 +723,10 @@
     "Related_Event_IDs": [],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 38
+    "Display_Order": 38,
+    "Historical_Notes_MS": "Laporan itu (Selasa, 25 September 2007) menyatakan bahawa kapal itu berlabuh pada hari Isnin dan akan bertolak ke Tawau keesokan harinya. Angka kelajuan, bilangan anak kapal dan ukuran yang diberikannya berbeza daripada taklimat TLDM dan tidak digunakan.",
+    "Image_Caption_MS": "Laporan New Times Sabah tentang KD Hang Tuah di Sandakan, 25 September 2007",
+    "Image_Credit_MS": "New Times Sabah; arkib kapal"
   },
   {
     "Event_ID": "EVT029",
@@ -723,7 +753,10 @@
     "Related_Event_IDs": [],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 39
+    "Display_Order": 39,
+    "Historical_Notes_MS": "Daripada catatan seorang pegawai TLDM yang berada di atas kapal, 'Noktah Pelayaran Op FAJAR 03/2008' (m.s. 2, 4, 7, 15 dan 16), dan laporan sebuah akhbar berbahasa Arab tentang lawatan ke Aden. Pasukan yang dibawa, titik konvoi dan kapal yang diiringi tidak diterbitkan.",
+    "Image_Caption_MS": "Kunjungan hormat pegawai memerintah ke atas Gabenor Aden semasa Op Fajar, 2009",
+    "Image_Credit_MS": "Arkib kapal (jurnal Op Fajar 3/08)"
   },
   {
     "Event_ID": "EVT030",
@@ -735,7 +768,7 @@
     "Event_Category": "Museum and Preservation",
     "Location_ID": "LOC016",
     "Description": "At a ceremony at Lumut naval base, the Chief of Navy, Admiral Tan Sri Ahmad Kamarulzaman Ahmad Badaruddin, declared KD Hang Tuah, then the oldest ship in the fleet, the TLDM's museum ship. She remained in commission. By then she had sailed some 500,000 km.",
-    "Description_MS": "",
+    "Description_MS": "Dalam satu upacara di pangkalan TLDM Lumut, Panglima Tentera Laut, Laksamana Tan Sri Ahmad Kamarulzaman Ahmad Badaruddin, mengisytiharkan KD Hang Tuah, ketika itu kapal tertua dalam armada, sebagai kapal muzium TLDM. Kapal itu kekal dalam tauliah. Ketika itu ia telah belayar kira-kira 500,000 km.",
     "Historical_Notes": "Bernama reported that Boustead Naval Shipyard and the Ministry of Tourism, Arts and Culture would carry out the conversion, with opening then expected in early 2019.",
     "Image_URL": [
       "/images/events/kamarul.JPG"
@@ -754,7 +787,8 @@
     ],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 40
+    "Display_Order": 40,
+    "Historical_Notes_MS": "Bernama melaporkan bahawa Boustead Naval Shipyard dan Kementerian Pelancongan, Seni dan Budaya akan menjalankan kerja penukaran, dengan pembukaan ketika itu dijangka pada awal 2019."
   },
   {
     "Event_ID": "EVT041",
@@ -779,7 +813,8 @@
     "Related_Event_IDs": [],
     "Verification": "Verified",
     "Is_Demo_Data": false,
-    "Display_Order": 41
+    "Display_Order": 41,
+    "Historical_Notes_MS": "Teks asal (m.s. 19): 'GAMBAR KAPAL SELESAI SLIPPING PADA 5 SEP 22'. Tempat kerja itu dilakukan tidak dinyatakan."
   },
   {
     "Event_ID": "EVT031",
@@ -791,7 +826,7 @@
     "Event_Category": "Decommissioning",
     "Location_ID": "LOC016",
     "Description": "KD Hang Tuah was decommissioned in a military ceremony at Lumut naval base after nearly five decades of Malaysian service. The Western Fleet Commander, Vice Admiral Datuk Baharudin Wan Md Nor, officiated; the ship's bell was rung and her ensign lowered for the last time. The decommissioning formed part of the TLDM's '15 to 5' fleet transformation programme.",
-    "Description_MS": "",
+    "Description_MS": "KD Hang Tuah dilucutkan tauliah dalam satu upacara ketenteraan di pangkalan TLDM Lumut selepas hampir lima dekad berkhidmat dengan Malaysia. Panglima Armada Barat, Laksamana Madya Datuk Baharudin Wan Md Nor, merasmikan upacara itu; loceng kapal dibunyikan dan panji-panjinya diturunkan buat kali terakhir. Pelucutan tauliah ini sebahagian daripada program transformasi armada TLDM '15 to 5'.",
     "Historical_Notes": "",
     "Image_URL": "",
     "Image_Caption": "",
@@ -821,7 +856,7 @@
     "Event_Category": "Museum and Preservation",
     "Location_ID": "LOC016",
     "Description": "At a ceremony at Himpitan 1, Lumut naval base, the TLDM handed the ship to the Perak state government, represented by the Menteri Besar, Datuk Seri Saarani Mohamad, for conversion into the Memorial Muzium Kapal Diraja Hang Tuah. The project is a public–private partnership between Menteri Besar Incorporated (MB Inc.) and Aero Art Sdn Bhd; its first phase is budgeted at RM30 million.",
-    "Description_MS": "",
+    "Description_MS": "Dalam satu upacara di Himpitan 1, pangkalan TLDM Lumut, TLDM menyerahkan kapal itu kepada kerajaan negeri Perak, yang diwakili oleh Menteri Besar, Datuk Seri Saarani Mohamad, untuk ditukar menjadi Memorial Muzium Kapal Diraja Hang Tuah. Projek ini ialah kerjasama awam-swasta antara Menteri Besar Incorporated (MB Inc.) dan Aero Art Sdn Bhd; fasa pertamanya diperuntukkan RM30 juta.",
     "Historical_Notes": "",
     "Image_URL": [
       "/images/events/27julyperak.png"

@@ -99,8 +99,18 @@
         "After": "D-01: Casablanca, Alexandria and Abu Dhabi restored; Tunisia illustrative (not a stop).",
         "Evidence": "SRC038; SRC041–SRC043",
         "Decision": "D-01 (approved 4 Nov 2026)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Pelayaran pulang KD Hang Tuah selama dua bulan dari Portsmouth ke pangkalan TLDM di Woodlands, seperti yang direkodkan pada panel 'Kepulangan ke Tanahair' di atas kapal, dalam taklimat TLDM dan dalam laporan akhbar 1977. Pelabuhan singgahan yang disahkan dipaparkan; Tunisia ditunjukkan sebagai pin ilustrasi kerana pelabuhannya tidak direkodkan. Garisan antara pelabuhan adalah skematik dan tidak menunjukkan laluan sebenar kapal.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
-    ]
+    ],
+    "Description_MS": "Pelayaran pulang KD Hang Tuah selama dua bulan dari Portsmouth ke pangkalan TLDM di Woodlands, seperti yang direkodkan pada panel 'Kepulangan ke Tanahair' di atas kapal, dalam taklimat TLDM dan dalam laporan akhbar 1977. Pelabuhan singgahan yang disahkan dipaparkan; Tunisia ditunjukkan sebagai pin ilustrasi kerana pelabuhannya tidak direkodkan. Garisan antara pelabuhan adalah skematik dan tidak menunjukkan laluan sebenar kapal."
   },
   {
     "Voyage_ID": "VOY002",
@@ -151,7 +161,17 @@
         "After": null,
         "Evidence": "SRC040; SRC055",
         "Decision": "D-05 revised by the owner (15 Dec 2026): route and ports of call published; force composition, embarked teams, escorted ships and convoy points still withheld"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Penugasan 100 hari KD Hang Tuah dalam Op FAJAR 03/2008, mengiringi kapal dagang Malaysia melalui Teluk Aden, seperti yang diceritakan dalam catatan seorang pegawai di atas kapal dan laporan sebuah akhbar Aden. Lumut, pengambilalihan tugas di perairan Salalah, pelabuhan Salalah dan Aden serta pelayaran pulang dipaparkan. Perairan yang dinamakan dalam catatan itu dilukis sebagai titik laluan skematik; garisan tidak menunjukkan laluan sebenar kapal, laluan konvoi tidak dipaparkan, dan urutan persinggahan di pelabuhan tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
-    ]
+    ],
+    "Description_MS": "Penugasan 100 hari KD Hang Tuah dalam Op FAJAR 03/2008, mengiringi kapal dagang Malaysia melalui Teluk Aden, seperti yang diceritakan dalam catatan seorang pegawai di atas kapal dan laporan sebuah akhbar Aden. Lumut, pengambilalihan tugas di perairan Salalah, pelabuhan Salalah dan Aden serta pelayaran pulang dipaparkan. Perairan yang dinamakan dalam catatan itu dilukis sebagai titik laluan skematik; garisan tidak menunjukkan laluan sebenar kapal, laluan konvoi tidak dipaparkan, dan urutan persinggahan di pelabuhan tidak direkodkan."
   }
 ]

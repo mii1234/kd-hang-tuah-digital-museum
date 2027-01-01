@@ -2369,5 +2369,17 @@
         "Decision": "Owner's v6.1 corrections (4 Nov 2026)"
       }
     ]
-  }
+  },
+  "Hero_Image_Caption_MS": "KD Hang Tuah di pangkalan TLDM Lumut, dirakam dengan dron pada 26 November 2026",
+  "Change_Log": [
+    {
+      "Version": "v8",
+      "Date": "2027-01-01",
+      "Field": "Hero_Image_Caption_MS",
+      "Before": "(absent)",
+      "After": "KD Hang Tuah di pangkalan TLDM Lumut, dirakam dengan dron pada 26 November 2026",
+      "Evidence": "Malay translation of Hero_Image_Caption; names, titles and quoted original wording kept as written",
+      "Decision": "Owner, 1 Jan 2027: full BM translation"
+    }
+  ]
 }

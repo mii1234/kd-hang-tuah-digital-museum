@@ -25,6 +25,8 @@ interface LangApi {
   locName: (l: Location) => string;
   voyageTitle: (v: Voyage) => string;
   componentName: (c: ShipComponent) => string;
+  /** The Malay twin of any text field (<field>_MS) in Malay, else the field itself. */
+  tr: (o: object | null | undefined, field: string) => string;
 }
 
 const LangCtx = createContext<LangApi | null>(null);
@@ -60,6 +62,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       locName: (l) => (ms && l.Location_Name_MS) || l.Location_Name,
       voyageTitle: (v) => (ms && v.Voyage_Title_MS) || v.Voyage_Title,
       componentName: (c) => (ms && c.Component_Name_MS) || c.Component_Name,
+      // Any field with a Malay twin named <field>_MS.
+      tr: (o, f) => { if (!o) return ''; const r = o as Record<string, unknown>; const m = ms ? r[`${f}_MS`] : undefined; return (typeof m === 'string' && m) || (typeof r[f] === 'string' ? (r[f] as string) : ''); },
     };
   }, [lang, setLang]);
 

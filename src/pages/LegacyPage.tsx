@@ -25,7 +25,7 @@ const VISITOR_FIELDS = [
 
 export function LegacyPage() {
   const { events, gallery, locations, content } = useMuseum();
-  const { t, lang, eventTitle, eventDescription, cat, locName } = useLang();
+  const { t, lang, eventTitle, eventDescription, cat, locName, tr } = useLang();
   const c = useContent();
   const [lightbox, setLightbox] = useState<number | null>(null);
   useEffect(() => { document.title = `${t('nav_legacy')} — KD Hang Tuah`; }, [t]);
@@ -48,7 +48,7 @@ export function LegacyPage() {
       </header>
 
       <section className="section wrap legacy-lead">
-        <ImageFrame src={lead?.Image_URL} alt={lead?.Caption ?? ''} caption={lead?.Caption} credit={lead?.Credit} ratio="16 / 10" showCaption onOpen={lead ? () => setLightbox(0) : undefined} />
+        <ImageFrame src={lead?.Image_URL} alt={tr(lead, 'Caption')} caption={tr(lead, 'Caption')} credit={tr(lead, 'Credit')} ratio="16 / 10" showCaption onOpen={lead ? () => setLightbox(0) : undefined} />
         <div className="legacy-lead__text">
           <p className="legacy-lead__body">{c('legacy_body')}</p>
           {content.Page_Text_Sources?.legacy_body?.length ? (
@@ -76,7 +76,7 @@ export function LegacyPage() {
                     <p>{eventDescription(e)}</p>
                     <VerificationBadge status={e.Verification} demo={e.Is_Demo_Data} />
                   </div>
-                  <ImageFrame src={e.Image_URL} alt={e.Image_Caption || eventTitle(e)} caption={e.Image_Caption} ratio="4 / 3" tone="dark" />
+                  <ImageFrame src={e.Image_URL} alt={tr(e, 'Image_Caption') || eventTitle(e)} caption={tr(e, 'Image_Caption')} ratio="4 / 3" tone="dark" />
                 </Reveal>
               ))}
             </ol>
@@ -102,7 +102,7 @@ export function LegacyPage() {
           <ul className="legacy-photos">
             {museumPhotos.map((g, i) => (
               <li key={g.Image_ID}>
-                <ImageFrame src={g.Image_URL} alt={g.Caption} caption={g.Caption} credit={g.Credit} ratio="4 / 3" showCaption onOpen={() => setLightbox(i)} />
+                <ImageFrame src={g.Image_URL} alt={tr(g, 'Caption')} caption={tr(g, 'Caption')} credit={tr(g, 'Credit')} ratio="4 / 3" showCaption onOpen={() => setLightbox(i)} />
               </li>
             ))}
           </ul>
@@ -166,7 +166,7 @@ export function LegacyPage() {
       </section>
 
       <Lightbox
-        items={museumPhotos.map((g) => ({ src: g.Image_URL, alt: g.Caption, caption: g.Caption, credit: g.Credit }))}
+        items={museumPhotos.map((g) => ({ src: g.Image_URL, alt: tr(g, 'Caption'), caption: tr(g, 'Caption'), credit: tr(g, 'Credit') }))}
         index={lightbox}
         onChange={setLightbox}
         onClose={() => setLightbox(null)}

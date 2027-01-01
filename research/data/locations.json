@@ -34,10 +34,20 @@
         "After": "Kedudukan anggaran limbungan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Tempat kapal ini dibina sebagai Black Star (nombor limbungan 2284) dan dilancarkan pada 29 Disember 1966. Kedudukan anggaran bagi limbungan Scotstoun; landasan pelancaran tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Approximate position of the yard — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran limbungan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan anggaran limbungan — bukan tempat kapal berlabuh",
+    "Description_MS": "Tempat kapal ini dibina sebagai Black Star (nombor limbungan 2284) dan dilancarkan pada 29 Disember 1966. Kedudukan anggaran bagi limbungan Scotstoun; landasan pelancaran tidak direkodkan."
   },
   {
     "Location_ID": "LOC002",
@@ -139,10 +149,20 @@
         ],
         "Evidence": "SRC064",
         "Decision": "Owner, 19 Dec 2026: use the more precise coordinates for the ship at Portsmouth and at Lumut"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Kapal ini dipindahkan ke sini dari Firth of Clyde pada April 1972, dan bertolak dari sini dalam pelayaran pulang 1977. Pin menandakan kedudukan di limbungan yang diberikan oleh pemilik projek.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Position in Portsmouth Dockyard given by the project owner (50°47'54.4\"N 1°06'33.6\"W); not independently verified",
-    "Coordinate_Basis_MS": "Kedudukan di Limbungan Portsmouth, diberi oleh pemilik projek (50°47'54.4\"U 1°06'33.6\"B); belum disahkan secara bebas"
+    "Coordinate_Basis_MS": "Kedudukan di Limbungan Portsmouth, diberi oleh pemilik projek (50°47'54.4\"U 1°06'33.6\"B); belum disahkan secara bebas",
+    "Description_MS": "Kapal ini dipindahkan ke sini dari Firth of Clyde pada April 1972, dan bertolak dari sini dalam pelayaran pulang 1977. Pin menandakan kedudukan di limbungan yang diberikan oleh pemilik projek."
   },
   {
     "Location_ID": "LOC003",
@@ -179,10 +199,20 @@
         "After": "Kedudukan anggaran limbungan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Dibaik pulih di sini mengikut piawaian Tentera Laut Diraja British selepas dipindahkan ke selatan pada April 1972, sebelum ditauliahkan sebagai HMS Mermaid pada Mei 1973. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Approximate position of the yard — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran limbungan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan anggaran limbungan — bukan tempat kapal berlabuh",
+    "Description_MS": "Dibaik pulih di sini mengikut piawaian Tentera Laut Diraja British selepas dipindahkan ke selatan pada April 1972, sebelum ditauliahkan sebagai HMS Mermaid pada Mei 1973. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC004",
@@ -267,10 +297,20 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Tempat upacara penyerahan dan pentauliahan KD Hang Tuah pada 22 Julai 1977, seperti yang dinyatakan dalam taklimat TLDM, Utusan Malaysia (19 Oktober 1977) dan album TLDM bagi upacara itu. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+    "Description_MS": "Tempat upacara penyerahan dan pentauliahan KD Hang Tuah pada 22 Julai 1977, seperti yang dinyatakan dalam taklimat TLDM, Utusan Malaysia (19 Oktober 1977) dan album TLDM bagi upacara itu. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC005",
@@ -378,10 +418,20 @@
         "After": "Titik wakil — tempat kapal berpangkalan tidak direkodkan",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "HMS Mermaid berpangkalan di Singapura pada 1974 dan 1975. Titik wakil sahaja; tempat kapal berlabuh di pangkalan tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Representative point — base berth not recorded",
-    "Coordinate_Basis_MS": "Titik wakil — tempat kapal berpangkalan tidak direkodkan"
+    "Coordinate_Basis_MS": "Titik wakil — tempat kapal berpangkalan tidak direkodkan",
+    "Description_MS": "HMS Mermaid berpangkalan di Singapura pada 1974 dan 1975. Titik wakil sahaja; tempat kapal berlabuh di pangkalan tidak direkodkan."
   },
   {
     "Location_ID": "LOC006",
@@ -419,10 +469,20 @@
         "After": "Ilustrasi — bukan kedudukan yang direkodkan",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Kawasan laut ilustrasi — bukan kedudukan yang direkodkan. HMS Mermaid terlibat dalam Perang Ikan Kod (Cod Wars), pertikaian perikanan antara Britain dan Iceland, dengan melindungi kapal pukat tunda British.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Illustrative — not a recorded position",
-    "Coordinate_Basis_MS": "Ilustrasi — bukan kedudukan yang direkodkan"
+    "Coordinate_Basis_MS": "Ilustrasi — bukan kedudukan yang direkodkan",
+    "Description_MS": "Kawasan laut ilustrasi — bukan kedudukan yang direkodkan. HMS Mermaid terlibat dalam Perang Ikan Kod (Cod Wars), pertikaian perikanan antara Britain dan Iceland, dengan melindungi kapal pukat tunda British."
   },
   {
     "Location_ID": "LOC007",
@@ -579,10 +639,20 @@
         ],
         "Evidence": "SRC065",
         "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Pelabuhan singgahan dalam pelayaran pulang 1977, dinamakan dalam kenyataan Kementerian Pertahanan yang dilaporkan oleh Watan (13 Oktober 1977), oleh Berita Harian (15 Oktober 1977) dan oleh pegawai memerintah (Utusan Malaysia, 15 Oktober 1977), serta dilabel pada peta laluan di panel atas kapal. Tarikh persinggahan tidak direkodkan. Pin diletakkan pada kedudukan pelabuhan yang diberikan oleh pemilik projek; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Port position given by the project owner (33°36'29.5\"N 7°36'39.1\"W) — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (33°36'29.5\"U 7°36'39.1\"B) — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (33°36'29.5\"U 7°36'39.1\"B) — bukan tempat kapal berlabuh",
+    "Description_MS": "Pelabuhan singgahan dalam pelayaran pulang 1977, dinamakan dalam kenyataan Kementerian Pertahanan yang dilaporkan oleh Watan (13 Oktober 1977), oleh Berita Harian (15 Oktober 1977) dan oleh pegawai memerintah (Utusan Malaysia, 15 Oktober 1977), serta dilabel pada peta laluan di panel atas kapal. Tarikh persinggahan tidak direkodkan. Pin diletakkan pada kedudukan pelabuhan yang diberikan oleh pemilik projek; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC008",
@@ -739,10 +809,20 @@
         ],
         "Evidence": "SRC065",
         "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Pelabuhan singgahan dalam pelayaran pulang 1977 ('Aleksandariah' dalam Watan, 'Iskandariah' dalam Utusan Malaysia), dinamakan dalam kenyataan Kementerian Pertahanan yang dilaporkan oleh Watan (13 Oktober 1977), oleh Berita Harian (15 Oktober 1977) dan oleh pegawai memerintah (Utusan Malaysia, 15 Oktober 1977), serta dilabel pada peta laluan di panel atas kapal. Tarikh persinggahan tidak direkodkan. Pin diletakkan pada kedudukan pelabuhan yang diberikan oleh pemilik projek; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Port position given by the project owner (31°11'06.7\"N 29°51'21.0\"E) — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (31°11'06.7\"U 29°51'21.0\"T) — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (31°11'06.7\"U 29°51'21.0\"T) — bukan tempat kapal berlabuh",
+    "Description_MS": "Pelabuhan singgahan dalam pelayaran pulang 1977 ('Aleksandariah' dalam Watan, 'Iskandariah' dalam Utusan Malaysia), dinamakan dalam kenyataan Kementerian Pertahanan yang dilaporkan oleh Watan (13 Oktober 1977), oleh Berita Harian (15 Oktober 1977) dan oleh pegawai memerintah (Utusan Malaysia, 15 Oktober 1977), serta dilabel pada peta laluan di panel atas kapal. Tarikh persinggahan tidak direkodkan. Pin diletakkan pada kedudukan pelabuhan yang diberikan oleh pemilik projek; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC009",
@@ -838,10 +918,20 @@
         ],
         "Evidence": "SRC065",
         "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Persinggahan tujuh hari dari 10 hingga 17 September 1977, direkodkan pada panel di atas kapal. Pin diletakkan pada kedudukan pelabuhan yang diberikan oleh pemilik projek; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Port position given by the project owner (21°28'03.5\"N 39°09'34.4\"E) — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (21°28'03.5\"U 39°09'34.4\"T) — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (21°28'03.5\"U 39°09'34.4\"T) — bukan tempat kapal berlabuh",
+    "Description_MS": "Persinggahan tujuh hari dari 10 hingga 17 September 1977, direkodkan pada panel di atas kapal. Pin diletakkan pada kedudukan pelabuhan yang diberikan oleh pemilik projek; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC010",
@@ -1002,10 +1092,20 @@
         ],
         "Evidence": "SRC065",
         "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Pelabuhan singgahan dalam pelayaran pulang 1977, dinamakan dalam taklimat TLDM (m.s. 6) dan dalam laporan akhbar 1977 (kenyataan Kementerian Pertahanan dan pegawai memerintah). Peta laluan pada panel di atas kapal menyatakan negaranya sebagai Arab Saudi; Abu Dhabi terletak di Emiriah Arab Bersatu. Tarikh persinggahan tidak direkodkan. Pin diletakkan pada kedudukan pelabuhan yang diberikan oleh pemilik projek; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Port position given by the project owner (24°31'46.1\"N 54°23'20.0\"E) — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (24°31'46.1\"U 54°23'20.0\"T) — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (24°31'46.1\"U 54°23'20.0\"T) — bukan tempat kapal berlabuh",
+    "Description_MS": "Pelabuhan singgahan dalam pelayaran pulang 1977, dinamakan dalam taklimat TLDM (m.s. 6) dan dalam laporan akhbar 1977 (kenyataan Kementerian Pertahanan dan pegawai memerintah). Peta laluan pada panel di atas kapal menyatakan negaranya sebagai Arab Saudi; Abu Dhabi terletak di Emiriah Arab Bersatu. Tarikh persinggahan tidak direkodkan. Pin diletakkan pada kedudukan pelabuhan yang diberikan oleh pemilik projek; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC011",
@@ -1041,10 +1141,20 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Dinamakan sebagai pelabuhan singgahan dalam teks panel; tarikh tidak diberikan. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+    "Description_MS": "Dinamakan sebagai pelabuhan singgahan dalam teks panel; tarikh tidak diberikan. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC012",
@@ -1179,10 +1289,20 @@
         ],
         "Evidence": "SRC065",
         "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Pelabuhan singgahan dalam pelayaran pulang 1977, dinamakan dalam teks panel. Kapal itu meninggalkan Colombo pada 9 Oktober 1977 (Watan, 13 Oktober 1977; Berita Harian, 15 Oktober 1977); peta panel memberikan tarikh yang sama sebagai tarikh bertolak yang dirancang. Tarikh tiba tidak direkodkan. Pin diletakkan pada kedudukan pelabuhan yang diberikan oleh pemilik projek; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Port position given by the project owner (6°56'20.6\"N 79°50'47.9\"E) — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (6°56'20.6\"U 79°50'47.9\"T) — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (6°56'20.6\"U 79°50'47.9\"T) — bukan tempat kapal berlabuh",
+    "Description_MS": "Pelabuhan singgahan dalam pelayaran pulang 1977, dinamakan dalam teks panel. Kapal itu meninggalkan Colombo pada 9 Oktober 1977 (Watan, 13 Oktober 1977; Berita Harian, 15 Oktober 1977); peta panel memberikan tarikh yang sama sebagai tarikh bertolak yang dirancang. Tarikh tiba tidak direkodkan. Pin diletakkan pada kedudukan pelabuhan yang diberikan oleh pemilik projek; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC013",
@@ -1278,10 +1398,20 @@
         ],
         "Evidence": "SRC065",
         "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Pelabuhan Malaysia pertama yang dicapai, pada jam 9.00 pagi, 14 Oktober 1977. Pin diletakkan pada kedudukan pelabuhan yang diberikan oleh pemilik projek; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Port position given by the project owner (2°59'51.9\"N 101°23'29.6\"E) — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (2°59'51.9\"U 101°23'29.6\"T) — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (2°59'51.9\"U 101°23'29.6\"T) — bukan tempat kapal berlabuh",
+    "Description_MS": "Pelabuhan Malaysia pertama yang dicapai, pada jam 9.00 pagi, 14 Oktober 1977. Pin diletakkan pada kedudukan pelabuhan yang diberikan oleh pemilik projek; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC014",
@@ -1377,10 +1507,20 @@
         ],
         "Evidence": "SRC065",
         "Decision": "Owner, 19 Dec 2026: use the owner's port coordinates for the 1977 voyage"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Persinggahan dua hari pada 16 dan 17 Oktober 1977. Pin diletakkan pada kedudukan pelabuhan yang diberikan oleh pemilik projek; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Port position given by the project owner (2°11'10.9\"N 102°14'28.8\"E) — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (2°11'10.9\"U 102°14'28.8\"T) — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan pelabuhan diberi oleh pemilik projek (2°11'10.9\"U 102°14'28.8\"T) — bukan tempat kapal berlabuh",
+    "Description_MS": "Persinggahan dua hari pada 16 dan 17 Oktober 1977. Pin diletakkan pada kedudukan pelabuhan yang diberikan oleh pemilik projek; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC015",
@@ -1417,10 +1557,20 @@
         "After": "Hujung darat jeti bekas pangkalan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Pangkalan Tentera Laut Diraja Malaysia di Woodlands, Singapura, tempat KD Hang Tuah tiba pada 18 Oktober 1977. Tentera laut berpindah dari Woodlands ke Lumut pada 1984. Pin menandakan hujung darat jeti bekas pangkalan itu, kini Woodlands Waterfront Jetty. Ia menunjukkan lokasi pangkalan, bukan tempat KD Hang Tuah berlabuh, yang tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Shore end of the former base jetty — not the ship's berth",
-    "Coordinate_Basis_MS": "Hujung darat jeti bekas pangkalan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Hujung darat jeti bekas pangkalan — bukan tempat kapal berlabuh",
+    "Description_MS": "Pangkalan Tentera Laut Diraja Malaysia di Woodlands, Singapura, tempat KD Hang Tuah tiba pada 18 Oktober 1977. Tentera laut berpindah dari Woodlands ke Lumut pada 1984. Pin menandakan hujung darat jeti bekas pangkalan itu, kini Woodlands Waterfront Jetty. Ia menunjukkan lokasi pangkalan, bukan tempat KD Hang Tuah berlabuh, yang tidak direkodkan."
   },
   {
     "Location_ID": "LOC016",
@@ -1525,10 +1675,20 @@
         ],
         "Evidence": "SRC064",
         "Decision": "Owner, 19 Dec 2026: use the more precise coordinates for the ship at Portsmouth and at Lumut"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Pangkalan Tentera Laut Diraja Malaysia di Lumut, Perak, tempat tentera laut berpindah dari Woodlands pada 1984. Lokasi pengisytiharan kapal muzium pada 2018, pelucutan tauliah pada 2025 dan penyerahan pada 2026. Pin menandakan kedudukan di pangkalan yang diberikan oleh pemilik projek. Tapak muzium yang dirancang dipaparkan berasingan (LOC028).",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Position at Lumut Naval Base given by the project owner (4°14'17.1\"N 100°36'47.8\"E); not independently verified",
-    "Coordinate_Basis_MS": "Kedudukan di Pangkalan TLDM Lumut, diberi oleh pemilik projek (4°14'17.1\"U 100°36'47.8\"T); belum disahkan secara bebas"
+    "Coordinate_Basis_MS": "Kedudukan di Pangkalan TLDM Lumut, diberi oleh pemilik projek (4°14'17.1\"U 100°36'47.8\"T); belum disahkan secara bebas",
+    "Description_MS": "Pangkalan Tentera Laut Diraja Malaysia di Lumut, Perak, tempat tentera laut berpindah dari Woodlands pada 1984. Lokasi pengisytiharan kapal muzium pada 2018, pelucutan tauliah pada 2025 dan penyerahan pada 2026. Pin menandakan kedudukan di pangkalan yang diberikan oleh pemilik projek. Tapak muzium yang dirancang dipaparkan berasingan (LOC028)."
   },
   {
     "Location_ID": "LOC017",
@@ -1564,10 +1724,20 @@
         "After": "Kedudukan anggaran limbungan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Limbungan (kini Malaysia Marine and Heavy Engineering) tempat kerja penggantian enjin 1995–1997 dijalankan. Pin diletakkan pada kedudukan anggaran pelabuhan; kedudukan kapal di limbungan tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Approximate position of the yard — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran limbungan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan anggaran limbungan — bukan tempat kapal berlabuh",
+    "Description_MS": "Limbungan (kini Malaysia Marine and Heavy Engineering) tempat kerja penggantian enjin 1995–1997 dijalankan. Pin diletakkan pada kedudukan anggaran pelabuhan; kedudukan kapal di limbungan tidak direkodkan."
   },
   {
     "Location_ID": "LOC018",
@@ -1614,10 +1784,20 @@
         "After": "Ilustrasi — bukan kedudukan yang direkodkan",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Pin ilustrasi — bukan kedudukan yang direkodkan. Tunisia dinamakan sebagai pelabuhan singgahan dalam pelayaran pulang 1977 oleh kenyataan Kementerian Pertahanan (Watan, 13 Oktober 1977) dan Berita Harian (15 Oktober 1977); pegawai memerintah menamakan Tunis (Utusan Malaysia, 15 Oktober 1977). Pelabuhan dan tarikh persinggahan tidak direkodkan, jadi pin diletakkan di Tunis sebagai ilustrasi sahaja.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Illustrative — not a recorded position",
-    "Coordinate_Basis_MS": "Ilustrasi — bukan kedudukan yang direkodkan"
+    "Coordinate_Basis_MS": "Ilustrasi — bukan kedudukan yang direkodkan",
+    "Description_MS": "Pin ilustrasi — bukan kedudukan yang direkodkan. Tunisia dinamakan sebagai pelabuhan singgahan dalam pelayaran pulang 1977 oleh kenyataan Kementerian Pertahanan (Watan, 13 Oktober 1977) dan Berita Harian (15 Oktober 1977); pegawai memerintah menamakan Tunis (Utusan Malaysia, 15 Oktober 1977). Pelabuhan dan tarikh persinggahan tidak direkodkan, jadi pin diletakkan di Tunis sebagai ilustrasi sahaja."
   },
   {
     "Location_ID": "LOC019",
@@ -1662,10 +1842,20 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "KD Hang Tuah berlabuh di Pelabuhan Datuk Amar Sim Kheng Hong, Pending, semasa lawatannya ke Kuching pada Mei 1983. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+    "Description_MS": "KD Hang Tuah berlabuh di Pelabuhan Datuk Amar Sim Kheng Hong, Pending, semasa lawatannya ke Kuching pada Mei 1983. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC020",
@@ -1711,10 +1901,20 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Pelabuhan singgahan dalam pelayaran latihan Pasifik Selatan 1985; tarikh persinggahan tidak direkodkan. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+    "Description_MS": "Pelabuhan singgahan dalam pelayaran latihan Pasifik Selatan 1985; tarikh persinggahan tidak direkodkan. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC021",
@@ -1760,10 +1960,20 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Pelabuhan singgahan dalam pelayaran latihan Pasifik Selatan 1985 (lawatan tiga hari); tarikh tidak direkodkan. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+    "Description_MS": "Pelabuhan singgahan dalam pelayaran latihan Pasifik Selatan 1985 (lawatan tiga hari); tarikh tidak direkodkan. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC022",
@@ -1809,10 +2019,20 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Pelabuhan singgahan dalam pelayaran latihan Pasifik Selatan 1985 ('Tonga' dalam Post-Courier); tarikh tidak direkodkan. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+    "Description_MS": "Pelabuhan singgahan dalam pelayaran latihan Pasifik Selatan 1985 ('Tonga' dalam Post-Courier); tarikh tidak direkodkan. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC023",
@@ -1857,10 +2077,20 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Lawatan empat hari mulai 31 Julai 1985 dalam pelayaran latihan Pasifik Selatan. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+    "Description_MS": "Lawatan empat hari mulai 31 Julai 1985 dalam pelayaran latihan Pasifik Selatan. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC024",
@@ -1905,10 +2135,20 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Lawatan tiga hari mulai 26 Julai 2000, apabila KD Hang Tuah mengetuai tiga kapal Tentera Laut Diraja Malaysia ke Pelabuhan Saigon. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+    "Description_MS": "Lawatan tiga hari mulai 26 Julai 2000, apabila KD Hang Tuah mengetuai tiga kapal Tentera Laut Diraja Malaysia ke Pelabuhan Saigon. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC025",
@@ -1953,10 +2193,20 @@
         "After": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
         "Evidence": "Malay of Coordinate_Basis",
         "Decision": "v6.2 verified-content integration (display of existing evidence; no historical change)"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Lawatan dua hari mulai 24 September 2007; kapal itu dibuka kepada orang ramai di pangkalan tentera laut. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+    "Description_MS": "Lawatan dua hari mulai 24 September 2007; kapal itu dibuka kepada orang ramai di pangkalan tentera laut. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC026",
@@ -2037,10 +2287,20 @@
         "After": "v7 (15 Dec 2026): port call of Op Fajar published under the revised D-05.",
         "Evidence": "owner instruction, 15 Dec 2026",
         "Decision": "D-05 revised by the owner (15 Dec 2026): route and ports of call published; force composition, embarked teams, escorted ships and convoy points still withheld"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Pelabuhan singgahan semasa penugasan Op Fajar pada 2009, apabila pegawai memerintah membuat kunjungan hormat ke atas Gabenor Aden. Tarikh persinggahan tidak direkodkan. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
     ],
     "Coordinate_Basis": "Approximate port position — not the ship's berth",
-    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh"
+    "Coordinate_Basis_MS": "Kedudukan anggaran pelabuhan — bukan tempat kapal berlabuh",
+    "Description_MS": "Pelabuhan singgahan semasa penugasan Op Fajar pada 2009, apabila pegawai memerintah membuat kunjungan hormat ke atas Gabenor Aden. Tarikh persinggahan tidak direkodkan. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC027",
@@ -2069,8 +2329,18 @@
         "After": null,
         "Evidence": "SRC040 pp.4, 7, 15",
         "Decision": "D-05 revised by the owner (15 Dec 2026): route and ports of call published; force composition, embarked teams, escorted ships and convoy points still withheld"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Pelabuhan di wilayah Dhofar, selatan Oman. Semasa Op Fajar pada 2009, KD Hang Tuah mengambil alih tugas di perairan Salalah pada 13 Februari, singgah di pelabuhan ini untuk mengisi semula bekalan, dan mengadakan upacara anak kapal ketika berlabuh di perairannya sebelum penugasan tamat. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
-    ]
+    ],
+    "Description_MS": "Pelabuhan di wilayah Dhofar, selatan Oman. Semasa Op Fajar pada 2009, KD Hang Tuah mengambil alih tugas di perairan Salalah pada 13 Februari, singgah di pelabuhan ini untuk mengisi semula bekalan, dan mengadakan upacara anak kapal ketika berlabuh di perairannya sebelum penugasan tamat. Pin diletakkan pada kedudukan anggaran pelabuhan; tempat kapal berlabuh tidak direkodkan."
   },
   {
     "Location_ID": "LOC028",
@@ -2099,7 +2369,17 @@
         "After": null,
         "Evidence": "SRC063",
         "Decision": "Owner, 17 Dec 2026: show the planned museum site on the Legacy page"
+      },
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Description_MS",
+        "Before": "(absent)",
+        "After": "Tapak tempat KD Hang Tuah akan dibawa untuk dijadikan kapal muzium, seperti yang diberikan oleh pemilik projek. Waktu dibuka, bayaran masuk dan tarikh pembukaan akan ditambah apabila diumumkan secara rasmi.",
+        "Evidence": "Malay translation of Description; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
       }
-    ]
+    ],
+    "Description_MS": "Tapak tempat KD Hang Tuah akan dibawa untuk dijadikan kapal muzium, seperti yang diberikan oleh pemilik projek. Waktu dibuka, bayaran masuk dan tarikh pembukaan akan ditambah apabila diumumkan secara rasmi."
   }
 ]

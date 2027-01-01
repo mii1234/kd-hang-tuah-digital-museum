@@ -6,7 +6,7 @@ import { formatPosition } from '../utils/geo';
 import './Footer.css';
 
 export function Footer() {
-  const { t } = useLang();
+  const { t, tr } = useLang();
   const { state } = useDataState();
   const content = state.status === 'ready' ? state.data.content : null;
   const coords = content?.Home_Coordinates;
@@ -15,10 +15,10 @@ export function Footer() {
       <div className="wrap site-footer__grid">
         <div className="site-footer__about">
           <p className="site-footer__name">{content?.Institution_Name ?? 'KD Hang Tuah Digital Maritime Museum'}</p>
-          {content?.Institution_Note && <p className="muted">{content.Institution_Note}</p>}
+          {content?.Institution_Note && <p className="muted">{tr(content, 'Institution_Note')}</p>}
           {coords && (
             <p className="mono site-footer__coords">
-              {coords.Label} — {formatPosition(coords.Latitude, coords.Longitude)}
+              {tr(coords, 'Label')} — {formatPosition(coords.Latitude, coords.Longitude)}
             </p>
           )}
         </div>

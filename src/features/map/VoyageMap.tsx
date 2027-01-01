@@ -71,7 +71,7 @@ const RouteLayer = memo(function RouteLayer({ route }: { route: VoyageRoute }) {
 });
 
 export function VoyageMap(props: Props) {
-  const { t, lang, locName, eventTitle } = useLang();
+  const { t, lang, locName, eventTitle, tr } = useLang();
   const [tilesFailed, setTilesFailed] = useState(false);
   const { route, locations, selectedLocationId, currentLocationId } = props;
   const voyageLocIds = useMemo(() => new Set(route?.points.map((p) => p.Location_ID).filter(Boolean) as string[]), [route]);
@@ -121,7 +121,7 @@ export function VoyageMap(props: Props) {
                   <p className="mono loc-popup__coords">{formatPosition(loc.Latitude, loc.Longitude)}</p>
                   {loc.Coordinate_Basis && <p className="loc-popup__basis">{(lang === 'ms' && loc.Coordinate_Basis_MS) || loc.Coordinate_Basis}</p>}
                   <VerificationBadge status={loc.Verification} demo={loc.Is_Demo_Data} />
-                  {loc.Description && <p className="loc-popup__desc">{loc.Description}</p>}
+                  {tr(loc, 'Description') && <p className="loc-popup__desc">{tr(loc, 'Description')}</p>}
                   {evs.length > 0 && (
                     <div className="loc-popup__events">
                       <p className="loc-popup__label">{t('location_events')}</p>

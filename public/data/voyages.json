@@ -70,7 +70,8 @@
       "SRC043"
     ],
     "Verification": "Verified",
-    "Is_Demo_Data": false
+    "Is_Demo_Data": false,
+    "Description_MS": "Pelayaran pulang KD Hang Tuah selama dua bulan dari Portsmouth ke pangkalan TLDM di Woodlands, seperti yang direkodkan pada panel 'Kepulangan ke Tanahair' di atas kapal, dalam taklimat TLDM dan dalam laporan akhbar 1977. Pelabuhan singgahan yang disahkan dipaparkan; Tunisia ditunjukkan sebagai pin ilustrasi kerana pelabuhannya tidak direkodkan. Garisan antara pelabuhan adalah skematik dan tidak menunjukkan laluan sebenar kapal."
   },
   {
     "Voyage_ID": "VOY002",
@@ -109,6 +110,7 @@
       "SRC055"
     ],
     "Verification": "Verified",
-    "Is_Demo_Data": false
+    "Is_Demo_Data": false,
+    "Description_MS": "Penugasan 100 hari KD Hang Tuah dalam Op FAJAR 03/2008, mengiringi kapal dagang Malaysia melalui Teluk Aden, seperti yang diceritakan dalam catatan seorang pegawai di atas kapal dan laporan sebuah akhbar Aden. Lumut, pengambilalihan tugas di perairan Salalah, pelabuhan Salalah dan Aden serta pelayaran pulang dipaparkan. Perairan yang dinamakan dalam catatan itu dilukis sebagai titik laluan skematik; garisan tidak menunjukkan laluan sebenar kapal, laluan konvoi tidak dipaparkan, dan urutan persinggahan di pelabuhan tidak direkodkan."
   }
 ]

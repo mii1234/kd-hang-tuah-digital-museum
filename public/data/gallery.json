@@ -9,7 +9,8 @@
     "Related_Event_IDs": [],
     "Credit": "",
     "Rights_Status": "Not yet supplied",
-    "Is_Demo_Data": false
+    "Is_Demo_Data": false,
+    "Caption_MS": "KD Hang Tuah di Lumut: pandangan luar (gambar akan dibekalkan)"
   },
   {
     "Image_ID": "GAL002",
@@ -23,7 +24,8 @@
     ],
     "Credit": "",
     "Rights_Status": "Not yet supplied",
-    "Is_Demo_Data": false
+    "Is_Demo_Data": false,
+    "Caption_MS": "KD Hang Tuah di pangkalan TLDM Lumut menunggu kerja penukaran (gambar akan dibekalkan)"
   },
   {
     "Image_ID": "GAL003",
@@ -35,7 +37,8 @@
     "Related_Event_IDs": [],
     "Credit": "Project drone photograph",
     "Rights_Status": "Project photograph",
-    "Is_Demo_Data": false
+    "Is_Demo_Data": false,
+    "Caption_MS": "KD Hang Tuah (76) berlabuh di pangkalan TLDM Lumut, dilihat dari udara, 26 November 2026"
   },
   {
     "Image_ID": "GAL004",
@@ -47,7 +50,8 @@
     "Related_Event_IDs": [],
     "Credit": "Project drone photograph",
     "Rights_Status": "Project photograph",
-    "Is_Demo_Data": false
+    "Is_Demo_Data": false,
+    "Caption_MS": "Haluan KD Hang Tuah di tempat berlabuhnya, pangkalan TLDM Lumut, 26 November 2026"
   },
   {
     "Image_ID": "GAL005",
@@ -59,7 +63,8 @@
     "Related_Event_IDs": [],
     "Credit": "Project drone photograph",
     "Rights_Status": "Project photograph",
-    "Is_Demo_Data": false
+    "Is_Demo_Data": false,
+    "Caption_MS": "Papan nama kapal, HANG TUAH, dirakam dengan dron pada 26 November 2026"
   },
   {
     "Image_ID": "GAL006",
@@ -71,7 +76,8 @@
     "Related_Event_IDs": [],
     "Credit": "Project drone photograph",
     "Rights_Status": "Project photograph",
-    "Is_Demo_Data": false
+    "Is_Demo_Data": false,
+    "Caption_MS": "Pandangan sisi KD Hang Tuah di pangkalan TLDM Lumut, 26 November 2026"
   },
   {
     "Image_ID": "GAL007",
@@ -83,7 +89,8 @@
     "Related_Event_IDs": [],
     "Credit": "Project drone photograph",
     "Rights_Status": "Project photograph",
-    "Is_Demo_Data": false
+    "Is_Demo_Data": false,
+    "Caption_MS": "KD Hang Tuah dilihat dari atas, 26 November 2026"
   },
   {
     "Image_ID": "GAL008",
@@ -95,6 +102,7 @@
     "Related_Event_IDs": [],
     "Credit": "Project drone photograph",
     "Rights_Status": "Project photograph",
-    "Is_Demo_Data": false
+    "Is_Demo_Data": false,
+    "Caption_MS": "KD Hang Tuah (kiri) di tempat berlabuhnya bersama kapal-kapal lain di pangkalan TLDM Lumut, 26 November 2026"
   }
 ]
