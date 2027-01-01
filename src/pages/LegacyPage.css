@@ -1,4 +1,6 @@
-.legacy-lead { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--s-7); align-items: end; }
+.legacy-lead { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--s-7); align-items: start; }
+/* The photo starts at the top and stays in view while a long source list scrolls past (as on the Ship page). */
+.legacy-lead > .imgframe { position: sticky; top: calc(var(--header-h) + var(--s-5)); }
 .legacy-lead__text { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-4); }
 .legacy-lead__body { font-family: var(--f-serif); font-size: var(--fs-lg); line-height: 1.55; margin: 0; }
 
@@ -35,6 +37,7 @@
 
 @media (max-width: 900px) {
   .legacy-lead, .legacy-visit { grid-template-columns: 1fr; gap: var(--s-6); }
+  .legacy-lead > .imgframe { position: static; }
   .legacy-ms__item { grid-template-columns: 1fr; gap: var(--s-3); }
 }
 
