@@ -21,7 +21,7 @@ const KEY_CATEGORIES = ['Construction and Origins', 'Commissioning', 'Naval Serv
 
 export function HomePage() {
   const data = useMuseum();
-  const { t, lang, eventTitle, cat, componentName } = useLang();
+  const { t, lang, eventTitle, cat, componentName, tr } = useLang();
   const c = useContent();
   const navigate = useNavigate();
   const [lightbox, setLightbox] = useState<number | null>(null);
@@ -68,11 +68,11 @@ export function HomePage() {
               loop
               playsInline
               preload="metadata"
-              aria-label={data.ship.Hero_Image_Caption || data.ship.Ship_Name}
+              aria-label={tr(data.ship, 'Hero_Image_Caption') || data.ship.Ship_Name}
               onClick={toggleVideo}
             />
           ) : (
-            <img className="hero__video" src={assetUrl(data.ship.Hero_Image_URL)} alt={data.ship.Hero_Image_Caption || data.ship.Ship_Name} />
+            <img className="hero__video" src={assetUrl(data.ship.Hero_Image_URL)} alt={tr(data.ship, 'Hero_Image_Caption') || data.ship.Ship_Name} />
           )}
           <div className="hero__shade" aria-hidden="true" />
         </div>
@@ -111,7 +111,7 @@ export function HomePage() {
           {coords && (
             <p className="hero__coords mono">
               <span>{formatPosition(coords.Latitude, coords.Longitude)}</span>
-              <span>{coords.Label}</span>
+              <span>{tr(coords, 'Label')}</span>
               {data.ship.Hero_Image_Credit && <span>{t('credit')}: {data.ship.Hero_Image_Credit}</span>}
             </p>
           )}
@@ -184,16 +184,16 @@ export function HomePage() {
             <h2 id="featured-title" className="home-kicker-title">{c('featured_caption')}</h2>
             <ImageFrame
               src={featured.Image_URL}
-              alt={featured.Caption}
-              caption={featured.Caption}
-              credit={featured.Credit}
+              alt={tr(featured, 'Caption')}
+              caption={tr(featured, 'Caption')}
+              credit={tr(featured, 'Credit')}
               ratio="21 / 9"
               onOpen={() => setLightbox(0)}
             />
             <p className="home-featured__caption">
-              <span className="home-featured__title">{featured.Caption}</span>
+              <span className="home-featured__title">{tr(featured, 'Caption')}</span>
               {featured.Date && <span className="mono">{formatHistoricalDate(featured.Date, featured.Date_Precision, lang)}</span>}
-              <span className="muted home-featured__credit">{featured.Credit ? `${t('credit')}: ${featured.Credit}` : t('no_credit')}</span>
+              <span className="muted home-featured__credit">{tr(featured, 'Credit') ? `${t('credit')}: ${tr(featured, 'Credit')}` : t('no_credit')}</span>
             </p>
           </Reveal>
         </section>
@@ -227,7 +227,7 @@ export function HomePage() {
       {/* Legacy */}
       <section className="section wrap" aria-labelledby="legacy-title">
         <Reveal className="home-legacy">
-          <ImageFrame src={legacyImage?.Image_URL} alt={legacyImage?.Caption ?? ''} caption={legacyImage?.Caption} ratio="4 / 3" />
+          <ImageFrame src={legacyImage?.Image_URL} alt={tr(legacyImage, 'Caption')} caption={tr(legacyImage, 'Caption')} ratio="4 / 3" />
           <div>
             <span className="page-head__number">06</span>
             <h2 id="legacy-title">{c('home_legacy_title')}</h2>
@@ -243,7 +243,7 @@ export function HomePage() {
 
       {featured && (
         <Lightbox
-          items={[{ src: featured.Image_URL, alt: featured.Caption, caption: featured.Caption, credit: featured.Credit }]}
+          items={[{ src: featured.Image_URL, alt: tr(featured, 'Caption'), caption: tr(featured, 'Caption'), credit: tr(featured, 'Credit') }]}
           index={lightbox}
           onChange={setLightbox}
           onClose={() => setLightbox(null)}

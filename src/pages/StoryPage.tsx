@@ -15,7 +15,7 @@ import './StoryPage.css';
 
 export function StoryPage() {
   const data = useMuseum();
-  const { t, cat, eventTitle } = useLang();
+  const { t, cat, eventTitle, tr } = useLang();
   const c = useContent();
   const [params, setParams] = useSearchParams();
   const isWide = useMediaQuery('(min-width: 960px)');
@@ -155,7 +155,7 @@ export function StoryPage() {
 
       {selected && (
         <Lightbox
-          items={[{ src: selected.Image_URL, alt: selected.Image_Caption || eventTitle(selected), caption: selected.Image_Caption, credit: selected.Image_Credit }]}
+          items={[{ src: selected.Image_URL, alt: tr(selected, 'Image_Caption') || eventTitle(selected), caption: tr(selected, 'Image_Caption'), credit: tr(selected, 'Image_Credit') }]}
           index={lightboxOpen ? 0 : null}
           onChange={() => undefined}
           onClose={() => setLightboxOpen(false)}

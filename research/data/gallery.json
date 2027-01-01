@@ -11,7 +11,19 @@
     "Rights_Status": "Not yet supplied",
     "Is_Demo_Data": false,
     "Public_Status": "Published (placeholder)",
-    "Public_Note": "Labelled photo slot; no photograph published."
+    "Public_Note": "Labelled photo slot; no photograph published.",
+    "Caption_MS": "KD Hang Tuah di Lumut: pandangan luar (gambar akan dibekalkan)",
+    "Change_Log": [
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Caption_MS",
+        "Before": "(absent)",
+        "After": "KD Hang Tuah di Lumut: pandangan luar (gambar akan dibekalkan)",
+        "Evidence": "Malay translation of Caption; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
+      }
+    ]
   },
   {
     "Image_ID": "GAL002",
@@ -27,6 +39,18 @@
     "Rights_Status": "Not yet supplied",
     "Is_Demo_Data": false,
     "Public_Status": "Published (placeholder)",
-    "Public_Note": "Labelled photo slot; no photograph published."
+    "Public_Note": "Labelled photo slot; no photograph published.",
+    "Caption_MS": "KD Hang Tuah di pangkalan TLDM Lumut menunggu kerja penukaran (gambar akan dibekalkan)",
+    "Change_Log": [
+      {
+        "Version": "v8",
+        "Date": "2027-01-01",
+        "Field": "Caption_MS",
+        "Before": "(absent)",
+        "After": "KD Hang Tuah di pangkalan TLDM Lumut menunggu kerja penukaran (gambar akan dibekalkan)",
+        "Evidence": "Malay translation of Caption; names, titles and quoted original wording kept as written",
+        "Decision": "Owner, 1 Jan 2027: full BM translation"
+      }
+    ]
   }
 ]

@@ -14,16 +14,16 @@ import './ShipPage.css';
 
 export function ShipPage() {
   const { ship, gallery } = useMuseum();
-  const { t, lang } = useLang();
+  const { t, lang, tr } = useLang();
   const c = useContent();
   const [lightbox, setLightbox] = useState<number | null>(null);
   useEffect(() => { document.title = `${t('nav_ship')} — KD Hang Tuah`; }, [t]);
 
   const photos: LightboxItem[] = gallery.map((g) => ({
     src: g.Image_URL,
-    alt: g.Caption,
-    caption: g.Caption,
-    credit: g.Credit,
+    alt: tr(g, 'Caption'),
+    caption: tr(g, 'Caption'),
+    credit: tr(g, 'Credit'),
     meta: g.Date ? formatHistoricalDate(g.Date, g.Date_Precision, lang) : undefined,
   }));
 
@@ -158,9 +158,9 @@ export function ShipPage() {
         <ul className="photo-grid">
           {gallery.map((g, i) => (
             <li key={g.Image_ID}>
-              <ImageFrame src={g.Image_URL} alt={g.Caption} caption={g.Caption} ratio="4 / 3" onOpen={() => setLightbox(i)} />
+              <ImageFrame src={g.Image_URL} alt={tr(g, 'Caption')} caption={tr(g, 'Caption')} ratio="4 / 3" onOpen={() => setLightbox(i)} />
               <p className="photo-grid__caption">
-                <span>{g.Caption}</span>
+                <span>{tr(g, 'Caption')}</span>
                 <span className="muted">{g.Category}{g.Date ? ` — ${formatHistoricalDate(g.Date, g.Date_Precision, lang)}` : ''}</span>
               </p>
             </li>

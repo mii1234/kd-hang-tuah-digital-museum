@@ -56,7 +56,7 @@ function stopPhotos(point: { Image_URLs?: string[]; Image_Captions?: string[]; I
   }
   const raw = event?.Image_URL as unknown;
   const urls = Array.isArray(raw) ? (raw as string[]) : typeof raw === 'string' && raw ? [raw] : [];
-  if (event && urls.length) return { photos: urls.map((src) => ({ src, caption: event.Image_Caption ?? '' })), credit: event.Image_Credit ?? '' };
+  if (event && urls.length) return { photos: urls.map((src) => ({ src, caption: (lang === 'ms' && event.Image_Caption_MS) || event.Image_Caption || '' })), credit: (lang === 'ms' && event.Image_Credit_MS) || event.Image_Credit || '' };
   return { photos: [], credit: '' };
 }
 
@@ -77,7 +77,7 @@ function StopPhotos({ photos, credit }: { photos: StopPhoto[]; credit: string })
 }
 
 export function CurrentPositionCard({ data, route, store, preferredEventId }: { data: MuseumData; route: VoyageRoute; store: PlaybackStore; preferredEventId?: string | null }) {
-  const { t, lang, locName, eventTitle, eventDescription, cat } = useLang();
+  const { t, lang, locName, eventTitle, eventDescription, cat, tr } = useLang();
   const s = usePlaybackState(store);
   const d = describePosition(data, route, s.progress, lang, t, locName);
   // If the visitor picked an event that happened at the stop the ship is at, show that one.
@@ -121,14 +121,14 @@ export function CurrentPositionCard({ data, route, store, preferredEventId }: { 
           <Link to={`/story?event=${d.event.Event_ID}`} className="text-link">{t('open_timeline')}</Link>
         </div>
       ) : (
-        <p className="now-card__hint muted">{route.voyage.Description}</p>
+        <p className="now-card__hint muted">{tr(route.voyage, 'Description')}</p>
       )}
     </section>
   );
 }
 
 export function VoyagePanel({ data, route, store, onJumpToPoint, selectedLocation, locationEvents, onSelectEvent, onClearLocation, focusEvent }: Props) {
-  const { t, lang, locName, eventTitle, eventDescription } = useLang();
+  const { t, lang, locName, eventTitle, eventDescription, tr } = useLang();
   const s = usePlaybackState(store);
 
   return (
@@ -153,7 +153,7 @@ export function VoyagePanel({ data, route, store, onJumpToPoint, selectedLocatio
           {selectedLocation.Coordinate_Basis && <p className="loc-card__basis muted">{(lang === 'ms' && selectedLocation.Coordinate_Basis_MS) || selectedLocation.Coordinate_Basis}</p>}
           <VerificationBadge status={selectedLocation.Verification} demo={selectedLocation.Is_Demo_Data} />
           {/* The description carries position caveats, e.g. "Illustrative sea area — not a recorded position." */}
-          {selectedLocation.Description && <p className="loc-card__desc">{selectedLocation.Description}</p>}
+          {tr(selectedLocation, 'Description') && <p className="loc-card__desc">{tr(selectedLocation, 'Description')}</p>}
           {locationEvents.length > 0 ? (
             <ul className="loc-card__events">
               {locationEvents.map((e) => (
